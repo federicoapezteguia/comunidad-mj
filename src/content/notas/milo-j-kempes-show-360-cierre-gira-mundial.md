@@ -6,7 +6,7 @@ etiquetas: [shows, cultura]
 autor: redaccion
 fecha: 2026-11-30T18:30:00-03:00
 foto: ./img/estadio-kempes-cordoba-vista-exterior.jpg
-fotoAlt: "Vista del estadio Mario Alberto Kempes de Córdoba"
+fotoAlt: "Interior del estadio Mario Alberto Kempes con un escenario montado"
 destacada: false
 seoTitulo: "Milo J toca el 5 de diciembre en el Kempes de Córdoba"
 seoDescripcion: "Milo J cierra su gira mundial el sábado 5 de diciembre en el Kempes, con escenario 360°, entradas agotadas y transmisión en vivo por YouTube."
