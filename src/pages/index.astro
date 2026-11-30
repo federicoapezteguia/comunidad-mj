@@ -26,12 +26,13 @@ const tomar = (lista: Nota[], cant: number) => {
 const VIGENCIA_DESTACADA = 48 * 60 * 60 * 1000;
 const ahora = Date.now();
 const recientes = (n: Nota) => ahora - n.data.fecha.getTime() <= VIGENCIA_DESTACADA;
-// Destacadas: siempre notas de Marcos Juárez (sección Marcos Juárez o notas de la ciudad en otras secciones).
-// Primero las marcadas como destacadas en las últimas 48 horas, después las últimas publicadas de Marcos Juárez;
-// solo si no alcanzan se completa con lo último del resto.
+// Destacadas: las marcadas a mano en las últimas 48 horas, sea de la sección que sea,
+// con las de Marcos Juárez primero para que la ciudad encabece la portada.
+// Si no alcanzan, se completa con lo último de Marcos Juárez y después con lo último del resto.
 const esMJ = (n: Nota) => n.data.seccion === 'marcos-juarez' || (n.data.localidad === 'marcos-juarez' && ['deportes', 'musica', 'espectaculos'].includes(n.data.seccion));
 const delaCiudad = noticias.filter((n) => esMJ(n) && n.data.seccion !== 'contenido-de-marca');
-const destacadas = tomar([...delaCiudad.filter((n) => n.data.destacada && recientes(n)), ...delaCiudad, ...noticias], 3);
+const marcadas = noticias.filter((n) => n.data.destacada && recientes(n) && n.data.seccion !== 'contenido-de-marca');
+const destacadas = tomar([...marcadas.filter(esMJ), ...marcadas, ...delaCiudad, ...noticias], 3);
 const deSeccion = (s: SeccionId) => noticias.filter((n) => n.data.seccion === s);
 // Región primero: las notas de otras localidades de la zona van ahí y no en Marcos Juárez
 const reg = tomar(noticias.filter(esRegion), 10);
