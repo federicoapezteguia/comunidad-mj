@@ -5,8 +5,8 @@ seccion: cordoba
 etiquetas: [gobierno, economia]
 autor: redaccion
 fecha: 2026-11-30T07:40:00-03:00
-foto: ./img/billetes-peso-argentino-mano.jpg
-fotoAlt: "Billetes de pesos argentinos"
+foto: ./img/cajero-automatico-banco-argentina.jpg
+fotoAlt: "Cajero automático de una sucursal bancaria"
 destacada: false
 seoTitulo: "Cronograma de pago de haberes provinciales en Córdoba"
 seoDescripcion: "Arrancó el pago de sueldos y jubilaciones de la provincia de Córdoba. Quiénes cobran este lunes y cómo sigue el cronograma hasta el jueves."

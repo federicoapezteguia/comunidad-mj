@@ -415,16 +415,10 @@
     "buscar:Autovia Ruta Nacional 19 Cordoba",
     "buscar:Ruta Nacional 158"
   ],
-  "motocicletas-estacionadas-vereda.jpg": [
-    "buscar:Motocicleta Argentina",
-    "buscar:Motorcycles parked Buenos Aires street",
-    "buscar:Zanella motocicleta",
-    "buscar:motos estacionadas vereda ciudad"
-  ],
-  "billetes-peso-argentino-mano.jpg": [
-    "buscar:Peso argentino billete",
-    "buscar:Billete de 1000 pesos argentinos",
-    "buscar:Argentine peso banknote 2000",
-    "buscar:pesos argentinos dinero efectivo"
+  "cajero-automatico-banco-argentina.jpg": [
+    "buscar:cajero automatico Argentina",
+    "buscar:Banco de la Nacion Argentina sucursal edificio",
+    "buscar:ATM cajero automatico banco",
+    "buscar:automated teller machine bank branch"
   ]
 }

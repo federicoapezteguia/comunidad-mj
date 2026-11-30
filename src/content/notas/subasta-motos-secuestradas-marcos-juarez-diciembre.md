@@ -6,8 +6,8 @@ etiquetas: [municipio, transito]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-11-30T08:10:00-03:00
-foto: ./img/motocicletas-estacionadas-vereda.jpg
-fotoAlt: "Motos estacionadas en fila en un depósito"
+foto: ./img/motos-secuestradas-corralon-marcos-juarez.jpg
+fotoAlt: "Motos secuestradas en el corralón municipal de Marcos Juárez"
 destacada: true
 seoTitulo: "Marcos Juárez subasta 28 motos secuestradas"
 seoDescripcion: "La Municipalidad de Marcos Juárez subasta 28 motos secuestradas. Exhibición en el corralón del 30 de noviembre al 2 de diciembre y cierre el 9."

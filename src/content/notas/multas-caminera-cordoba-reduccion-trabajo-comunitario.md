@@ -6,7 +6,7 @@ etiquetas: [transito, gobierno, seguridad]
 autor: redaccion
 fecha: 2026-11-30T10:40:00-03:00
 foto: ./img/ruta-nacional-9-autopista-argentina.jpg
-fotoAlt: "Ruta de la provincia de Córdoba con tránsito de vehículos"
+fotoAlt: "Ruta argentina con señalización vial"
 destacada: false
 seoTitulo: "Córdoba baja 40% las multas leves de la Policía Caminera"
 seoDescripcion: "La Provincia redujo un 40% las multas leves de tránsito y permitirá pagarlas con trabajo comunitario. Además lanzó una app para pedir auxilio en la ruta."
