@@ -5,8 +5,8 @@ seccion: nacionales
 etiquetas: [economia, empresas, industria]
 autor: redaccion
 fecha: 2026-11-30T11:10:00-03:00
-foto: ./img/vaca-muerta-gasoducto-neuquen-obra.jpg
-fotoAlt: "Obra de un gasoducto en la zona de Vaca Muerta, en Neuquén"
+foto: ./img/buque-metanero-gas-licuado.jpg
+fotoAlt: "Buque metanero para el transporte de gas natural licuado"
 destacada: false
 seoTitulo: "YPF, Eni y XRG firman la mayor inversión privada del país"
 seoDescripcion: "El proyecto Argentina LNG prevé desembolsos por US$50.750 millones hasta 2050 para exportar gas de Vaca Muerta desde Río Negro."

@@ -384,44 +384,46 @@
     "buscar:Legislatura Provincia de Cordoba",
     "buscar:Centro Civico Cordoba edificio"
   ],
-  "policia-caminera-cordoba-control-ruta.jpg": [
-    "buscar:Autopista Cordoba Rosario ruta Argentina",
-    "buscar:Ruta Nacional 9 Argentina autopista",
-    "buscar:ruta provincial Cordoba Argentina camino"
-  ],
   "frente-tormenta-nubes-llanura.jpg": [
     "buscar:Shelf cloud",
     "buscar:Arcus cloud storm front",
     "buscar:storm front clouds over plain"
-  ],
-  "corralon-motos-secuestradas-deposito.jpg": [
-    "buscar:motocicletas estacionadas fila Argentina",
-    "buscar:motorcycles parked in a row",
-    "buscar:motorcycle impound yard"
-  ],
-  "banco-cordoba-sucursal-fachada.jpg": [
-    "buscar:Banco de la Provincia de Cordoba edificio",
-    "buscar:Bancor Cordoba sucursal",
-    "buscar:banco sucursal Argentina fachada"
-  ],
-  "vaca-muerta-gasoducto-neuquen-obra.jpg": [
-    "buscar:Gasoducto Nestor Kirchner obra",
-    "buscar:gasoducto Argentina canos construccion",
-    "buscar:Vaca Muerta Neuquen gas instalacion"
-  ],
-  "congreso-nacion-plaza-fachada-tarde.jpg": [
-    "buscar:Palacio del Congreso Argentina exterior vista",
-    "buscar:Congreso de la Nacion Argentina Plaza del Congreso",
-    "buscar:Argentine National Congress building exterior"
   ],
   "anses-oficina-fachada-atencion.jpg": [
     "buscar:ANSES edificio",
     "buscar:ANSES oficina Argentina",
     "buscar:Administracion Nacional de la Seguridad Social edificio"
   ],
-  "maquinas-tragamonedas-sala-juego.jpg": [
-    "buscar:maquinas tragamonedas casino",
-    "buscar:slot machines casino row",
-    "buscar:slot machine gaming hall"
+  "ruta-cordoba-transito-control-vial.jpg": [
+    "buscar:Autovia Cordoba Argentina ruta",
+    "buscar:Ruta Nacional 158 Cordoba",
+    "buscar:carretera Argentina asfalto campo ruta",
+    "buscar:Policia Caminera Cordoba"
+  ],
+  "motos-fila-estacionadas-deposito.jpg": [
+    "buscar:motocicletas Argentina calle estacionadas",
+    "buscar:motorcycle parking lot rows",
+    "buscar:Honda CG 150 motocicleta",
+    "buscar:motos fila estacionamiento"
+  ],
+  "billetes-pesos-argentinos-haberes.jpg": [
+    "buscar:billetes pesos argentinos",
+    "buscar:Argentine peso banknotes",
+    "buscar:billete pesos argentinos 1000"
+  ],
+  "congreso-nacion-vista-general-fachada.jpg": [
+    "buscar:Palacio del Congreso de la Nacion Argentina vista general",
+    "buscar:Argentine National Congress Palace Buenos Aires facade",
+    "buscar:Congreso Nacional Argentino cupula exterior"
+  ],
+  "buque-metanero-gas-licuado.jpg": [
+    "buscar:LNG carrier ship",
+    "buscar:LNG tanker vessel",
+    "buscar:liquefied natural gas carrier"
+  ],
+  "maquinas-tragamonedas-sala.jpg": [
+    "buscar:Slot machine",
+    "buscar:casino slot machines",
+    "buscar:slot machines row casino floor"
   ]
 }

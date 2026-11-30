@@ -5,7 +5,7 @@ seccion: cordoba
 etiquetas: [gobierno, salud, sociedad]
 autor: redaccion
 fecha: 2026-11-30T09:50:00-03:00
-foto: ./img/maquinas-tragamonedas-sala-juego.jpg
+foto: ./img/maquinas-tragamonedas-sala.jpg
 fotoAlt: "Máquinas tragamonedas en una sala de juego"
 destacada: false
 seoTitulo: "Córdoba adherirá a la ley nacional contra la ludopatía"
