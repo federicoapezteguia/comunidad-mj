@@ -7,7 +7,7 @@ autor: redaccion
 fecha: 2026-11-30T09:20:00-03:00
 foto: ./img/frente-tormenta-nubes-llanura.jpg
 fotoAlt: "Frente de tormenta avanzando sobre una zona de llanura"
-destacada: false
+destacada: true
 seoTitulo: "Alerta por tormentas fuertes en el sur de Córdoba"
 seoDescripcion: "Se esperan tormentas localmente fuertes o severas en el sur cordobés, con lluvias intensas, ráfagas y posible granizo durante la tarde y la noche."
 ---

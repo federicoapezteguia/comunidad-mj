@@ -5,7 +5,7 @@ seccion: nacionales
 etiquetas: [economia, sociedad]
 autor: redaccion
 fecha: 2026-11-30T08:50:00-03:00
-foto: ./img/anses-oficina-fachada-atencion.jpg
+foto: ./img/anses-sucursal-atencion-jubilados.jpg
 fotoAlt: "Frente de una oficina de atención de ANSES"
 destacada: false
 seoTitulo: "ANSES diciembre 2026: aumento, montos y aguinaldo"

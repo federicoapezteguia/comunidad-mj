@@ -389,25 +389,9 @@
     "buscar:Arcus cloud storm front",
     "buscar:storm front clouds over plain"
   ],
-  "anses-oficina-fachada-atencion.jpg": [
-    "buscar:ANSES edificio",
-    "buscar:ANSES oficina Argentina",
-    "buscar:Administracion Nacional de la Seguridad Social edificio"
-  ],
   "congreso-nacion-vista-general-fachada.jpg": [
     "buscar:Palacio del Congreso de la Nacion Argentina vista general",
     "buscar:Argentine National Congress Palace Buenos Aires facade",
     "buscar:Congreso Nacional Argentino cupula exterior"
-  ],
-  "maquinas-tragamonedas-sala.jpg": [
-    "buscar:Slot machine",
-    "buscar:casino slot machines",
-    "buscar:slot machines row casino floor"
-  ],
-  "cajero-automatico-banco-argentina.jpg": [
-    "buscar:cajero automatico Argentina",
-    "buscar:Banco de la Nacion Argentina sucursal edificio",
-    "buscar:ATM cajero automatico banco",
-    "buscar:automated teller machine bank branch"
   ]
 }
