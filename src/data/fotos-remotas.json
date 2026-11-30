@@ -394,23 +394,6 @@
     "buscar:ANSES oficina Argentina",
     "buscar:Administracion Nacional de la Seguridad Social edificio"
   ],
-  "ruta-cordoba-transito-control-vial.jpg": [
-    "buscar:Autovia Cordoba Argentina ruta",
-    "buscar:Ruta Nacional 158 Cordoba",
-    "buscar:carretera Argentina asfalto campo ruta",
-    "buscar:Policia Caminera Cordoba"
-  ],
-  "motos-fila-estacionadas-deposito.jpg": [
-    "buscar:motocicletas Argentina calle estacionadas",
-    "buscar:motorcycle parking lot rows",
-    "buscar:Honda CG 150 motocicleta",
-    "buscar:motos fila estacionamiento"
-  ],
-  "billetes-pesos-argentinos-haberes.jpg": [
-    "buscar:billetes pesos argentinos",
-    "buscar:Argentine peso banknotes",
-    "buscar:billete pesos argentinos 1000"
-  ],
   "congreso-nacion-vista-general-fachada.jpg": [
     "buscar:Palacio del Congreso de la Nacion Argentina vista general",
     "buscar:Argentine National Congress Palace Buenos Aires facade",
@@ -425,5 +408,23 @@
     "buscar:Slot machine",
     "buscar:casino slot machines",
     "buscar:slot machines row casino floor"
+  ],
+  "ruta-nacional-9-autopista-argentina.jpg": [
+    "buscar:Ruta Nacional 9 Argentina",
+    "buscar:Autopista Rosario Cordoba",
+    "buscar:Autovia Ruta Nacional 19 Cordoba",
+    "buscar:Ruta Nacional 158"
+  ],
+  "motocicletas-estacionadas-vereda.jpg": [
+    "buscar:Motocicleta Argentina",
+    "buscar:Motorcycles parked Buenos Aires street",
+    "buscar:Zanella motocicleta",
+    "buscar:motos estacionadas vereda ciudad"
+  ],
+  "billetes-peso-argentino-mano.jpg": [
+    "buscar:Peso argentino billete",
+    "buscar:Billete de 1000 pesos argentinos",
+    "buscar:Argentine peso banknote 2000",
+    "buscar:pesos argentinos dinero efectivo"
   ]
 }

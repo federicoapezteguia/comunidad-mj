@@ -6,7 +6,7 @@ etiquetas: [municipio, transito]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-11-30T08:10:00-03:00
-foto: ./img/motos-fila-estacionadas-deposito.jpg
+foto: ./img/motocicletas-estacionadas-vereda.jpg
 fotoAlt: "Motos estacionadas en fila en un depósito"
 destacada: true
 seoTitulo: "Marcos Juárez subasta 28 motos secuestradas"

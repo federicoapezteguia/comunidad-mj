@@ -5,7 +5,7 @@ seccion: cordoba
 etiquetas: [gobierno, economia]
 autor: redaccion
 fecha: 2026-11-30T07:40:00-03:00
-foto: ./img/billetes-pesos-argentinos-haberes.jpg
+foto: ./img/billetes-peso-argentino-mano.jpg
 fotoAlt: "Billetes de pesos argentinos"
 destacada: false
 seoTitulo: "Cronograma de pago de haberes provinciales en Córdoba"

@@ -5,7 +5,7 @@ seccion: cordoba
 etiquetas: [transito, gobierno, seguridad]
 autor: redaccion
 fecha: 2026-11-30T10:40:00-03:00
-foto: ./img/ruta-cordoba-transito-control-vial.jpg
+foto: ./img/ruta-nacional-9-autopista-argentina.jpg
 fotoAlt: "Ruta de la provincia de Córdoba con tránsito de vehículos"
 destacada: false
 seoTitulo: "Córdoba baja 40% las multas leves de la Policía Caminera"
