@@ -5,8 +5,8 @@ seccion: nacionales
 etiquetas: [economia, empresas, industria]
 autor: redaccion
 fecha: 2026-11-30T11:10:00-03:00
-foto: ./img/buque-metanero-gas-licuado.jpg
-fotoAlt: "Buque metanero para el transporte de gas natural licuado"
+foto: ./img/weretilneck-figueroa-marin-ypf-acuerdo.jpg
+fotoAlt: "Los gobernadores Alberto Weretilneck y Rolando Figueroa junto a Horacio Marín, de YPF"
 destacada: false
 seoTitulo: "YPF, Eni y XRG firman la mayor inversión privada del país"
 seoDescripcion: "El proyecto Argentina LNG prevé desembolsos por US$50.750 millones hasta 2050 para exportar gas de Vaca Muerta desde Río Negro."
