@@ -5,8 +5,8 @@ seccion: region
 etiquetas: [gobierno, instituciones, economia]
 autor: redaccion
 fecha: 2026-12-02T09:30:00-03:00
-foto: ./img/tendido-electrico-media-tension-campo.jpg
-fotoAlt: "Torre de una línea de transmisión eléctrica vista desde abajo"
+foto: ./img/epec-colonia-italiana-anuncio-conferencia.jpg
+fotoAlt: "Conferencia de prensa en la Municipalidad de Colonia Italiana"
 destacada: false
 seoTitulo: "EPEC asume el servicio eléctrico en Colonia Italiana"
 seoDescripcion: "La Provincia revocó parcialmente la concesión de la cooperativa de Isla Verde en Colonia Italiana y O'Higgins. EPEC pasa a prestar el servicio."
@@ -34,6 +34,8 @@ Desde la Federación de Cooperativas Eléctricas de Córdoba, en tanto, sostuvie
 
 La entidad de Isla Verde nació el 31 de mayo de 1968, cuando un grupo de productores agropecuarios se juntó para llevar energía eléctrica a los establecimientos rurales de la zona. Con el tiempo sumó otros servicios y extendió su área de cobertura. Según el registro del ERSeP, su concesión comprendía algo más de 600 unidades de facturación en total.
 
-Un dato que ya marca el cambio en la práctica: en las últimas semanas, los cortes programados por mantenimiento de red aérea en Colonia Italiana y Capitán General Bernardo O'Higgins fueron informados directamente por EPEC, junto con los de Corral de Bustos.
+Un dato que ya marca el cambio en la práctica: en las últimas semanas, los cortes programados por mantenimiento de red aérea en Colonia Italiana y Capitán General Bernardo O'Higgins fueron informados directamente por EPEC, junto con los de Corral de Bustos. En la zona también se vieron trabajando cuadrillas de la empresa provincial y de la contratista Grupo Conectar sobre el tendido.
+
+![Cuadrillas de EPEC y de la contratista Grupo Conectar trabajando sobre el tendido](./img/epec-cuadrilla-trabajos-red-colonia-italiana.jpg)
 
 La discusión sobre quién presta la electricidad en los pueblos del interior cordobés no es exclusiva de estas dos localidades. En los últimos meses el debate se repitió en otros puntos de la provincia, donde municipios reclaman el pase a EPEC y las cooperativas defienden la continuidad de sus concesiones.
