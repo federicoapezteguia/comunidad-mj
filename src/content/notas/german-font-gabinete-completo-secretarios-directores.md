@@ -6,7 +6,7 @@ etiquetas: [municipio, gobierno]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-02T08:00:00-03:00
-foto: ./img/german-font-gabinete-marcos-juarez.jpg
+foto: ./img/german-font-intendente-electo-retrato.jpg
 fotoAlt: "Germán Font, intendente electo de Marcos Juárez"
 destacada: false
 seoTitulo: "Font completó su gabinete en Marcos Juárez"
@@ -28,7 +28,13 @@ Las secretarías quedaron repartidas así:
 - **Finanzas y Desarrollo Económico:** Eugenio Tassisto
 - **Asesoría Letrada:** Regina Rinaldini
 
-Junto con las secretarías también quedaron definidos los directores de cada área, el segundo escalón de la estructura municipal, que es donde se ejecuta el día a día de cada repartición.
+## Los directores
+
+Junto con las secretarías quedó definido el segundo escalón de la estructura municipal, que es donde se ejecuta el día a día de cada repartición:
+
+- **Deportes:** Juan Del Bianco y Virginia Tomassini
+- **Tránsito:** Germán Brenga
+- **Registro Civil:** Julia Furrer
 
 ## Lo que viene
 
