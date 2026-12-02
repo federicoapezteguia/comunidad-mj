@@ -395,8 +395,11 @@
     "buscar:Congreso Nacional Argentino cupula exterior"
   ],
   "fumigacion-mosquitos-marcos-juarez.jpg": "pagina:https://www.mmj.gob.ar/el-municipio-de-marcos-juarez-avanza-con-el-plan-de-fumigaciones-en-la-ciudad/",
-  "recoleccion-residuos-marcos-juarez-camion.jpg": "pagina:https://www.mmj.gob.ar/el-lunes-7-y-martes-8-de-diciembre-habra-recoleccion-normal-de-residuos/",
-  "mamografo-movil-apross-unidad.jpg": "pagina:https://prensa.cba.gov.ar/informacion-general/apross-cerca-supero-las-2-000-mamografias-y-amplia-su-alcance-en-el-interior-provincial/",
+  "mamografo-movil-apross-unidad.jpg": [
+    "pagina:https://prensa.cba.gov.ar/informacion-general/apross-se-suma-a-cordoba-rosa-2026-con-estudios-sin-coseguro-ni-pedido-medico/",
+    "pagina:https://www.apross.gov.ar/apross-cerca-supero-las-2-000-mamografias-en-los-primeros-cinco-meses-de-2026/",
+    "buscar:mobile mammography unit van"
+  ],
   "feria-colectividades-comidas-choripan.jpg": [
     "buscar:choripan",
     "buscar:chorizo sandwich Argentina",
@@ -413,5 +416,10 @@
     "buscar:gas meter",
     "buscar:electricity meter",
     "buscar:electric meter wall house"
+  ],
+  "camion-recolector-residuos.jpg": [
+    "buscar:camion recolector de residuos",
+    "buscar:garbage truck collection",
+    "buscar:refuse collection vehicle street"
   ]
 }
