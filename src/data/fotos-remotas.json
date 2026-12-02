@@ -394,10 +394,10 @@
     "buscar:Argentine National Congress Palace Buenos Aires facade",
     "buscar:Congreso Nacional Argentino cupula exterior"
   ],
-  "linea-electrica-rural-campo-argentina.jpg": [
-    "buscar:linea electrica rural Argentina campo",
-    "buscar:tendido electrico rural pampa Argentina",
-    "buscar:power line rural field Argentina",
-    "buscar:postes electricos camino rural Argentina"
+  "tendido-electrico-media-tension-campo.jpg": [
+    "buscar:Electricity pylon field",
+    "buscar:Power line countryside",
+    "buscar:overhead power line poles road",
+    "buscar:Electric power transmission rural"
   ]
 }

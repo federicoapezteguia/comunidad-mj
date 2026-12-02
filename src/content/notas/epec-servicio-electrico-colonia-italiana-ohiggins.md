@@ -5,7 +5,7 @@ seccion: region
 etiquetas: [gobierno, instituciones, economia]
 autor: redaccion
 fecha: 2026-12-02T09:30:00-03:00
-foto: ./img/linea-electrica-rural-campo-argentina.jpg
+foto: ./img/tendido-electrico-media-tension-campo.jpg
 fotoAlt: "Tendido eléctrico rural en la llanura del sudeste cordobés"
 destacada: false
 seoTitulo: "EPEC asume el servicio eléctrico en Colonia Italiana"
