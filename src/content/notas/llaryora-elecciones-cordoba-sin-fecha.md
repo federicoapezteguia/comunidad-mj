@@ -5,8 +5,8 @@ seccion: cordoba
 etiquetas: [gobierno, politica]
 autor: redaccion
 fecha: 2026-12-02T09:55:00-03:00
-foto: ./img/legislatura-cordoba-edificio.jpg
-fotoAlt: "Edificio de la Legislatura de la provincia de Córdoba"
+foto: ./img/centro-civico-cordoba-aerea.jpg
+fotoAlt: "Vista aérea del Centro Cívico del Bicentenario de Córdoba"
 destacada: false
 seoTitulo: "Llaryora: todavía no hay fecha para las elecciones en Córdoba"
 seoDescripcion: "El gobernador de Córdoba descartó adelantar los comicios provinciales y dijo que no hay fecha definida. También apoyó la suspensión de las PASO."

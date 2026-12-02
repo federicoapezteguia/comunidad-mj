@@ -5,8 +5,8 @@ seccion: nacionales
 etiquetas: [economia, sociedad]
 autor: redaccion
 fecha: 2026-12-02T10:05:00-03:00
-foto: ./img/medidor-luz-gas-factura-servicios.jpg
-fotoAlt: "Medidor de un servicio domiciliario"
+foto: ./img/factura-epec-luz-mano.jpg
+fotoAlt: "Una factura de luz en la mano"
 destacada: false
 seoTitulo: "Descuentos en luz y gas para diciembre: a quiénes alcanzan"
 seoDescripcion: "El Gobierno prorrogó el 50% de bonificación en gas y sumó 25% extra en luz y gas para diciembre. Quiénes acceden y cómo se aplica."

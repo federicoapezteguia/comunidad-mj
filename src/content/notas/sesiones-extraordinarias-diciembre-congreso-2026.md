@@ -5,7 +5,7 @@ seccion: nacionales
 etiquetas: [gobierno, politica]
 autor: redaccion
 fecha: 2026-11-30T12:10:00-03:00
-foto: ./img/congreso-nacion-vista-general-fachada.jpg
+foto: ./img/congreso-nacion-fachada-plaza.jpg
 fotoAlt: "Fachada del Palacio del Congreso de la Nación"
 destacada: false
 seoTitulo: "El Gobierno convocó a sesiones extraordinarias en diciembre"

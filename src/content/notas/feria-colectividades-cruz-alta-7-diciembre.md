@@ -6,8 +6,8 @@ etiquetas: [eventos, cultura]
 localidad: cruz-alta
 autor: redaccion
 fecha: 2026-12-02T09:40:00-03:00
-foto: ./img/feria-colectividades-comidas-choripan.jpg
-fotoAlt: "Puesto de comidas al paso con choripanes en una feria"
+foto: ./img/feria-colectividades-cruz-alta-afiche.jpg
+fotoAlt: "Afiche de la Feria de Colectividades 2026 de Cruz Alta"
 destacada: false
 seoTitulo: "Feria de Colectividades de Cruz Alta el 7 de diciembre"
 seoDescripcion: "Cruz Alta realiza una nueva edición de su Feria de Colectividades el 7 de diciembre, en Konekamp y Güemes, con propuestas gastronómicas."
