@@ -6,7 +6,7 @@ etiquetas: [gobierno, instituciones, economia]
 autor: redaccion
 fecha: 2026-12-02T09:30:00-03:00
 foto: ./img/tendido-electrico-media-tension-campo.jpg
-fotoAlt: "Tendido eléctrico rural en la llanura del sudeste cordobés"
+fotoAlt: "Torre de una línea de transmisión eléctrica vista desde abajo"
 destacada: false
 seoTitulo: "EPEC asume el servicio eléctrico en Colonia Italiana"
 seoDescripcion: "La Provincia revocó parcialmente la concesión de la cooperativa de Isla Verde en Colonia Italiana y O'Higgins. EPEC pasa a prestar el servicio."
