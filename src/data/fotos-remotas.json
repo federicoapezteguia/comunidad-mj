@@ -417,9 +417,10 @@
     "buscar:electricity meter",
     "buscar:electric meter wall house"
   ],
-  "camion-recolector-residuos.jpg": [
-    "buscar:camion recolector de residuos",
-    "buscar:garbage truck collection",
-    "buscar:refuse collection vehicle street"
+  "contenedor-residuos-calle.jpg": [
+    "buscar:contenedor de residuos calle Argentina",
+    "buscar:contenedor de basura vereda",
+    "buscar:bolsas de residuos en la vereda",
+    "buscar:waste container street city"
   ]
 }
