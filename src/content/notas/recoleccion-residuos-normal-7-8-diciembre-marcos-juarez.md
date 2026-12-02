@@ -6,8 +6,8 @@ etiquetas: [municipio]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-02T09:10:00-03:00
-foto: ./img/contenedor-residuos-calle.jpg
-fotoAlt: "Contenedor de residuos en la vía pública"
+foto: ./img/recoleccion-residuos-marcos-juarez-aviso.jpg
+fotoAlt: "Aviso municipal sobre la recolección de residuos del 7 y 8 de diciembre"
 destacada: false
 seoTitulo: "Recolección de residuos normal el 7 y 8 de diciembre"
 seoDescripcion: "El municipio de Marcos Juárez informó que la recolección de residuos secos y húmedos funciona con normalidad el lunes 7 y el martes 8 de diciembre."

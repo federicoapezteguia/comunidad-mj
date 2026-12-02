@@ -417,10 +417,5 @@
     "buscar:electricity meter",
     "buscar:electric meter wall house"
   ],
-  "contenedor-residuos-calle.jpg": [
-    "buscar:contenedor de residuos calle Argentina",
-    "buscar:contenedor de basura vereda",
-    "buscar:bolsas de residuos en la vereda",
-    "buscar:waste container street city"
-  ]
+  "recoleccion-residuos-marcos-juarez-aviso.jpg": "pagina:https://www.mmj.gob.ar/el-lunes-7-y-martes-8-de-diciembre-habra-recoleccion-normal-de-residuos/"
 }
