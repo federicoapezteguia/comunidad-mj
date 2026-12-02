@@ -417,5 +417,11 @@
     "buscar:electricity meter",
     "buscar:electric meter wall house"
   ],
-  "recoleccion-residuos-marcos-juarez-aviso.jpg": "pagina:https://www.mmj.gob.ar/el-lunes-7-y-martes-8-de-diciembre-habra-recoleccion-normal-de-residuos/"
+  "recoleccion-residuos-marcos-juarez-aviso.jpg": "pagina:https://www.mmj.gob.ar/el-lunes-7-y-martes-8-de-diciembre-habra-recoleccion-normal-de-residuos/",
+  "testeos-its-salud-municipal-carpa.jpg": [
+    "buscar:HIV rapid test",
+    "buscar:rapid diagnostic test blood finger",
+    "buscar:HIV testing campaign tent",
+    "buscar:prueba rapida VIH"
+  ]
 }
