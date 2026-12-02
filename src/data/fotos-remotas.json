@@ -393,5 +393,25 @@
     "buscar:Palacio del Congreso de la Nacion Argentina vista general",
     "buscar:Argentine National Congress Palace Buenos Aires facade",
     "buscar:Congreso Nacional Argentino cupula exterior"
+  ],
+  "fumigacion-mosquitos-marcos-juarez.jpg": "pagina:https://www.mmj.gob.ar/el-municipio-de-marcos-juarez-avanza-con-el-plan-de-fumigaciones-en-la-ciudad/",
+  "recoleccion-residuos-marcos-juarez-camion.jpg": "pagina:https://www.mmj.gob.ar/el-lunes-7-y-martes-8-de-diciembre-habra-recoleccion-normal-de-residuos/",
+  "mamografo-movil-apross-unidad.jpg": "pagina:https://prensa.cba.gov.ar/informacion-general/apross-cerca-supero-las-2-000-mamografias-y-amplia-su-alcance-en-el-interior-provincial/",
+  "feria-colectividades-comidas-choripan.jpg": [
+    "buscar:choripan",
+    "buscar:chorizo sandwich Argentina",
+    "buscar:feria gastronomica puesto de comida",
+    "buscar:parrilla chorizos asado"
+  ],
+  "legislatura-cordoba-edificio.jpg": [
+    "buscar:Legislatura de la Provincia de Cordoba",
+    "buscar:Legislatura Cordoba edificio Argentina",
+    "buscar:Palacio Legislativo Cordoba Argentina"
+  ],
+  "medidor-luz-gas-factura-servicios.jpg": [
+    "buscar:medidor de gas",
+    "buscar:gas meter",
+    "buscar:electricity meter",
+    "buscar:electric meter wall house"
   ]
 }
