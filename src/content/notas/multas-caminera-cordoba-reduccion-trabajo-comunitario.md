@@ -1,5 +1,5 @@
 ---
-titulo: "Bajan 40% las multas leves de la Caminera y se podrán pagar con trabajo"
+titulo: "Bajan 40% las multas de la Caminera y se podrán pagar con trabajo"
 bajada: "La Provincia oficializó la rebaja y habilitó cambiar el pago de la sanción por horas de servicio comunitario. También lanzó una aplicación para pedir auxilio en las rutas."
 seccion: cordoba
 etiquetas: [transito, gobierno, seguridad]
@@ -8,13 +8,13 @@ fecha: 2026-11-30T10:40:00-03:00
 foto: ./img/policia-caminera-control-ruta-cordoba.jpg
 fotoAlt: "Efectivo de la Policía Caminera durante un control en la ruta"
 destacada: true
-seoTitulo: "Córdoba baja 40% las multas leves de la Policía Caminera"
-seoDescripcion: "La Provincia redujo un 40% las multas leves de tránsito y permitirá pagarlas con trabajo comunitario. Además lanzó una app para pedir auxilio en la ruta."
+seoTitulo: "Córdoba baja 40% las multas de la Policía Caminera"
+seoDescripcion: "La Provincia redujo un 40% las multas leves y graves de tránsito y permitirá pagarlas con trabajo comunitario. Rige desde el 1 de diciembre."
 ---
 
-El Gobierno de Córdoba oficializó este lunes una rebaja del 40 por ciento en el valor de las multas leves de la Policía Caminera y, por primera vez, habilitó que la sanción económica se reemplace por horas de trabajo comunitario. El anuncio lo hizo el gobernador Martín Llaryora desde el Centro Cívico del Bicentenario.
+El Gobierno de Córdoba oficializó este lunes una rebaja del 40 por ciento en el valor de las multas de la Policía Caminera y, por primera vez, habilitó que la sanción económica se reemplace por horas de trabajo comunitario. El anuncio lo hizo el gobernador Martín Llaryora desde el Centro Cívico del Bicentenario.
 
-La reducción alcanza por ahora a las infracciones consideradas leves y fue presentada como una primera etapa. Desde la Provincia explicaron que el cálculo había quedado desactualizado: el valor de las multas está atado al precio del combustible, que en los últimos años subió por encima del resto de los precios de la economía.
+La reducción rige desde el 1 de diciembre y alcanza a las infracciones leves y a las graves. Las 74 faltas catalogadas como muy graves mantienen su valor original: entre ellas, conducir bajo los efectos de estupefacientes, las picadas, cruzar un semáforo en rojo, fugarse tras un accidente y llevar menores de 10 años en el asiento delantero o arriba de una moto. Desde la Provincia explicaron que el cálculo había quedado desactualizado: el valor de las multas está atado al precio del combustible, que en los últimos años subió por encima del resto de los precios de la economía.
 
 ## Cómo funciona el pago con trabajo
 
