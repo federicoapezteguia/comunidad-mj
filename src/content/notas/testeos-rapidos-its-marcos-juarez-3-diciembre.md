@@ -6,8 +6,8 @@ etiquetas: [salud, municipio]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-02T17:20:00-03:00
-foto: ./img/testeos-its-salud-municipal-carpa.jpg
-fotoAlt: "Test rápido de infecciones de transmisión sexual"
+foto: ./img/testeos-its-marcos-juarez-aviso.jpg
+fotoAlt: "Aviso de la jornada de testeos rápidos de ITS en Marcos Juárez"
 destacada: true
 seoTitulo: "Testeos rápidos y gratuitos de ITS en Marcos Juárez"
 seoDescripcion: "El 3 de diciembre habrá testeos rápidos de VIH, sífilis y hepatitis B en Alem y Belgrano, de 9.30 a 12. Son gratuitos y sin orden médica."
@@ -22,8 +22,6 @@ Además de las pruebas, el equipo de Salud municipal va a brindar consejería y 
 Los testeos son voluntarios, gratuitos y confidenciales, y no requieren orden médica. Eso está establecido por la Ley Nacional 27.675, la norma de respuesta integral al VIH y a las hepatitis virales, que garantiza el acceso al diagnóstico sin intermediarios.
 
 El resultado de un test rápido se obtiene en el momento, con una muestra de sangre de la yema del dedo.
-
-![Flyer de la jornada de testeos rápidos de ITS](./img/testeos-its-marcos-juarez-flyer.jpg)
 
 ## El resto del año también se puede
 
