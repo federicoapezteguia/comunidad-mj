@@ -5,7 +5,7 @@ seccion: marcos-juarez
 etiquetas: [concejo, municipio, politica]
 localidad: marcos-juarez
 autor: redaccion
-fecha: 2026-12-04T17:10:00-03:00
+fecha: 2026-12-04T10:30:00-03:00
 foto: ./img/asuncion-concejo-foresi-presidente.jpg
 fotoAlt: "Los concejales de Marcos Juárez en la Sala de Sesiones tras la asunción"
 destacada: true
