@@ -6,8 +6,8 @@ etiquetas: [eventos, municipio]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-08T09:10:00-03:00
-foto: ./img/arbol-navidad-encendido-plaza-noche.jpg
-fotoAlt: "Árbol de Navidad iluminado en una plaza por la noche"
+foto: ./img/arbol-navidad-patio-alberdi-marcos-juarez.jpg
+fotoAlt: "Árbol de Navidad iluminado en Patio Alberdi, Marcos Juárez"
 destacada: true
 seoTitulo: "Encendido del árbol de Navidad en Marcos Juárez: martes 8 a las 21"
 seoDescripcion: "El árbol de Navidad de Marcos Juárez se enciende este martes 8 de diciembre a las 21 en Patio Alberdi, con villancicos, bendición y Papá Noel."
@@ -19,7 +19,7 @@ Marcos Juárez empieza esta noche su diciembre navideño. El encendido del árbo
 
 La noche arranca con música: un coro de niños y jóvenes, junto a otros músicos invitados, va a cantar villancicos. Después llega la bendición del árbol y, enseguida, el momento que esperan los más chicos, cuando se encienden las luces.
 
-Papá Noel también va a estar en Patio Alberdi para que las familias puedan sacarse fotos con él.
+Papá Noel también va a estar en Patio Alberdi. Los chicos van a poder sacarse fotos con él y entregarle sus cartitas.
 
 ## Un clásico de principio de diciembre
 

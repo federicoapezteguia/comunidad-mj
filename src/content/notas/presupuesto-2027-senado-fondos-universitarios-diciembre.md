@@ -5,8 +5,8 @@ seccion: nacionales
 etiquetas: [politica, gobierno, educacion]
 autor: redaccion
 fecha: 2026-12-08T11:05:00-03:00
-foto: ./img/senado-nacion-recinto-archivo.jpg
-fotoAlt: "Recinto del Senado de la Nación"
+foto: ./img/senado-recinto-presupuesto-2027-vista-alta.jpg
+fotoAlt: "Sesión en el recinto del Senado de la Nación"
 destacada: false
 seoTitulo: "Presupuesto 2027: semana clave en el Senado"
 seoDescripcion: "El Senado define el Presupuesto 2027 con la discusión centrada en el financiamiento universitario. El oficialismo apunta a la sesión del 17 de diciembre."

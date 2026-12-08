@@ -5,8 +5,8 @@ seccion: nacionales
 etiquetas: [economia, sociedad]
 autor: redaccion
 fecha: 2026-12-08T11:20:00-03:00
-foto: ./img/jubilados-cobro-banco-cajero-argentina.jpg
-fotoAlt: "Frente de una sucursal bancaria en Argentina"
+foto: ./img/anses-oficina-atencion-jubilados-tramite.jpg
+fotoAlt: "Jubilados siendo atendidos en una oficina de ANSES"
 destacada: false
 seoTitulo: "ANSES: cuándo cobran los jubilados en diciembre de 2026"
 seoDescripcion: "El pago de jubilaciones de diciembre arranca el miércoles 9 y se extiende hasta el 23, con aguinaldo y bono de $70.000 según terminación de DNI."

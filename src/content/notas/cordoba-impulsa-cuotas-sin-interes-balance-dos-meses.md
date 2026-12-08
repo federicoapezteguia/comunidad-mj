@@ -5,8 +5,8 @@ seccion: cordoba
 etiquetas: [economia, empresas, gobierno]
 autor: redaccion
 fecha: 2026-12-08T10:50:00-03:00
-foto: ./img/inflacion-octubre-supermercado.webp
-fotoAlt: "Interior de un comercio en Argentina"
+foto: ./img/cordobesa-pago-posnet-comercio.jpg
+fotoAlt: "Pago con tarjeta Cordobesa en una terminal de un comercio"
 destacada: false
 seoTitulo: "Córdoba Impulsa: $18.700 millones en cuotas sin interés en dos meses"
 seoDescripcion: "El programa Córdoba Impulsa de cuotas sin interés movilizó $18.700 millones, con más de 123.000 operaciones y 8.380 comercios adheridos."
