@@ -279,6 +279,9 @@ if (d.youtube) {
   .od-h { font-size: 17px; margin-bottom: 14px; }
   .od-lista { display: flex; flex-direction: column; gap: 16px; }
   .od-lista :global(.titulo) { font-size: 14px !important; }
+  /* En "Últimas noticias" la fecha sobra: el listado ya está ordenado por fecha.
+     Se oculta pero queda en el HTML, con su datetime, para buscadores y lectores de pantalla. */
+  .od-lista :global(.cuando) { display: none; }
   .pub-en-nota { margin: 8px 0 30px; }
   /* Te puede interesar: notas recomendadas en el medio del texto */
   .tpi { margin: 10px 0 30px; padding: 16px 18px 18px; border-radius: var(--radio); background: #fff; border-left: 5px solid var(--fucsia); box-shadow: 0 10px 26px -18px rgba(45, 0, 93, 0.55); }
