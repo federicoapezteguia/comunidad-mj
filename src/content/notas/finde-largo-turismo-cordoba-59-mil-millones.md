@@ -58,4 +58,4 @@ El turismo no se agota en las sierras. El movimiento de un fin de semana largo a
 
 Para las localidades que viven del turismo, estos cuatro días marcan el arranque de la temporada que se extiende hasta marzo.
 
-![El Dique San Roque, uno de los paisajes clásicos de las sierras cordobesas](./img/dique-san-roque-cordoba-sierras.jpg)
+![Villa Carlos Paz y el lago San Roque, vistos desde las sierras](./img/dique-san-roque-cordoba-sierras.jpg)
