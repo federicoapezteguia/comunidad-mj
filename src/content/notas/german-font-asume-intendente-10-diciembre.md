@@ -21,6 +21,8 @@ El acto es a las 20 en la Plaza Centenario, sobre Hermanas Vicentinas entre Riva
 
 Si el tiempo no acompaña, la ceremonia se traslada a la Sociedad Italiana y mantiene el mismo horario.
 
+![Invitación al acto de asunción del nuevo intendente de Marcos Juárez](./img/invitacion-asuncion-german-font-plaza-centenario.jpg)
+
 El juramento se lo va a tomar el propio Foresi, elegido presidente del cuerpo la semana pasada, cuando el Concejo renovó sus nueve bancas.
 
 ## El gabinete ya tiene nombres
