@@ -42,8 +42,6 @@ La ciudad de Córdoba tuvo un promedio del 80%, que llegó al 95% en los hoteles
 
 El mayor nivel de ocupación se registró el sábado 5, empujado sobre todo por el recital de Milo J en la capital, que movió visitantes de toda la provincia y de fuera de ella.
 
-![Estadio colmado durante un recital en la ciudad de Córdoba](./img/recital-kempes-noche-publico-cordoba.jpg)
-
 La agenda de eventos volvió a ser determinante. Además del show, tiraron del movimiento el Encuentro Nacional de Pintores en Achiras y el Campeonato de Enduro en Embalse.
 
 ## La lectura oficial
