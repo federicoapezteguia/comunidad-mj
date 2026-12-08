@@ -1,21 +1,27 @@
 ---
-titulo: "Germán Font asume el miércoles como intendente"
-bajada: "El traspaso de mando se concreta el 10 de diciembre. Le tomará juramento Eduardo Foresi, flamante presidente del Concejo, y el gabinete ya está confirmado."
+titulo: "Font asume el jueves a las 20 en la Plaza Centenario"
+bajada: "El acto es abierto a todos los vecinos. Le toma juramento Eduardo Foresi, presidente del Concejo, y si el tiempo no acompaña se traslada a la Sociedad Italiana."
 seccion: marcos-juarez
 etiquetas: [municipio, politica, gobierno]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-08T09:20:00-03:00
-foto: ./img/municipalidad-marcos-juarez-frente.jpg
-fotoAlt: "Frente del Palacio Municipal de Marcos Juárez"
+foto: ./img/german-font-asuncion-despacho-banderas.jpg
+fotoAlt: "Germán Font, intendente electo de Marcos Juárez"
 destacada: true
 seoTitulo: "Germán Font asume como intendente de Marcos Juárez"
-seoDescripcion: "El miércoles 10 de diciembre asume Germán Font como intendente de Marcos Juárez. Le toma juramento Eduardo Foresi y el gabinete ya está confirmado."
+seoDescripcion: "Germán Font asume como intendente de Marcos Juárez el jueves 10 de diciembre a las 20 en la Plaza Centenario. El acto es abierto a los vecinos."
 ---
 
-Marcos Juárez cambia de gobierno este miércoles. Germán Font asume como intendente el 10 de diciembre y arranca un mandato de cuatro años al frente del municipio.
+Marcos Juárez cambia de gobierno este jueves. Germán Font asume como intendente el 10 de diciembre y arranca un mandato de cuatro años al frente del municipio.
 
-El juramento se lo va a tomar Eduardo Foresi, elegido presidente del Concejo Deliberante la semana pasada, cuando el cuerpo renovó sus nueve bancas.
+## Dónde y a qué hora
+
+El acto es a las 20 en la Plaza Centenario, sobre Hermanas Vicentinas entre Rivadavia Este y J. C. González Este. La invitación la cursó el presidente del Concejo Deliberante, Eduardo Foresi, y está abierta a todos los vecinos que quieran acompañar.
+
+Si el tiempo no acompaña, la ceremonia se traslada a la Sociedad Italiana y mantiene el mismo horario.
+
+El juramento se lo va a tomar el propio Foresi, elegido presidente del cuerpo la semana pasada, cuando el Concejo renovó sus nueve bancas.
 
 ## El gabinete ya tiene nombres
 

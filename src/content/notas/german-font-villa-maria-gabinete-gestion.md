@@ -27,4 +27,4 @@ Villa María es una de las ciudades del interior cordobés que más se cita cuan
 
 La visita se suma a las reuniones que el intendente electo mantuvo en las últimas semanas en Córdoba y en la propia ciudad, mientras se cerraba el traspaso con la gestión saliente.
 
-El miércoles 10 Font asume en Marcos Juárez, con el gabinete ya confirmado y el Concejo Deliberante constituido desde el 3 de diciembre.
+El jueves 10 Font asume en Marcos Juárez, con el gabinete ya confirmado y el Concejo Deliberante constituido desde el 3 de diciembre.
