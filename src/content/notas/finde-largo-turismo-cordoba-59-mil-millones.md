@@ -57,3 +57,5 @@ Atribuyó el desempeño al trabajo conjunto entre el sector público y el privad
 El turismo no se agota en las sierras. El movimiento de un fin de semana largo arrastra consumo en rutas, estaciones de servicio y paradores de toda la provincia, y buena parte de quienes viajan salen desde ciudades del este cordobés como Marcos Juárez.
 
 Para las localidades que viven del turismo, estos cuatro días marcan el arranque de la temporada que se extiende hasta marzo.
+
+![El Dique San Roque, uno de los paisajes clásicos de las sierras cordobesas](./img/dique-san-roque-cordoba-sierras.jpg)

@@ -7,7 +7,7 @@ localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-08T09:10:00-03:00
 foto: ./img/arbol-navidad-patio-alberdi-marcos-juarez.jpg
-fotoAlt: "Árbol de Navidad iluminado en Patio Alberdi, Marcos Juárez"
+fotoAlt: "Encendido del árbol de Navidad en Patio Alberdi, Marcos Juárez"
 destacada: true
 seoTitulo: "Encendido del árbol de Navidad en Marcos Juárez: martes 8 a las 21"
 seoDescripcion: "El árbol de Navidad de Marcos Juárez se enciende este martes 8 de diciembre a las 21 en Patio Alberdi, con villancicos, bendición y Papá Noel."
