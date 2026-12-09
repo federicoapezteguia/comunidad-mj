@@ -2,6 +2,11 @@
   "canalId": "UCodsF2bJD3tqXWPjZyKhmIA",
   "videos": [
     {
+      "id": "iNx7EluImtc",
+      "titulo": "¡Tan Biónica volvió a Rosario y se vivió una Noche Mágica!",
+      "fecha": "2026-12-09T15:21:58+00:00"
+    },
+    {
       "id": "nVbJvIFKnhY",
       "titulo": "¡Multishop te resuelve tu mediodía!",
       "fecha": "2026-11-20T16:29:23+00:00"
@@ -55,11 +60,6 @@
       "id": "Swl-dNK2UgI",
       "titulo": "¡La Comunidad presente en el reconocimiento a los deportistas Rosarinos!",
       "fecha": "2026-09-29T15:16:18+00:00"
-    },
-    {
-      "id": "41m9lK8LM1I",
-      "titulo": "¿Qué bebida se toma el fin de semana para recibir la primavera?",
-      "fecha": "2026-09-25T16:45:17+00:00"
     }
   ]
 }
