@@ -1,29 +1,16 @@
 ---
 // Logo de la señal: FM 99.9 Marcos Juárez – Comunidad FAN (PNG transparente).
-// En diciembre le aparece un gorro de Navidad encima. El gorro es un SVG aparte,
-// no toca el PNG: cuando termina diciembre deja de dibujarse solo.
+// En diciembre se le apoya un gorro encima. El gorro es un SVG aparte: el PNG no se toca.
 import { SITE } from '../config';
+import { esNavidad } from '../lib/navidad';
+import GorroNavidad from './GorroNavidad.astro';
 interface Props { tam?: 'normal' | 'chico' }
 const { tam = 'normal' } = Astro.props;
 const l = SITE.logoSenal;
-const esDiciembre = new Date().getMonth() === 11;
 ---
 <span class:list={['marco', tam]}>
   <img src={l.src} alt={l.alt} title={l.titulo} width={l.w} height={l.h} class="logo" fetchpriority="high" />
-  {esDiciembre && (
-    <svg class="gorro" viewBox="0 0 124 76" aria-hidden="true" focusable="false">
-      <defs>
-        <linearGradient id="gorro-rojo" x1="0.2" y1="0" x2="0.5" y2="1">
-          <stop offset="0" stop-color="#ee3347" />
-          <stop offset="1" stop-color="#a30f1e" />
-        </linearGradient>
-      </defs>
-      <path d="M 102 52 C 100 16, 70 2, 42 8 C 26 11, 13 20, 7 31 C 21 33, 34 38, 43 52 Z"
-            fill="url(#gorro-rojo)" stroke="#860b16" stroke-width="2.5" stroke-linejoin="round" />
-      <rect x="24" y="46" width="86" height="21" rx="10.5" fill="#fff" stroke="#ddd8e6" stroke-width="2" />
-      <circle cx="8" cy="31" r="12" fill="#fff" stroke="#ddd8e6" stroke-width="2" />
-    </svg>
-  )}
+  {esNavidad() && <GorroNavidad class="gorro-logo" />}
 </span>
 
 <style>
@@ -31,11 +18,9 @@ const esDiciembre = new Date().getMonth() === 11;
   .logo { height: 92px; width: auto; display: block; filter: drop-shadow(0 2px 6px rgba(45, 0, 93, 0.25)); }
   .chico .logo { height: 56px; }
   /* El gorro se mide en % del logo, así acompaña cualquier tamaño sin recalcular nada. */
-  .gorro {
-    position: absolute; left: 4%; top: -12%; width: 62%; height: auto;
+  .marco :global(.gorro-logo) {
+    left: 4%; top: -12%; width: 62%;
     transform: rotate(-10deg); transform-origin: 50% 70%;
-    pointer-events: none;
-    filter: drop-shadow(0 2px 5px rgba(45, 0, 93, 0.3));
   }
   @media (max-width: 480px) {
     .logo { height: 54px; }

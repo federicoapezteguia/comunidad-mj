@@ -5,6 +5,8 @@ import { getImage } from 'astro:assets';
 import { ClientRouter } from 'astro:transitions';
 import type { ImageMetadata } from 'astro';
 import Header from '../components/Header.astro';
+import Guirnalda from '../components/Guirnalda.astro';
+import { esNavidad } from '../lib/navidad';
 import Footer from '../components/Footer.astro';
 import BarraEnVivo from '../components/BarraEnVivo.astro';
 import { SITE } from '../config';
@@ -148,6 +150,7 @@ const organizacion = {
   </head>
   <body>
     <a href="#contenido" class="saltar">Saltar al contenido</a>
+    {!sinMarco && esNavidad() && <Guirnalda />}
     {!sinMarco && <Header />}
     <main id="contenido">
       <slot />
