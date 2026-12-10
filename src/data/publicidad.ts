@@ -36,6 +36,13 @@ export const BANNERS: Record<EspacioId, Banner[]> = {
       imagen: '/banners/la-paulina-disproal-franja.webp',
       imagenMovil: '/banners/la-paulina-disproal-franja-movil.webp',
     },
+    {
+      anunciante: 'Estudio Jurídico Luis Bottacin, abogado – Francisco Beiró 516, Marcos Juárez',
+      imagen: '/banners/estudio-juridico-luis-bottacin-franja.webp',
+      imagenMovil: '/banners/estudio-juridico-luis-bottacin-franja-movil.webp',
+      // Falta el número de WhatsApp: cuando esté, va acá como
+      // enlace: 'https://wa.me/549XXXXXXXXXX'
+    },
   ],
   lateral: [
     {
@@ -49,14 +56,6 @@ export const BANNERS: Record<EspacioId, Banner[]> = {
       anunciante: "Los Tano's – Parrilla y comedor",
       imagen: '/banners/los-tanos-parrilla-comedor.webp',
       enlace: 'https://www.instagram.com/lostanosmsjz/',
-      w: 600,
-      h: 600,
-    },
-    {
-      anunciante: 'Estudio Jurídico Luis Bottacin, abogado – Francisco Beiró 516, Marcos Juárez',
-      imagen: '/banners/estudio-juridico-luis-bottacin.webp',
-      // Falta el número de WhatsApp: cuando esté, va acá como
-      // enlace: 'https://wa.me/549XXXXXXXXXX'
       w: 600,
       h: 600,
     },
