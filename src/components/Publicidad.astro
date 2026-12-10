@@ -4,8 +4,11 @@ interface Props { espacio: EspacioId; class?: string; orden?: number }
 const { espacio, class: clase, orden = 0 } = Astro.props;
 const hoy = new Date().toISOString().slice(0, 10);
 const vigentes = BANNERS[espacio].filter((b) => (!b.desde || b.desde <= hoy) && (!b.hasta || b.hasta >= hoy));
-// Si un espacio tiene varios anunciantes, cada ubicación (orden) muestra uno distinto
-const b = vigentes.length ? vigentes[orden % vigentes.length] : undefined;
+// Si un espacio tiene varios anunciantes, cada ubicación (orden) muestra uno distinto.
+// Además se corre una posición por día, así todos pasan por todas las ubicaciones:
+// con más anunciantes que lugares, ninguno queda siempre afuera.
+const dia = Math.floor(Date.parse(hoy) / 86400000);
+const b = vigentes.length ? vigentes[(orden + dia) % vigentes.length] : undefined;
 const m = MEDIDAS[espacio];
 const ratio = b?.w && b?.h ? `${b.w} / ${b.h}` : `${m.w} / ${m.h}`;
 const ratioMovil = b?.w && b?.h ? ratio : m.wMovil ? `${m.wMovil} / ${m.hMovil}` : ratio;
