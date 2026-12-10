@@ -36,13 +36,6 @@ export const BANNERS: Record<EspacioId, Banner[]> = {
       imagen: '/banners/la-paulina-disproal-franja.webp',
       imagenMovil: '/banners/la-paulina-disproal-franja-movil.webp',
     },
-    {
-      anunciante: 'Estudio Jurídico Luis Bottacin, abogado – Francisco Beiró 516, Marcos Juárez',
-      imagen: '/banners/estudio-juridico-luis-bottacin-franja.webp',
-      imagenMovil: '/banners/estudio-juridico-luis-bottacin-franja-movil.webp',
-      // Falta el número de WhatsApp: cuando esté, va acá como
-      // enlace: 'https://wa.me/549XXXXXXXXXX'
-    },
   ],
   lateral: [
     {
@@ -91,6 +84,13 @@ export const BANNERS: Record<EspacioId, Banner[]> = {
       imagen: '/banners/farmacia-bosio-scortichini.webp',
       imagenMovil: '/banners/farmacia-bosio-scortichini-movil.webp',
       enlace: 'https://www.instagram.com/farmacia.bosioscortichini/',
+    },
+    {
+      anunciante: 'Estudio Jurídico Luis Bottacin, abogado – Francisco Beiró 516, Marcos Juárez',
+      imagen: '/banners/estudio-juridico-luis-bottacin-horizontal.webp',
+      imagenMovil: '/banners/estudio-juridico-luis-bottacin-horizontal-movil.webp',
+      // Falta el número de WhatsApp: cuando esté, va acá como
+      // enlace: 'https://wa.me/549XXXXXXXXXX'
     },
   ],
 };
