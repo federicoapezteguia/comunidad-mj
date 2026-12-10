@@ -165,6 +165,9 @@ const jsonLd = [
     </div>
   </section>
 
+  {/* Segunda franja ancha: así los dos anunciantes del espacio se ven en la misma portada */}
+  <section class="wrap bloque" aria-label="Publicidad"><Publicidad espacio="horizontal" orden={1} /></section>
+
   {esp.length > 0 && (
     <section class="wrap bloque" aria-labelledby="h-esp">
       <h2 id="h-esp" class="sec-h"><a href="/espectaculos/">{SECCIONES.espectaculos.nombre}</a><a href="/espectaculos/" class="mas">Ver todas</a></h2>
