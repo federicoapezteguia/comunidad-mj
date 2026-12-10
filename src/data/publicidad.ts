@@ -52,6 +52,14 @@ export const BANNERS: Record<EspacioId, Banner[]> = {
       w: 600,
       h: 600,
     },
+    {
+      anunciante: 'Estudio Jurídico Luis Bottacin, abogado – Francisco Beiró 516, Marcos Juárez',
+      imagen: '/banners/estudio-juridico-luis-bottacin.webp',
+      // Falta el número de WhatsApp: cuando esté, va acá como
+      // enlace: 'https://wa.me/549XXXXXXXXXX'
+      w: 600,
+      h: 600,
+    },
   ],
   'lateral-largo': [],
   'en-nota': [
