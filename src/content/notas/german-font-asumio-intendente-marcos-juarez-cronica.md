@@ -6,8 +6,8 @@ etiquetas: [municipio, politica, gobierno]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-11T07:40:00-03:00
-foto: ./img/font-asuncion-llaryora-autoridades.jpg
-fotoAlt: "Germán Font con la banda de intendente, junto a Martín Llaryora y Daniel Passerini en la Plaza Centenario"
+foto: ./img/font-asuncion-discurso-atril.jpg
+fotoAlt: "Germán Font, con la banda de intendente, durante su discurso de asunción"
 destacada: true
 seoTitulo: "Germán Font asumió como intendente de Marcos Juárez"
 seoDescripcion: "Germán Font juró como intendente de Marcos Juárez en la Plaza Centenario, ante Eduardo Foresi y con la presencia del gobernador Martín Llaryora."
@@ -29,7 +29,7 @@ En su discurso, breve, Font llamó a superar las divisiones e hizo una convocato
 
 El tono fue el mismo que venía usando desde la campaña: una gestión que se defina por estar en la calle más que por los anuncios.
 
-![Germán Font durante su discurso de asunción](./img/font-asuncion-discurso-atril.jpg)
+![Germán Font con la banda de intendente, junto a Martín Llaryora y Daniel Passerini](./img/font-asuncion-llaryora-autoridades.jpg)
 
 ## Llaryora, en la plaza
 
