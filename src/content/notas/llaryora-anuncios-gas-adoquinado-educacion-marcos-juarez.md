@@ -6,8 +6,8 @@ etiquetas: [obras, gobierno, educacion, municipio]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-11T15:40:00-03:00
-foto: ./img/llaryora-font-ipea-209-anuncios-marcos-juarez.jpg
-fotoAlt: "Martín Llaryora y Germán Font durante los anuncios en Marcos Juárez"
+foto: ./img/llaryora-font-entrega-notebooks-marcos-juarez.jpg
+fotoAlt: "Alumnos con sus notebooks junto a Llaryora, Font y autoridades educativas en Marcos Juárez"
 destacada: true
 seoTitulo: "Llaryora anunció obras de gas y adoquinado en Marcos Juárez"
 seoDescripcion: "El gobernador anunció en Marcos Juárez $330 millones para obras de gas en el barrio San José, $300 millones para adoquinado y 20 viviendas de Córdoba Hogar."
@@ -48,6 +48,8 @@ Dentro del programa TecnoPresente, el gobernador y el ministro de Educación ent
 - **IPEM N.º 93 República del Perú:** 20 y un carro
 - **Escuela Experimental con Énfasis en TIC (ProA):** 20 y un carro
 - **Escuela Mariano Moreno:** 10 notebooks
+
+![Martín Llaryora durante el acto de entrega del programa TecnoPresente](./img/llaryora-discurso-tecnopresente-marcos-juarez.jpg)
 
 El ministro Horacio Ferreyra señaló que la entrega forma parte del compromiso de actualizar todos los laboratorios de informática de la provincia.
 
