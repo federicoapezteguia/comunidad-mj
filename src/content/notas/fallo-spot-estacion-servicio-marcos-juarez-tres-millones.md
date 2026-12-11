@@ -6,8 +6,8 @@ etiquetas: [policiales, sociedad]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-11T08:05:00-03:00
-foto: ./img/tribunales-justicia-federal-cordoba-edificio.jpg
-fotoAlt: "Edificio de tribunales en la provincia de Córdoba"
+foto: ./img/spot-estacion-servicio-portada-difuminada.jpg
+fotoAlt: "Imagen difuminada de los fotogramas del video publicitario que motivó la causa"
 destacada: false
 seoTitulo: "Fallo por el spot de una estación de servicio de Marcos Juárez"
 seoDescripcion: "La Justicia Federal de Bell Ville homologó un acuerdo de $3 millones por el video publicitario de una estación de servicio de Marcos Juárez."
