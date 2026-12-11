@@ -6,8 +6,8 @@ etiquetas: [municipio, politica, gobierno]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-11T07:40:00-03:00
-foto: ./img/german-font-asuncion-plaza-centenario-llaryora.jpg
-fotoAlt: "Acto de asunción de Germán Font en la Plaza Centenario de Marcos Juárez"
+foto: ./img/font-asuncion-llaryora-autoridades.jpg
+fotoAlt: "Germán Font con la banda de intendente junto al gobernador Llaryora en la Plaza Centenario"
 destacada: true
 seoTitulo: "Germán Font asumió como intendente de Marcos Juárez"
 seoDescripcion: "Germán Font juró como intendente de Marcos Juárez en la Plaza Centenario, ante Eduardo Foresi y con la presencia del gobernador Martín Llaryora."
@@ -15,7 +15,13 @@ seoDescripcion: "Germán Font juró como intendente de Marcos Juárez en la Plaz
 
 Marcos Juárez tiene nuevo intendente. Germán Font juró el jueves a la noche en la Plaza Centenario y quedó al frente del municipio para el período 2026-2030.
 
-El juramento se lo tomó Eduardo Foresi, presidente del Concejo Deliberante, tal como estaba previsto desde que el cuerpo renovó sus bancas la semana pasada. Enseguida, Sara Majorel le colocó la banda que simboliza el cargo y cerró así cuatro años de gestión.
+El juramento se lo tomó Eduardo Foresi, presidente del Concejo Deliberante, tal como estaba previsto desde que el cuerpo renovó sus bancas la semana pasada.
+
+![Germán Font jura con la mano sobre la Biblia durante el acto de asunción](./img/font-jura-biblia-foresi-majorel.jpg)
+
+Enseguida, Sara Majorel le colocó la banda que simboliza el cargo y cerró así cuatro años de gestión. El abrazo entre los dos fue uno de los momentos más aplaudidos de la noche.
+
+![Germán Font y Sara Majorel se abrazan tras el traspaso de mando](./img/font-abrazo-sara-majorel.jpg)
 
 ## Un llamado a trabajar juntos
 
@@ -23,9 +29,13 @@ En su discurso, breve, Font llamó a superar las divisiones e hizo una convocato
 
 El tono fue el mismo que venía usando desde la campaña: una gestión que se defina por estar en la calle más que por los anuncios.
 
+![Germán Font durante su discurso de asunción](./img/font-asuncion-discurso-atril.jpg)
+
 ## Llaryora, en la plaza
 
 El gobernador Martín Llaryora participó de la ceremonia y comprometió el apoyo pleno de la Provincia a la gestión que arranca.
+
+![Saludo entre Germán Font, el gobernador Llaryora y autoridades presentes en el acto](./img/font-asuncion-saludo-llaryora.jpg)
 
 No es un dato menor para la ciudad. Font llega al municipio sin haber competido bajo el sello del oficialismo provincial —Generación MJ es un espacio local— pero con una relación ya encaminada con el Panal, que en los últimos meses reforzó el hospital Abel Ayerza y sumó a la ciudad al plan provincial de viviendas.
 
