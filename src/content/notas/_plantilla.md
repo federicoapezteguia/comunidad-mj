@@ -5,7 +5,7 @@
 
 titulo: "Título de la nota (hasta 120 caracteres, con la búsqueda principal)"
 bajada: "Una o dos oraciones con el dato principal y por qué importa."
-seccion: marcos-juarez        # marcos-juarez | cordoba | nacionales | musica | on-demand | contenido-de-marca
+seccion: marcos-juarez        # marcos-juarez | cordoba | nacionales | musica | contenido-de-marca
 etiquetas: [municipio]        # ver la lista en src/data/etiquetas.ts
 localidad: marcos-juarez      # opcional, ver src/data/etiquetas.ts
 autor: redaccion              # ver src/content/autores.json

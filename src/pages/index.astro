@@ -47,7 +47,6 @@ const nac = tomar(deSeccion('nacionales'), 10);
 const dep = tomar(deSeccion('deportes'), 6);
 const mus = tomar(deSeccion('musica'), 9);
 const esp = tomar(deSeccion('espectaculos'), 10);
-const od = tomar(deSeccion('on-demand'), 10);
 const marca = todas.filter((n) => n.data.patrocinado).slice(0, 2);
 const ultimas = noticias.slice(0, 5);
 
@@ -177,15 +176,6 @@ const jsonLd = [
 
   <YouTubeFan />
 
-  {od.length > 0 && (
-    <section class="franja-od" aria-labelledby="h-od">
-      <div class="wrap">
-        <h2 id="h-od" class="sec-h claro"><a href="/on-demand/">On Demand</a><a href="/on-demand/" class="mas">Ver todo</a></h2>
-        <Carrusel visibles={4} oscuro etiqueta="On Demand">{od.map((n) => <TarjetaNota nota={n} variante="video" />)}</Carrusel>
-      </div>
-    </section>
-  )}
-
   {marca.length > 0 && (
     <section class="wrap bloque" aria-labelledby="h-marca">
       <h2 id="h-marca" class="sec-h">Contenido de marca</h2>
@@ -302,7 +292,6 @@ const jsonLd = [
   .lista-comp { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 22px 28px; }
   .lista-comp :global(.cuando) { display: none; }
 
-  .franja-od { margin-top: 56px; background: var(--violeta); padding: 48px 0 56px; }
   .sec-h.claro { color: #fff; border-bottom-color: var(--fucsia); }
   .sec-h.claro .mas { color: var(--amarillo); }
 
