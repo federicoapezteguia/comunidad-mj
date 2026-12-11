@@ -7,7 +7,7 @@ localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-11T07:40:00-03:00
 foto: ./img/font-asuncion-llaryora-autoridades.jpg
-fotoAlt: "Germán Font con la banda de intendente junto al gobernador Llaryora en la Plaza Centenario"
+fotoAlt: "Germán Font con la banda de intendente, junto a Martín Llaryora y Daniel Passerini en la Plaza Centenario"
 destacada: true
 seoTitulo: "Germán Font asumió como intendente de Marcos Juárez"
 seoDescripcion: "Germán Font juró como intendente de Marcos Juárez en la Plaza Centenario, ante Eduardo Foresi y con la presencia del gobernador Martín Llaryora."
@@ -33,9 +33,9 @@ El tono fue el mismo que venía usando desde la campaña: una gestión que se de
 
 ## Llaryora, en la plaza
 
-El gobernador Martín Llaryora participó de la ceremonia y comprometió el apoyo pleno de la Provincia a la gestión que arranca.
+El gobernador Martín Llaryora participó de la ceremonia y comprometió el apoyo pleno de la Provincia a la gestión que arranca. Lo acompañaron el intendente de la ciudad de Córdoba, Daniel Passerini, y el ministro jefe de Gabinete, Manuel Calvo, que había recibido a Font en su despacho una semana antes del traspaso.
 
-![Saludo entre Germán Font, el gobernador Llaryora y autoridades presentes en el acto](./img/font-asuncion-saludo-llaryora.jpg)
+![Saludo entre Germán Font, Martín Llaryora y Daniel Passerini durante el acto](./img/font-asuncion-saludo-llaryora.jpg)
 
 No es un dato menor para la ciudad. Font llega al municipio sin haber competido bajo el sello del oficialismo provincial —Generación MJ es un espacio local— pero con una relación ya encaminada con el Panal, que en los últimos meses reforzó el hospital Abel Ayerza y sumó a la ciudad al plan provincial de viviendas.
 
