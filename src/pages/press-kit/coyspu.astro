@@ -33,12 +33,7 @@ const temas = [
   {
     titulo: 'Los servicios menos conocidos',
     texto:
-      'Entre agua y cloacas se pierden de vista los demás: análisis de agua, alarmas, salud, servicios sociales, apoyo escolar, el sistema de financiación. Muchos socios no saben que los tienen a mano.',
-  },
-  {
-    titulo: 'El Parque Solar Comunitario',
-    texto:
-      'La obra junto a la Cooperadora del INTA, la Mutual, la Cooperativa Eléctrica de General Roca y el municipio. Es la clase de noticia que posiciona a la cooperativa más allá del servicio.',
+      'Entre agua y cloacas se pierden de vista los demás: análisis de agua, alarmas, salud, servicios sociales, apoyo escolar, el sistema de financiación. Muchos vecinos no saben que los tienen a mano.',
   },
 ];
 
@@ -82,7 +77,7 @@ const canales = [
     donde: 'En redes',
     sub: '@comunidadfan.mj',
     que: 'Publicaciones en el feed e historias con enlace.',
-    como: 'Le llega al teléfono y lo comparte con otros socios el mismo día.',
+    como: 'Le llega al teléfono y lo comparte con otros vecinos el mismo día.',
   },
 ];
 
@@ -122,7 +117,7 @@ const institucional = [
   },
   {
     titulo: 'Cuánto dura',
-    texto: 'Queda publicada para siempre y aparece en el buscador cuando un socio pregunta por el tema meses después.',
+    texto: 'Queda publicada para siempre y aparece en el buscador cuando un vecino pregunta por el tema meses después.',
   },
   {
     titulo: 'Cómo se identifica',
@@ -141,9 +136,9 @@ const institucional = [
 
     <section class="hero" aria-labelledby="h-hero">
       <p class="volanta">Propuesta de difusión · COYSPU</p>
-      <h1 id="h-hero">La información de la cooperativa, donde los socios ya la están buscando</h1>
+      <h1 id="h-hero">La información de la cooperativa, donde los vecinos ya la están buscando</h1>
       <p class="entrada">
-        Cuando hay un corte de agua, una obra en la calle o una asamblea, el socio no entra a la web
+        Cuando hay un corte de agua, una obra en la calle o una asamblea, el vecino no entra a la web
         de la cooperativa: prende la radio que tiene al lado o abre el diario desde el celular. Ahí
         estamos todos los días, con la información de Marcos Juárez.
       </p>
@@ -157,11 +152,11 @@ const institucional = [
 
     <section class="bloque" aria-labelledby="h-temas">
       <p class="volanta">Qué hay para contar</p>
-      <h2 id="h-temas">Media docena de cosas que los socios querrían saber antes</h2>
+      <h2 id="h-temas">Cinco cosas que los vecinos querrían saber antes</h2>
       <p class="intro">
         COYSPU acaba de cumplir 50 años y lleva diez servicios a la ciudad. La cooperativa ya tiene
-        sus propios canales con el socio: el mostrador, la factura, el teléfono. Lo que falta es el
-        lugar donde esa información aparece sola, entre las noticias del día, sin que el socio tenga
+        sus propios canales con el vecino: el mostrador, la factura, el teléfono. Lo que falta es el
+        lugar donde esa información aparece sola, entre las noticias del día, sin que el vecino tenga
         que ir a buscarla.
       </p>
       <ul class="tarjetas tres">
@@ -198,14 +193,14 @@ const institucional = [
       <div class="tabla-cont">
         <table class="tabla">
           <thead>
-            <tr><th>Dónde</th><th>Qué se publica</th><th>Cómo llega al socio</th></tr>
+            <tr><th>Dónde</th><th>Qué se publica</th><th>Cómo llega al vecino</th></tr>
           </thead>
           <tbody>
             {canales.map((c) => (
               <tr>
                 <th scope="row">{c.donde}<span class="sub">{c.sub}</span></th>
                 <td data-rotulo="Qué se publica">{c.que}</td>
-                <td data-rotulo="Cómo llega al socio">{c.como}</td>
+                <td data-rotulo="Cómo llega al vecino">{c.como}</td>
               </tr>
             ))}
           </tbody>
@@ -219,7 +214,7 @@ const institucional = [
       <p class="intro">
         En la 99.9 se repite la transmisión de la cabecera de Rosario y la difusión local se emite por
         spots grabados. La misma programación que sale por la FM se escucha online en
-        comunidadfanmj.com.ar: el mismo aviso llega al socio del dial y a quien está trabajando afuera
+        comunidadfanmj.com.ar: el mismo aviso llega al vecino del dial y a quien está trabajando afuera
         o sigue la radio desde el celular.
       </p>
       <ul class="tarjetas tres">
@@ -276,9 +271,9 @@ const institucional = [
       <h2 id="h-inst">Una nota entera para explicar bien algo</h2>
       <p class="intro">
         Hay cosas que no entran en un spot de treinta segundos: una ampliación de red explicada calle
-        por calle, un cambio en la facturación, el balance del ejercicio contado sin tecnicismos, el
-        avance del Parque Solar. Para eso está la nota: la escribe la redacción, con fotos, y se
-        publica como cualquier otra.
+        por calle, un cambio en la facturación, el balance del ejercicio contado sin tecnicismos, una
+        campaña de uso responsable del agua. Para eso está la nota: la escribe la redacción, con
+        fotos, y se publica como cualquier otra.
       </p>
       <ul class="tarjetas cuatro">
         {institucional.map((c) => (
