@@ -13,7 +13,7 @@ const temas = [
   {
     titulo: 'Cortes programados',
     texto:
-      'Un corte de agua avisado con un día de anticipación genera la mitad de los llamados que uno avisado cuando ya pasó. La radio lo saca en el momento y el sitio lo deja escrito.',
+      'Un corte avisado con anticipación le ordena el día al vecino y descomprime la atención al público. La radio lo anuncia en el momento y el sitio lo deja por escrito.',
   },
   {
     titulo: 'Obras en la red',
@@ -23,7 +23,7 @@ const temas = [
   {
     titulo: 'Asambleas y balance',
     texto:
-      'La convocatoria con tiempo y en los dos canales, y después una nota que cuente en criollo qué se aprobó. La participación mejora cuando se entiende de qué se trata.',
+      'La convocatoria con tiempo y en los dos canales, y después una nota que comunique de manera clara y accesible qué se aprobó. La participación mejora cuando se entiende de qué se trata.',
   },
   {
     titulo: 'Facturación y pagos',
@@ -46,7 +46,7 @@ const caminos = [
   {
     titulo: 'La radio online',
     texto:
-      'La misma programación que sale por la FM 99.9 se escucha online en comunidadfanmj.com.ar, desde cualquier teléfono o computadora. Rompe el límite de la antena.',
+      'La misma programación que sale por la FM 99.9 se escucha online en comunidadfanmj.com.ar, desde cualquier teléfono o computadora. La escucha deja de estar atada al alcance de la antena.',
   },
   {
     titulo: 'Las redes',
@@ -56,7 +56,7 @@ const caminos = [
   {
     titulo: 'El sitio',
     texto:
-      'Cada nota queda publicada y aparece en el buscador meses después. Es el único de los cuatro que sigue trabajando cuando ya nadie lo está mirando.',
+      'Cada nota queda disponible para consulta y aparece en el buscador meses después. Es el único de los cuatro que sigue trabajando cuando ya nadie lo está mirando.',
   },
 ];
 
@@ -117,12 +117,12 @@ const institucional = [
   },
   {
     titulo: 'Cuánto dura',
-    texto: 'Queda publicada para siempre y aparece en el buscador cuando un vecino pregunta por el tema meses después.',
+    texto: 'Queda disponible para consulta de forma permanente y aparece en el buscador cuando un vecino pregunta por el tema meses después.',
   },
   {
     titulo: 'Cómo se identifica',
     texto:
-      'Va señalada como contenido institucional. Esa transparencia es lo que hace que el lector la lea igual que una nota más.',
+      'Va señalada como contenido institucional, de modo que el lector distingue con claridad entre la comunicación de la entidad y la cobertura periodística del sitio.',
   },
 ];
 ---
@@ -154,10 +154,10 @@ const institucional = [
       <p class="volanta">Qué hay para contar</p>
       <h2 id="h-temas">Cinco cosas que los vecinos querrían saber antes</h2>
       <p class="intro">
-        COYSPU acaba de cumplir 50 años y lleva diez servicios a la ciudad. La cooperativa ya tiene
-        sus propios canales con el vecino: el mostrador, la factura, el teléfono. Lo que falta es el
-        lugar donde esa información aparece sola, entre las noticias del día, sin que el vecino tenga
-        que ir a buscarla.
+        COYSPU acaba de cumplir 50 años y lleva diez servicios a la ciudad. La cooperativa ya cuenta
+        con canales propios —el mostrador, la factura, el teléfono—, y esta propuesta los complementa:
+        suma un lugar donde la misma información circula entre las noticias del día y alcanza también
+        a quien no pasó por la oficina.
       </p>
       <ul class="tarjetas tres">
         {temas.map((t) => (
@@ -303,7 +303,7 @@ const institucional = [
 
     <section class="cierre" aria-labelledby="h-cierre">
       <h2 id="h-cierre">Quedamos a disposición para lo que haga falta comunicar</h2>
-      <p>Para coordinar, sacarse una duda o conocernos personalmente.</p>
+      <p>Para coordinar, resolver cualquier consulta o concertar una reunión.</p>
       <a href={wa} class="boton boton-amarillo" target="_blank" rel="noopener">
         Escribir por WhatsApp · {SITE.whatsappComercialVisible}
       </a>
