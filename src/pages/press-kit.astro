@@ -109,10 +109,10 @@ const institucional = [
       <p class="volanta">Propuesta de difusión</p>
       <h1 id="h-hero">Entre las FM más escuchadas de Marcos Juárez. Y el portal informativo del sudeste cordobés</h1>
       <p class="entrada">
-        Comunidad FAN Marcos Juárez es la repetidora oficial de Comunidad FAN en el 99.9 del dial: se
-        repite la transmisión de Comunidad FAN Rosario y la difusión local se emite por spots
-        grabados. La misma programación que sale por la FM se escucha online en comunidadfanmj.com.ar.
-        Desde 2026 el sitio sumó además redacción propia, enfocada en la ciudad y el sudeste cordobés.
+        Comunidad FAN Marcos Juárez es la repetidora oficial de la red en el 99.9 del dial: se repite
+        la transmisión de la cabecera de Rosario y la difusión local se emite por spots grabados. La
+        misma programación que sale por la FM se escucha online en comunidadfanmj.com.ar. Desde 2026
+        el sitio sumó además redacción propia, enfocada en la ciudad y el sudeste cordobés.
       </p>
     </section>
 
@@ -146,8 +146,8 @@ const institucional = [
             {canales.map((c) => (
               <tr>
                 <th scope="row">{c.donde}<span class="sub">{c.sub}</span></th>
-                <td>{c.que}</td>
-                <td>{c.como}</td>
+                <td data-rotulo="Qué se publica">{c.que}</td>
+                <td data-rotulo="Cómo llega al vecino">{c.como}</td>
               </tr>
             ))}
           </tbody>
@@ -159,7 +159,7 @@ const institucional = [
       <p class="volanta">Al aire</p>
       <h2 id="h-aire">La radio ya no termina donde termina la antena</h2>
       <p class="intro">
-        En la 99.9 se repite la transmisión de Comunidad FAN Rosario y la difusión local se emite por
+        En la 99.9 se repite la transmisión de la cabecera de Rosario y la difusión local se emite por
         spots grabados. La misma programación que sale por la FM se escucha online en
         comunidadfanmj.com.ar: el mismo aviso llega al vecino del dial y a quien está trabajando
         afuera o sigue la radio desde el celular.
@@ -312,11 +312,33 @@ const institucional = [
   @media (max-width: 900px) {
     .tarjetas.cuatro, .tarjetas.tres { grid-template-columns: repeat(2, 1fr); }
     .datos { grid-template-columns: repeat(2, 1fr); }
+    /* Las capturas de la portada se vuelven ilegibles en dos columnas angostas */
+    .capturas { grid-template-columns: 1fr; max-width: 560px; }
   }
+
+  /* En pantallas angostas la tabla se apila: cada fila pasa a ser un bloque
+     y cada celda lleva arriba el rótulo de su columna. */
+  @media (max-width: 760px) {
+    .tabla, .tabla tbody, .tabla tr, .tabla th, .tabla td { display: block; }
+    .tabla thead { display: none; }
+    .tabla tbody tr { padding: 20px 0; border-bottom: 1px solid rgba(45, 0, 93, 0.12); }
+    .tabla tbody tr:first-child { padding-top: 4px; }
+    .tabla th, .tabla td { padding: 0 0 14px; }
+    .tabla tbody tr > :last-child { padding-bottom: 0; }
+    .tabla tbody td[data-rotulo]::before {
+      content: attr(data-rotulo);
+      display: block;
+      margin-bottom: 3px;
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em;
+      color: var(--fucsia-oscuro);
+    }
+    /* La de medidas son pares cortos: no necesita rótulos ni tanto aire */
+    .medidas .tabla tbody tr { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; }
+    .medidas .tabla th, .medidas .tabla td { padding: 0; }
+  }
+
   @media (max-width: 600px) {
     .tarjetas.cuatro, .tarjetas.tres { grid-template-columns: 1fr; }
-    .capturas { grid-template-columns: 1fr; }
     .datos { grid-template-columns: 1fr; }
-    .tabla th, .tabla td { padding: 12px 12px 12px 0; font-size: 0.95rem; }
   }
 </style>
