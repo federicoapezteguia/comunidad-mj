@@ -11,24 +11,19 @@ const wa = `https://wa.me/${SITE.whatsappComercial}?text=${encodeURIComponent(
 
 const caminos = [
   {
-    titulo: 'El dial',
+    titulo: 'La radio',
     texto:
-      'En la 99.9 se repite la transmisión de Comunidad FAN Rosario y la difusión local se emite por spots grabados. La señal llega a toda la ciudad y hoy está entre las FM más escuchadas de Marcos Juárez.',
-  },
-  {
-    titulo: 'La radio online',
-    texto:
-      'La misma programación que sale por la FM 99.9 se escucha online en comunidadfanmj.com.ar, desde cualquier teléfono o computadora. La escucha deja de estar atada al alcance de la antena.',
+      'En la 99.9 se repite la transmisión de Comunidad FAN Rosario y la difusión local se emite por spots grabados. La señal llega a toda la ciudad, hoy está entre las FM más escuchadas de Marcos Juárez, y la misma programación se escucha online en comunidadfanmj.com.ar: la escucha deja de estar atada al alcance de la antena.',
   },
   {
     titulo: 'Las redes',
     texto:
-      'En Instagram el mensaje no solo llega: se reenvía entre vecinos, se comenta y se guarda el mismo día.',
+      'En Instagram el mensaje no solo llega: se reenvía entre vecinos, se comenta y se guarda el mismo día. Es el canal que más rápido mueve un aviso.',
   },
   {
     titulo: 'El sitio',
     texto:
-      'Cada nota queda disponible para consulta y aparece en el buscador meses después. Es el único de los cuatro que sigue trabajando cuando ya nadie lo está mirando.',
+      'Cada nota queda disponible para consulta y aparece en el buscador meses después. Es el único de los tres que sigue trabajando cuando ya nadie lo está mirando.',
   },
 ];
 
@@ -125,8 +120,8 @@ const institucional = [
 
     <section class="bloque" aria-labelledby="h-alcance">
       <p class="volanta">Difusión y alcance</p>
-      <h2 id="h-alcance">Cuatro caminos para el mismo mensaje</h2>
-      <ul class="tarjetas cuatro">
+      <h2 id="h-alcance">Tres caminos para el mismo mensaje</h2>
+      <ul class="tarjetas tres">
         {caminos.map((c) => (
           <li class="tarjeta">
             <h3>{c.titulo}</h3>

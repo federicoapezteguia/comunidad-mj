@@ -11,52 +11,42 @@ const wa = `https://wa.me/${SITE.whatsappComercial}?text=${encodeURIComponent(
 
 const temas = [
   {
-    titulo: 'Cortes programados',
+    titulo: 'El servicio de todos los días',
     texto:
-      'Un corte avisado con anticipación le ordena el día al vecino y descomprime la atención al público. La radio lo anuncia en el momento y el sitio lo deja por escrito.',
+      'Todo lo que incide en la rutina del vecino y conviene que se sepa antes y no después. Cuanto antes circula, menos consultas y menos malentendidos en el mostrador.',
   },
   {
-    titulo: 'Obras en la red',
+    titulo: 'Las decisiones institucionales',
     texto:
-      'Qué calle se abre, qué barrio entra a la red, cuánto tiempo va a durar. Es la información que el vecino busca cuando ve la máquina en la esquina.',
+      'Lo que la cooperativa resuelve en nombre de los vecinos. Cuando se explica con claridad, la participación deja de depender de que cada uno se entere por su cuenta.',
   },
   {
-    titulo: 'Asambleas y balance',
+    titulo: 'Todo lo que la entidad ofrece',
     texto:
-      'La convocatoria con tiempo y en los dos canales, y después una nota que comunique de manera clara y accesible qué se aprobó. La participación mejora cuando se entiende de qué se trata.',
+      'La cooperativa alcanza muchos más aspectos de la vida de la ciudad de los que la mayoría tiene presentes. Contarlos amplía el uso de lo que ya está disponible.',
   },
   {
-    titulo: 'Facturación y pagos',
+    titulo: 'El papel de la cooperativa en la ciudad',
     texto:
-      'Vencimientos, medios de pago, débito automático, la billetera de la Mutual. Son los avisos que evitan cola en el mostrador de 9 de Julio.',
-  },
-  {
-    titulo: 'Los servicios menos conocidos',
-    texto:
-      'Entre agua y cloacas se pierden de vista los demás: análisis de agua, alarmas, salud, servicios sociales, apoyo escolar, el sistema de financiación. Muchos vecinos no saben que los tienen a mano.',
+      'Medio siglo de trabajo propio es, en sí mismo, materia de noticia. Es la información que construye el vínculo, más allá de la prestación concreta.',
   },
 ];
 
 const caminos = [
   {
-    titulo: 'El dial',
+    titulo: 'La radio',
     texto:
-      'En la 99.9 se repite la transmisión de Comunidad FAN Rosario y la difusión local se emite por spots grabados. La señal llega a toda la ciudad y hoy está entre las FM más escuchadas de Marcos Juárez.',
-  },
-  {
-    titulo: 'La radio online',
-    texto:
-      'La misma programación que sale por la FM 99.9 se escucha online en comunidadfanmj.com.ar, desde cualquier teléfono o computadora. La escucha deja de estar atada al alcance de la antena.',
+      'En la 99.9 se repite la transmisión de Comunidad FAN Rosario y la difusión local se emite por spots grabados. La señal llega a toda la ciudad, hoy está entre las FM más escuchadas de Marcos Juárez, y la misma programación se escucha online en comunidadfanmj.com.ar: la escucha deja de estar atada al alcance de la antena.',
   },
   {
     titulo: 'Las redes',
     texto:
-      'En Instagram el mensaje no solo llega: se reenvía entre vecinos, se comenta y se guarda el mismo día. Para un corte programado, es el canal más rápido.',
+      'En Instagram el mensaje no solo llega: se reenvía entre vecinos, se comenta y se guarda el mismo día. Es el canal que más rápido mueve un aviso.',
   },
   {
     titulo: 'El sitio',
     texto:
-      'Cada nota queda disponible para consulta y aparece en el buscador meses después. Es el único de los cuatro que sigue trabajando cuando ya nadie lo está mirando.',
+      'Cada nota queda disponible para consulta y aparece en el buscador meses después. Es el único de los tres que sigue trabajando cuando ya nadie lo está mirando.',
   },
 ];
 
@@ -155,14 +145,14 @@ const institucional = [
 
     <section class="bloque" aria-labelledby="h-temas">
       <p class="volanta">Qué hay para contar</p>
-      <h2 id="h-temas">Cinco cosas que los vecinos querrían saber antes</h2>
+      <h2 id="h-temas">La información que los vecinos querrían tener a mano</h2>
       <p class="intro">
-        COYSPU acaba de cumplir 50 años y lleva diez servicios a la ciudad. La cooperativa ya cuenta
-        con canales propios —el mostrador, la factura, el teléfono—, y esta propuesta los complementa:
-        suma un lugar donde la misma información circula entre las noticias del día y alcanza también
-        a quien no pasó por la oficina.
+        COYSPU acaba de cumplir 50 años y es parte de la vida cotidiana de Marcos Juárez. La
+        cooperativa ya cuenta con canales propios —el mostrador, la factura, el teléfono—, y esta
+        propuesta los complementa: suma un lugar donde la misma información circula entre las
+        noticias del día y alcanza también a quien no pasó por la oficina.
       </p>
-      <ul class="tarjetas tres">
+      <ul class="tarjetas cuatro">
         {temas.map((t) => (
           <li class="tarjeta">
             <h3>{t.titulo}</h3>
@@ -174,8 +164,8 @@ const institucional = [
 
     <section class="bloque" aria-labelledby="h-alcance">
       <p class="volanta">Difusión y alcance</p>
-      <h2 id="h-alcance">Cuatro caminos para el mismo mensaje</h2>
-      <ul class="tarjetas cuatro">
+      <h2 id="h-alcance">Tres caminos para el mismo mensaje</h2>
+      <ul class="tarjetas tres">
         {caminos.map((c) => (
           <li class="tarjeta">
             <h3>{c.titulo}</h3>
