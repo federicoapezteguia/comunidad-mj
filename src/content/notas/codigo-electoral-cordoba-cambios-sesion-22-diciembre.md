@@ -6,7 +6,7 @@ etiquetas: [politica, gobierno]
 autor: redaccion
 fecha: 2026-12-14T11:55:00-03:00
 foto: ./img/legislatura-cordoba-recinto-sesion.jpg
-fotoAlt: "Edificio de la Legislatura de la provincia de Córdoba"
+fotoAlt: "Vista del recinto de la Legislatura de Córdoba durante una sesión, desde la banca de una legisladora"
 destacada: false
 seoTitulo: "Córdoba trata cambios al Código Electoral el 22"
 seoDescripcion: "La Legislatura de Córdoba tratará el 22 de diciembre un paquete de reformas al Código Electoral provincial, con el método de reparto de bancas en discusión."

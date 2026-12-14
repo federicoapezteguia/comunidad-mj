@@ -6,8 +6,8 @@ etiquetas: [municipio, gobierno, politica]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-14T10:05:00-03:00
-foto: ./img/palacio-municipal-marcos-juarez-auditoria.jpg
-fotoAlt: "Frente del Palacio Municipal de Marcos Juárez"
+foto: ./img/font-discurso-auditoria-marcos-juarez.jpg
+fotoAlt: "Germán Font habla frente a un micrófono durante un acto en Marcos Juárez"
 destacada: true
 seoTitulo: "La auditoría del municipio de Marcos Juárez ya comenzó"
 seoDescripcion: "La auditoría de la administración municipal de Marcos Juárez empezó el 11 de diciembre con profesionales de la UNC y los resultados finales estarían en marzo."

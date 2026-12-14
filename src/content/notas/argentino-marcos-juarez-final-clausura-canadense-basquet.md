@@ -7,7 +7,7 @@ localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-14T11:15:00-03:00
 foto: ./img/argentino-marcos-juarez-basquet-final.jpg
-fotoAlt: "Pelota de básquet sobre el parqué de una cancha"
+fotoAlt: "El plantel de Sportivo Rivadavia festeja con el trofeo del Clausura de la Asociación Cañadense de Básquetbol"
 destacada: false
 seoTitulo: "Argentino perdió la final del Clausura cañadense"
 seoDescripcion: "Argentino de Marcos Juárez cayó 74 a 58 ante Sportivo Rivadavia en el cuarto juego de la final del Clausura de la Asociación Cañadense de Básquetbol."
