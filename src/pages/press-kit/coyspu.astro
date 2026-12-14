@@ -1,12 +1,46 @@
 ---
-// Propuesta de difusión. Página sin indexar y fuera de los menús:
-// se comparte por enlace directo con cada institución o empresa.
-import Base from '../layouts/Base.astro';
-import { SITE } from '../config';
+// Propuesta de difusión para COYSPU. Página sin indexar y fuera de los menús:
+// se comparte por enlace directo con la cooperativa.
+import Base from '../../layouts/Base.astro';
+import { SITE } from '../../config';
+import '../../styles/propuesta.css';
 
 const wa = `https://wa.me/${SITE.whatsappComercial}?text=${encodeURIComponent(
-  'Hola, quiero hablar sobre la propuesta de difusión de Comunidad FAN Marcos Juárez'
+  'Hola, quiero hablar sobre la propuesta de difusión para COYSPU'
 )}`;
+
+const temas = [
+  {
+    titulo: 'Cortes programados',
+    texto:
+      'Un corte de agua avisado con un día de anticipación genera la mitad de los llamados que uno avisado cuando ya pasó. La radio lo saca en el momento y el sitio lo deja escrito.',
+  },
+  {
+    titulo: 'Obras en la red',
+    texto:
+      'Qué calle se abre, qué barrio entra a la red, cuánto tiempo va a durar. Es la información que el vecino busca cuando ve la máquina en la esquina.',
+  },
+  {
+    titulo: 'Asambleas y balance',
+    texto:
+      'La convocatoria con tiempo y en los dos canales, y después una nota que cuente en criollo qué se aprobó. La participación mejora cuando se entiende de qué se trata.',
+  },
+  {
+    titulo: 'Facturación y pagos',
+    texto:
+      'Vencimientos, medios de pago, débito automático, la billetera de la Mutual. Son los avisos que evitan cola en el mostrador de 9 de Julio.',
+  },
+  {
+    titulo: 'Los servicios menos conocidos',
+    texto:
+      'Entre agua y cloacas se pierden de vista los demás: análisis de agua, alarmas, salud, servicios sociales, apoyo escolar, el sistema de financiación. Muchos socios no saben que los tienen a mano.',
+  },
+  {
+    titulo: 'El Parque Solar Comunitario',
+    texto:
+      'La obra junto a la Cooperadora del INTA, la Mutual, la Cooperativa Eléctrica de General Roca y el municipio. Es la clase de noticia que posiciona a la cooperativa más allá del servicio.',
+  },
+];
 
 const caminos = [
   {
@@ -22,7 +56,7 @@ const caminos = [
   {
     titulo: 'Las redes',
     texto:
-      'En Instagram el mensaje no solo llega: se reenvía entre vecinos, se comenta y se guarda el mismo día.',
+      'En Instagram el mensaje no solo llega: se reenvía entre vecinos, se comenta y se guarda el mismo día. Para un corte programado, es el canal más rápido.',
   },
   {
     titulo: 'El sitio',
@@ -35,8 +69,8 @@ const canales = [
   {
     donde: 'Al aire',
     sub: 'FM 99.9 y radio online',
-    que: 'Spots grabados, emitidos en la tanda local dentro de la programación central. De producción propia o aportados por la institución.',
-    como: 'Lo escucha en el momento, sin buscarlo. Es la vía para un aviso que no puede esperar.',
+    que: 'Spots grabados, emitidos en la tanda local dentro de la programación central. De producción propia o aportados por la cooperativa.',
+    como: 'Lo escucha en el momento, sin buscarlo. Es la vía para un corte o una convocatoria que no puede esperar.',
   },
   {
     donde: 'En el sitio',
@@ -48,7 +82,7 @@ const canales = [
     donde: 'En redes',
     sub: '@comunidadfan.mj',
     que: 'Publicaciones en el feed e historias con enlace.',
-    como: 'Le llega al teléfono y lo comparte con otros vecinos el mismo día.',
+    como: 'Le llega al teléfono y lo comparte con otros socios el mismo día.',
   },
 ];
 
@@ -56,7 +90,7 @@ const alAire = [
   {
     titulo: 'Spot grabado',
     texto:
-      'Pieza de 20 a 40 segundos que sale varias veces por día en la tanda local. La producimos nosotros, con locución incluida, o la aporta ya grabada la institución.',
+      'Pieza de 20 a 40 segundos que sale varias veces por día en la tanda local. La producimos nosotros, con locución incluida, o la aporta ya grabada la cooperativa.',
   },
   {
     titulo: 'Entre las FM más escuchadas',
@@ -88,7 +122,7 @@ const institucional = [
   },
   {
     titulo: 'Cuánto dura',
-    texto: 'Queda publicada para siempre y aparece en el buscador cuando alguien pregunta por el tema meses después.',
+    texto: 'Queda publicada para siempre y aparece en el buscador cuando un socio pregunta por el tema meses después.',
   },
   {
     titulo: 'Cómo se identifica',
@@ -99,21 +133,45 @@ const institucional = [
 ---
 
 <Base
-  titulo="Propuesta de difusión"
-  descripcion="Comunidad FAN Marcos Juárez: la FM 99.9, el sitio de noticias y las redes. Propuesta de difusión para instituciones y empresas de la ciudad y la región."
+  titulo="Propuesta de difusión para COYSPU"
+  descripcion="Comunidad FAN Marcos Juárez: la FM 99.9, el sitio de noticias y las redes. Propuesta de difusión para la cooperativa de obras y servicios públicos de la ciudad."
   noindex={true}
 >
   <div class="wrap pk">
 
     <section class="hero" aria-labelledby="h-hero">
-      <p class="volanta">Propuesta de difusión</p>
-      <h1 id="h-hero">Entre las FM más escuchadas de Marcos Juárez. Y el portal informativo del sudeste cordobés</h1>
+      <p class="volanta">Propuesta de difusión · COYSPU</p>
+      <h1 id="h-hero">La información de la cooperativa, donde los socios ya la están buscando</h1>
+      <p class="entrada">
+        Cuando hay un corte de agua, una obra en la calle o una asamblea, el socio no entra a la web
+        de la cooperativa: prende la radio que tiene al lado o abre el diario desde el celular. Ahí
+        estamos todos los días, con la información de Marcos Juárez.
+      </p>
       <p class="entrada">
         Comunidad FAN Marcos Juárez es la repetidora oficial de la red en el 99.9 del dial: se repite
         la transmisión de la cabecera de Rosario y la difusión local se emite por spots grabados. La
         misma programación que sale por la FM se escucha online en comunidadfanmj.com.ar. Desde 2026
         el sitio sumó además redacción propia, enfocada en la ciudad y el sudeste cordobés.
       </p>
+    </section>
+
+    <section class="bloque" aria-labelledby="h-temas">
+      <p class="volanta">Qué hay para contar</p>
+      <h2 id="h-temas">Media docena de cosas que los socios querrían saber antes</h2>
+      <p class="intro">
+        COYSPU acaba de cumplir 50 años y lleva diez servicios a la ciudad. La cooperativa ya tiene
+        sus propios canales con el socio: el mostrador, la factura, el teléfono. Lo que falta es el
+        lugar donde esa información aparece sola, entre las noticias del día, sin que el socio tenga
+        que ir a buscarla.
+      </p>
+      <ul class="tarjetas tres">
+        {temas.map((t) => (
+          <li class="tarjeta">
+            <h3>{t.titulo}</h3>
+            <p>{t.texto}</p>
+          </li>
+        ))}
+      </ul>
     </section>
 
     <section class="bloque" aria-labelledby="h-alcance">
@@ -140,14 +198,14 @@ const institucional = [
       <div class="tabla-cont">
         <table class="tabla">
           <thead>
-            <tr><th>Dónde</th><th>Qué se publica</th><th>Cómo llega al vecino</th></tr>
+            <tr><th>Dónde</th><th>Qué se publica</th><th>Cómo llega al socio</th></tr>
           </thead>
           <tbody>
             {canales.map((c) => (
               <tr>
                 <th scope="row">{c.donde}<span class="sub">{c.sub}</span></th>
                 <td data-rotulo="Qué se publica">{c.que}</td>
-                <td data-rotulo="Cómo llega al vecino">{c.como}</td>
+                <td data-rotulo="Cómo llega al socio">{c.como}</td>
               </tr>
             ))}
           </tbody>
@@ -161,8 +219,8 @@ const institucional = [
       <p class="intro">
         En la 99.9 se repite la transmisión de la cabecera de Rosario y la difusión local se emite por
         spots grabados. La misma programación que sale por la FM se escucha online en
-        comunidadfanmj.com.ar: el mismo aviso llega al vecino del dial y a quien está trabajando
-        afuera o sigue la radio desde el celular.
+        comunidadfanmj.com.ar: el mismo aviso llega al socio del dial y a quien está trabajando afuera
+        o sigue la radio desde el celular.
       </p>
       <ul class="tarjetas tres">
         {alAire.map((c) => (
@@ -206,9 +264,10 @@ const institucional = [
         </table>
       </div>
       <p class="pie-nota">
-        Cada espacio lleva el enlace que haga falta: el sitio propio, un formulario, un trámite o el
-        número de contacto. Si la pieza no está hecha, la diseñamos nosotros sin cargo. Todas las
-        medidas tienen su versión para celular, que es por donde entra la mayoría de los lectores.
+        Cada espacio lleva el enlace que haga falta: el sitio de la cooperativa, un formulario, un
+        trámite o el número de contacto. Si la pieza no está hecha, la diseñamos nosotros sin cargo.
+        Todas las medidas tienen su versión para celular, que es por donde entra la mayoría de los
+        lectores.
       </p>
     </section>
 
@@ -216,9 +275,10 @@ const institucional = [
       <p class="volanta">Notas institucionales</p>
       <h2 id="h-inst">Una nota entera para explicar bien algo</h2>
       <p class="intro">
-        Hay cosas que no entran en un spot de treinta segundos: una obra en marcha, un servicio nuevo,
-        un cambio en la facturación, una campaña, un aniversario. Para eso está la nota: la escribe la
-        redacción, con fotos, y se publica como cualquier otra.
+        Hay cosas que no entran en un spot de treinta segundos: una ampliación de red explicada calle
+        por calle, un cambio en la facturación, el balance del ejercicio contado sin tecnicismos, el
+        avance del Parque Solar. Para eso está la nota: la escribe la redacción, con fotos, y se
+        publica como cualquier otra.
       </p>
       <ul class="tarjetas cuatro">
         {institucional.map((c) => (
@@ -228,6 +288,22 @@ const institucional = [
           </li>
         ))}
       </ul>
+    </section>
+
+    <section class="bloque" aria-labelledby="h-cobertura">
+      <p class="volanta">Para dimensionarlo</p>
+      <h2 id="h-cobertura">La cooperativa ya aparece en el sitio cuando es noticia</h2>
+      <p class="intro">
+        Esto no es parte de la propuesta: es cobertura periodística, y se hace igual. El 14 de
+        diciembre publicamos los 50 años de COYSPU, con la historia desde aquel servicio de sepelio de
+        1976 hasta los diez servicios de hoy. Sirve como muestra del tono con el que se escribe sobre
+        la cooperativa en el sitio.
+      </p>
+      <p class="intro">
+        <a href="/marcos-juarez/coyspu-50-anos-marcos-juarez/">
+          COYSPU cumplió 50 años y lo celebró con varias generaciones de socios
+        </a>
+      </p>
     </section>
 
     <section class="cierre" aria-labelledby="h-cierre">
@@ -246,99 +322,3 @@ const institucional = [
 
   </div>
 </Base>
-
-<style>
-  .pk { padding-block: 24px 64px; }
-
-  .pk .volanta {
-    display: flex; align-items: center; gap: 12px;
-    margin: 0 0 10px;
-    font-size: 0.95rem; font-weight: 700; letter-spacing: 0.04em;
-    color: var(--fucsia-oscuro);
-  }
-  .pk .volanta::before { content: ''; width: 36px; height: 4px; background: var(--fucsia); flex: none; }
-
-  .hero { padding-block: 16px 40px; border-bottom: 1px solid rgba(45, 0, 93, 0.14); }
-  .hero h1 { margin: 0; font-size: clamp(1.9rem, 4.6vw, 3rem); line-height: 1.1; color: var(--violeta); }
-  .entrada { margin: 20px 0 0; max-width: 62ch; font-size: 1.1rem; line-height: 1.6; }
-  .acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 28px; }
-  .baja { font-weight: 600; color: var(--violeta); }
-
-  .bloque { padding-block: 48px; border-bottom: 1px solid rgba(45, 0, 93, 0.14); }
-  .bloque h2 { margin: 0 0 18px; font-size: clamp(1.5rem, 3.2vw, 2.1rem); line-height: 1.15; color: var(--violeta); }
-  .intro { margin: 0 0 28px; max-width: 70ch; line-height: 1.6; }
-  .remate { margin: 28px 0 0; max-width: 70ch; font-weight: 600; color: var(--violeta); line-height: 1.6; }
-
-  /* Tarjetas */
-  .tarjetas { display: grid; gap: 18px; margin: 0; padding: 0; list-style: none; }
-  .tarjetas.cuatro { grid-template-columns: repeat(4, 1fr); }
-  .tarjetas.tres { grid-template-columns: repeat(3, 1fr); }
-  .tarjeta { padding: 22px; background: var(--lila-claro); border-top: 5px solid var(--fucsia); }
-  .tarjeta h3 { margin: 0 0 8px; font-size: 1.05rem; color: var(--violeta); }
-  .tarjeta p { margin: 0; font-size: 0.95rem; line-height: 1.55; }
-
-  /* Tablas */
-  .tabla-cont { overflow-x: auto; }
-  .tabla { width: 100%; border-collapse: collapse; }
-  .tabla th, .tabla td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; line-height: 1.5; }
-  .tabla thead th {
-    font-size: 0.85rem; letter-spacing: 0.04em; text-transform: none;
-    color: var(--fucsia-oscuro); border-bottom: 3px solid var(--fucsia);
-  }
-  .tabla tbody th { font-weight: 700; color: var(--violeta); }
-  .tabla tbody th .sub { display: block; font-weight: 400; font-size: 0.85rem; opacity: 0.75; }
-  .tabla tbody tr { border-bottom: 1px solid rgba(45, 0, 93, 0.12); }
-  .medidas { max-width: 540px; }
-
-  /* Capturas de la portada */
-  .capturas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin: 0 0 32px; }
-  .capturas figure { margin: 0; }
-  .capturas img {
-    display: block; width: 100%; height: auto;
-    border: 1px solid rgba(45, 0, 93, 0.18);
-  }
-  .capturas figcaption { margin-top: 10px; font-size: 0.9rem; font-weight: 600; color: var(--violeta); }
-
-  .pie-nota { margin: 24px 0 0; max-width: 70ch; font-size: 0.95rem; line-height: 1.6; }
-
-  /* Cierre */
-  .cierre { padding-block: 48px 8px; }
-  .cierre h2 { margin: 0 0 12px; font-size: clamp(1.5rem, 3.2vw, 2.1rem); line-height: 1.15; color: var(--violeta); }
-  .cierre p { margin: 0 0 24px; }
-  .datos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin: 32px 0 0; padding: 0; list-style: none; }
-  .datos li { font-size: 0.98rem; }
-  .datos span { display: block; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; color: var(--fucsia-oscuro); margin-bottom: 4px; }
-
-  @media (max-width: 900px) {
-    .tarjetas.cuatro, .tarjetas.tres { grid-template-columns: repeat(2, 1fr); }
-    .datos { grid-template-columns: repeat(2, 1fr); }
-    /* Las capturas de la portada se vuelven ilegibles en dos columnas angostas */
-    .capturas { grid-template-columns: 1fr; max-width: 560px; }
-  }
-
-  /* En pantallas angostas la tabla se apila: cada fila pasa a ser un bloque
-     y cada celda lleva arriba el rótulo de su columna. */
-  @media (max-width: 760px) {
-    .tabla, .tabla tbody, .tabla tr, .tabla th, .tabla td { display: block; }
-    .tabla thead { display: none; }
-    .tabla tbody tr { padding: 20px 0; border-bottom: 1px solid rgba(45, 0, 93, 0.12); }
-    .tabla tbody tr:first-child { padding-top: 4px; }
-    .tabla th, .tabla td { padding: 0 0 14px; }
-    .tabla tbody tr > :last-child { padding-bottom: 0; }
-    .tabla tbody td[data-rotulo]::before {
-      content: attr(data-rotulo);
-      display: block;
-      margin-bottom: 3px;
-      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em;
-      color: var(--fucsia-oscuro);
-    }
-    /* La de medidas son pares cortos: no necesita rótulos ni tanto aire */
-    .medidas .tabla tbody tr { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; }
-    .medidas .tabla th, .medidas .tabla td { padding: 0; }
-  }
-
-  @media (max-width: 600px) {
-    .tarjetas.cuatro, .tarjetas.tres { grid-template-columns: 1fr; }
-    .datos { grid-template-columns: 1fr; }
-  }
-</style>

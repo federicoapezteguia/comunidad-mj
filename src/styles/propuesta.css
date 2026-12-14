@@ -1,0 +1,96 @@
+/* Estilos de las páginas de propuesta (/press-kit/ y sus variantes).
+   Van en un archivo aparte porque las comparten varias páginas. */
+
+.pk { padding-block: 24px 64px; }
+
+  .pk .volanta {
+    display: flex; align-items: center; gap: 12px;
+    margin: 0 0 10px;
+    font-size: 0.95rem; font-weight: 700; letter-spacing: 0.04em;
+    color: var(--fucsia-oscuro);
+  }
+  .pk .volanta::before { content: ''; width: 36px; height: 4px; background: var(--fucsia); flex: none; }
+
+  .pk .hero { padding-block: 16px 40px; border-bottom: 1px solid rgba(45, 0, 93, 0.14); }
+  .pk .hero h1 { margin: 0; font-size: clamp(1.9rem, 4.6vw, 3rem); line-height: 1.1; color: var(--violeta); }
+  .pk .entrada { margin: 20px 0 0; max-width: 62ch; font-size: 1.1rem; line-height: 1.6; }
+  .pk .acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 28px; }
+  .pk .baja { font-weight: 600; color: var(--violeta); }
+
+  .pk .bloque { padding-block: 48px; border-bottom: 1px solid rgba(45, 0, 93, 0.14); }
+  .pk .bloque h2 { margin: 0 0 18px; font-size: clamp(1.5rem, 3.2vw, 2.1rem); line-height: 1.15; color: var(--violeta); }
+  .pk .intro { margin: 0 0 28px; max-width: 70ch; line-height: 1.6; }
+  .pk .remate { margin: 28px 0 0; max-width: 70ch; font-weight: 600; color: var(--violeta); line-height: 1.6; }
+
+  /* Tarjetas */
+  .pk .tarjetas { display: grid; gap: 18px; margin: 0; padding: 0; list-style: none; }
+  .pk .tarjetas.cuatro { grid-template-columns: repeat(4, 1fr); }
+  .pk .tarjetas.tres { grid-template-columns: repeat(3, 1fr); }
+  .pk .tarjeta { padding: 22px; background: var(--lila-claro); border-top: 5px solid var(--fucsia); }
+  .pk .tarjeta h3 { margin: 0 0 8px; font-size: 1.05rem; color: var(--violeta); }
+  .pk .tarjeta p { margin: 0; font-size: 0.95rem; line-height: 1.55; }
+
+  /* Tablas */
+  .pk .tabla-cont { overflow-x: auto; }
+  .pk .tabla { width: 100%; border-collapse: collapse; }
+  .pk .tabla th, .pk .tabla td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; line-height: 1.5; }
+  .pk .tabla thead th {
+    font-size: 0.85rem; letter-spacing: 0.04em; text-transform: none;
+    color: var(--fucsia-oscuro); border-bottom: 3px solid var(--fucsia);
+  }
+  .pk .tabla tbody th { font-weight: 700; color: var(--violeta); }
+  .pk .tabla tbody th .sub { display: block; font-weight: 400; font-size: 0.85rem; opacity: 0.75; }
+  .pk .tabla tbody tr { border-bottom: 1px solid rgba(45, 0, 93, 0.12); }
+  .pk .medidas { max-width: 540px; }
+
+  /* Capturas de la portada */
+  .pk .capturas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin: 0 0 32px; }
+  .pk .capturas figure { margin: 0; }
+  .pk .capturas img {
+    display: block; width: 100%; height: auto;
+    border: 1px solid rgba(45, 0, 93, 0.18);
+  }
+  .pk .capturas figcaption { margin-top: 10px; font-size: 0.9rem; font-weight: 600; color: var(--violeta); }
+
+  .pk .pie-nota { margin: 24px 0 0; max-width: 70ch; font-size: 0.95rem; line-height: 1.6; }
+
+  /* Cierre */
+  .pk .cierre { padding-block: 48px 8px; }
+  .pk .cierre h2 { margin: 0 0 12px; font-size: clamp(1.5rem, 3.2vw, 2.1rem); line-height: 1.15; color: var(--violeta); }
+  .pk .cierre p { margin: 0 0 24px; }
+  .pk .datos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin: 32px 0 0; padding: 0; list-style: none; }
+  .pk .datos li { font-size: 0.98rem; }
+  .pk .datos span { display: block; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; color: var(--fucsia-oscuro); margin-bottom: 4px; }
+
+  @media (max-width: 900px) {
+    .pk .tarjetas.cuatro, .pk .tarjetas.tres { grid-template-columns: repeat(2, 1fr); }
+    .pk .datos { grid-template-columns: repeat(2, 1fr); }
+    /* Las capturas de la portada se vuelven ilegibles en dos columnas angostas */
+    .pk .capturas { grid-template-columns: 1fr; max-width: 560px; }
+  }
+
+  /* En pantallas angostas la tabla se apila: cada fila pasa a ser un bloque
+     y cada celda lleva arriba el rótulo de su columna. */
+  @media (max-width: 760px) {
+    .pk .tabla, .pk .tabla tbody, .pk .tabla tr, .pk .tabla th, .pk .tabla td { display: block; }
+    .pk .tabla thead { display: none; }
+    .pk .tabla tbody tr { padding: 20px 0; border-bottom: 1px solid rgba(45, 0, 93, 0.12); }
+    .pk .tabla tbody tr:first-child { padding-top: 4px; }
+    .pk .tabla th, .pk .tabla td { padding: 0 0 14px; }
+    .pk .tabla tbody tr > :last-child { padding-bottom: 0; }
+    .pk .tabla tbody td[data-rotulo]::before {
+      content: attr(data-rotulo);
+      display: block;
+      margin-bottom: 3px;
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em;
+      color: var(--fucsia-oscuro);
+    }
+    /* La de medidas son pares cortos: no necesita rótulos ni tanto aire */
+    .pk .medidas .tabla tbody tr { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; }
+    .pk .medidas .tabla th, .pk .medidas .tabla td { padding: 0; }
+  }
+
+  @media (max-width: 600px) {
+    .pk .tarjetas.cuatro, .pk .tarjetas.tres { grid-template-columns: 1fr; }
+    .pk .datos { grid-template-columns: 1fr; }
+  }

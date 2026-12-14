@@ -1,0 +1,249 @@
+---
+// Propuesta de difusión. Página sin indexar y fuera de los menús:
+// se comparte por enlace directo con cada institución o empresa.
+import Base from '../../layouts/Base.astro';
+import { SITE } from '../../config';
+import '../../styles/propuesta.css';
+
+const wa = `https://wa.me/${SITE.whatsappComercial}?text=${encodeURIComponent(
+  'Hola, quiero hablar sobre la propuesta de difusión de Comunidad FAN Marcos Juárez'
+)}`;
+
+const caminos = [
+  {
+    titulo: 'El dial',
+    texto:
+      'En la 99.9 se repite la transmisión de Comunidad FAN Rosario y la difusión local se emite por spots grabados. La señal llega a toda la ciudad y hoy está entre las FM más escuchadas de Marcos Juárez.',
+  },
+  {
+    titulo: 'La radio online',
+    texto:
+      'La misma programación que sale por la FM 99.9 se escucha online en comunidadfanmj.com.ar, desde cualquier teléfono o computadora. Rompe el límite de la antena.',
+  },
+  {
+    titulo: 'Las redes',
+    texto:
+      'En Instagram el mensaje no solo llega: se reenvía entre vecinos, se comenta y se guarda el mismo día.',
+  },
+  {
+    titulo: 'El sitio',
+    texto:
+      'Cada nota queda publicada y aparece en el buscador meses después. Es el único de los cuatro que sigue trabajando cuando ya nadie lo está mirando.',
+  },
+];
+
+const canales = [
+  {
+    donde: 'Al aire',
+    sub: 'FM 99.9 y radio online',
+    que: 'Spots grabados, emitidos en la tanda local dentro de la programación central. De producción propia o aportados por la institución.',
+    como: 'Lo escucha en el momento, sin buscarlo. Es la vía para un aviso que no puede esperar.',
+  },
+  {
+    donde: 'En el sitio',
+    sub: 'comunidadfanmj.com.ar',
+    que: 'Espacios de aviso en la portada y dentro de las notas, y notas institucionales.',
+    como: 'Lo lee cuando busca el detalle, y queda publicado para volver a consultarlo después.',
+  },
+  {
+    donde: 'En redes',
+    sub: '@comunidadfan.mj',
+    que: 'Publicaciones en el feed e historias con enlace.',
+    como: 'Le llega al teléfono y lo comparte con otros vecinos el mismo día.',
+  },
+];
+
+const alAire = [
+  {
+    titulo: 'Spot grabado',
+    texto:
+      'Pieza de 20 a 40 segundos que sale varias veces por día en la tanda local. La producimos nosotros, con locución incluida, o la aporta ya grabada la institución.',
+  },
+  {
+    titulo: 'Entre las FM más escuchadas',
+    texto: 'En este último tiempo la 99.9 se posicionó entre las FM más escuchadas de Marcos Juárez.',
+  },
+  {
+    titulo: 'Radio online',
+    texto: 'La misma programación que sale por la FM 99.9 se escucha online en comunidadfanmj.com.ar, sin costo extra ni límite de distancia.',
+  },
+];
+
+const medidas = [
+  ['Franja superior', '1200 × 111'],
+  ['Franja ancha', '1180 × 220'],
+  ['Campaña', '1920 × 550'],
+  ['Lateral', '300 × 250 o 600 × 600'],
+  ['Lateral alto', '300 × 600'],
+  ['Dentro de la nota', '300 × 250 o 600 × 600'],
+];
+
+const institucional = [
+  {
+    titulo: 'Qué incluye',
+    texto: 'Redacción propia, fotos tratadas y los datos de contacto o el enlace al trámite.',
+  },
+  {
+    titulo: 'Cómo se difunde',
+    texto: 'Sale en la portada el día que se publica y se comparte en Instagram.',
+  },
+  {
+    titulo: 'Cuánto dura',
+    texto: 'Queda publicada para siempre y aparece en el buscador cuando alguien pregunta por el tema meses después.',
+  },
+  {
+    titulo: 'Cómo se identifica',
+    texto:
+      'Va señalada como contenido institucional. Esa transparencia es lo que hace que el lector la lea igual que una nota más.',
+  },
+];
+---
+
+<Base
+  titulo="Propuesta de difusión"
+  descripcion="Comunidad FAN Marcos Juárez: la FM 99.9, el sitio de noticias y las redes. Propuesta de difusión para instituciones y empresas de la ciudad y la región."
+  noindex={true}
+>
+  <div class="wrap pk">
+
+    <section class="hero" aria-labelledby="h-hero">
+      <p class="volanta">Propuesta de difusión</p>
+      <h1 id="h-hero">Entre las FM más escuchadas de Marcos Juárez. Y el portal informativo del sudeste cordobés</h1>
+      <p class="entrada">
+        Comunidad FAN Marcos Juárez es la repetidora oficial de la red en el 99.9 del dial: se repite
+        la transmisión de la cabecera de Rosario y la difusión local se emite por spots grabados. La
+        misma programación que sale por la FM se escucha online en comunidadfanmj.com.ar. Desde 2026
+        el sitio sumó además redacción propia, enfocada en la ciudad y el sudeste cordobés.
+      </p>
+    </section>
+
+    <section class="bloque" aria-labelledby="h-alcance">
+      <p class="volanta">Difusión y alcance</p>
+      <h2 id="h-alcance">Cuatro caminos para el mismo mensaje</h2>
+      <ul class="tarjetas cuatro">
+        {caminos.map((c) => (
+          <li class="tarjeta">
+            <h3>{c.titulo}</h3>
+            <p>{c.texto}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="bloque" aria-labelledby="h-canales">
+      <p class="volanta">Cómo se trabaja</p>
+      <h2 id="h-canales">Cada canal cumple una función distinta</h2>
+      <p class="intro">
+        El spot sale en la tanda local, el sitio explica con detalle y las redes lo hacen circular.
+        Trabajando los tres, el mismo tema se escucha a la mañana, se lee al mediodía y se vuelve a
+        cruzar a la noche.
+      </p>
+      <div class="tabla-cont">
+        <table class="tabla">
+          <thead>
+            <tr><th>Dónde</th><th>Qué se publica</th><th>Cómo llega al vecino</th></tr>
+          </thead>
+          <tbody>
+            {canales.map((c) => (
+              <tr>
+                <th scope="row">{c.donde}<span class="sub">{c.sub}</span></th>
+                <td data-rotulo="Qué se publica">{c.que}</td>
+                <td data-rotulo="Cómo llega al vecino">{c.como}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bloque" aria-labelledby="h-aire">
+      <p class="volanta">Al aire</p>
+      <h2 id="h-aire">La radio ya no termina donde termina la antena</h2>
+      <p class="intro">
+        En la 99.9 se repite la transmisión de la cabecera de Rosario y la difusión local se emite por
+        spots grabados. La misma programación que sale por la FM se escucha online en
+        comunidadfanmj.com.ar: el mismo aviso llega al vecino del dial y a quien está trabajando
+        afuera o sigue la radio desde el celular.
+      </p>
+      <ul class="tarjetas tres">
+        {alAire.map((c) => (
+          <li class="tarjeta">
+            <h3>{c.titulo}</h3>
+            <p>{c.texto}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section id="espacios" class="bloque" aria-labelledby="h-espacios">
+      <p class="volanta">Los espacios en el sitio</p>
+      <h2 id="h-espacios">Dónde se ve el aviso</h2>
+      <div class="capturas">
+        <figure>
+          <img
+            src="/img/press-kit/espacios-franja-superior.jpg"
+            alt="Portada del sitio con la franja superior y el espacio lateral señalados en recuadros"
+            width="1040" height="1120" loading="lazy"
+          />
+          <figcaption>Franja superior y lateral</figcaption>
+        </figure>
+        <figure>
+          <img
+            src="/img/press-kit/espacios-campana-franja-ancha.jpg"
+            alt="Portada del sitio con la campaña a todo el ancho y la franja ancha señaladas en recuadros"
+            width="1040" height="1120" loading="lazy"
+          />
+          <figcaption>Campaña y franja ancha</figcaption>
+        </figure>
+      </div>
+      <div class="tabla-cont medidas">
+        <table class="tabla">
+          <thead><tr><th>Espacio</th><th>Medida</th></tr></thead>
+          <tbody>
+            {medidas.map(([e, m]) => (
+              <tr><th scope="row">{e}</th><td>{m}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="pie-nota">
+        Cada espacio lleva el enlace que haga falta: el sitio propio, un formulario, un trámite o el
+        número de contacto. Si la pieza no está hecha, la diseñamos nosotros sin cargo. Todas las
+        medidas tienen su versión para celular, que es por donde entra la mayoría de los lectores.
+      </p>
+    </section>
+
+    <section class="bloque" aria-labelledby="h-inst">
+      <p class="volanta">Notas institucionales</p>
+      <h2 id="h-inst">Una nota entera para explicar bien algo</h2>
+      <p class="intro">
+        Hay cosas que no entran en un spot de treinta segundos: una obra en marcha, un servicio nuevo,
+        un cambio en la facturación, una campaña, un aniversario. Para eso está la nota: la escribe la
+        redacción, con fotos, y se publica como cualquier otra.
+      </p>
+      <ul class="tarjetas cuatro">
+        {institucional.map((c) => (
+          <li class="tarjeta">
+            <h3>{c.titulo}</h3>
+            <p>{c.texto}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="cierre" aria-labelledby="h-cierre">
+      <h2 id="h-cierre">Quedamos a disposición para lo que haga falta comunicar</h2>
+      <p>Para coordinar, sacarse una duda o conocernos personalmente.</p>
+      <a href={wa} class="boton boton-amarillo" target="_blank" rel="noopener">
+        Escribir por WhatsApp · {SITE.whatsappComercialVisible}
+      </a>
+      <ul class="datos">
+        <li><span>Correo</span> <a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
+        <li><span>Instagram</span> <a href={SITE.redes.instagram} target="_blank" rel="noopener">@comunidadfan.mj</a></li>
+        <li><span>Sitio</span> <a href="/">comunidadfanmj.com.ar</a></li>
+        <li><span>Radio</span> FM {SITE.frecuencia} · {SITE.ciudad}, {SITE.provincia}</li>
+      </ul>
+    </section>
+
+  </div>
+</Base>
