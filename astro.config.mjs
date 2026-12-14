@@ -39,7 +39,8 @@ export default defineConfig({
   integrations: [
     sitemap({
       // En staging no publicamos sitemap útil: Google no debe indexar.
-      filter: (page) => !STAGING && !/\/(buscar|pagina|etiqueta|localidad|autor)\//.test(page),
+      // press-kit queda fuera: es una página privada que se comparte por enlace.
+      filter: (page) => !STAGING && !/\/(buscar|pagina|etiqueta|localidad|autor|press-kit)\//.test(page),
       changefreq: 'hourly',
       serialize(item) {
         const ruta = new URL(item.url).pathname;

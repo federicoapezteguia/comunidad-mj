@@ -1,0 +1,329 @@
+---
+// Propuesta de difusión. Página sin indexar y fuera de los menús:
+// se comparte por enlace directo con cada institución o empresa.
+import Base from '../layouts/Base.astro';
+import { SITE } from '../config';
+
+const wa = `https://wa.me/${SITE.whatsappComercial}?text=${encodeURIComponent(
+  'Hola, quiero hablar sobre la propuesta de difusión de Comunidad FAN Marcos Juárez'
+)}`;
+
+const caminos = [
+  {
+    titulo: 'El dial',
+    texto:
+      'FM 99.9, con alcance a toda la ciudad y hoy entre las más escuchadas de Marcos Juárez. La difusión local se emite en spots grabados, dentro de la programación de los estudios centrales de Rosario.',
+  },
+  {
+    titulo: 'La radio online',
+    texto:
+      'El mismo audio desde cualquier teléfono o computadora, entrando al sitio. Rompe el límite de la antena.',
+  },
+  {
+    titulo: 'Las redes',
+    texto:
+      'En Instagram el mensaje no solo llega: se reenvía entre vecinos, se comenta y se guarda el mismo día.',
+  },
+  {
+    titulo: 'El sitio',
+    texto:
+      'Cada nota queda publicada y aparece en el buscador meses después. Es el único de los cuatro que sigue trabajando cuando ya nadie lo está mirando.',
+  },
+];
+
+const canales = [
+  {
+    donde: 'Al aire',
+    sub: 'FM 99.9 y radio online',
+    que: 'Spots grabados, emitidos en la tanda local dentro de la programación central. De producción propia o aportados por la institución.',
+    como: 'Lo escucha en el momento, sin buscarlo. Es la vía para un aviso que no puede esperar.',
+  },
+  {
+    donde: 'En el sitio',
+    sub: 'comunidadfanmj.com.ar',
+    que: 'Espacios de aviso en la portada y dentro de las notas, y notas institucionales.',
+    como: 'Lo lee cuando busca el detalle, y queda publicado para volver a consultarlo después.',
+  },
+  {
+    donde: 'En redes',
+    sub: '@comunidadfan.mj',
+    que: 'Publicaciones en el feed e historias con enlace.',
+    como: 'Le llega al teléfono y lo comparte con otros vecinos el mismo día.',
+  },
+];
+
+const alAire = [
+  {
+    titulo: 'Spot grabado',
+    texto:
+      'Pieza de 20 a 40 segundos que sale varias veces por día en la tanda local. La producimos nosotros, con locución incluida, o la aporta ya grabada la institución.',
+  },
+  {
+    titulo: 'Entre las más escuchadas',
+    texto: 'En este último tiempo la 99.9 se posicionó entre las radios más escuchadas de Marcos Juárez.',
+  },
+  {
+    titulo: 'Radio online',
+    texto: 'Todo lo que sale al aire sale también por internet, sin costo extra ni límite de distancia.',
+  },
+];
+
+const medidas = [
+  ['Franja superior', '1200 × 111'],
+  ['Franja ancha', '1180 × 220'],
+  ['Campaña', '1920 × 550'],
+  ['Lateral', '300 × 250 o 600 × 600'],
+  ['Lateral alto', '300 × 600'],
+  ['Dentro de la nota', '300 × 250 o 600 × 600'],
+];
+
+const institucional = [
+  {
+    titulo: 'Qué incluye',
+    texto: 'Redacción propia, fotos tratadas y los datos de contacto o el enlace al trámite.',
+  },
+  {
+    titulo: 'Cómo se difunde',
+    texto: 'Sale en la portada el día que se publica y se comparte en Instagram.',
+  },
+  {
+    titulo: 'Cuánto dura',
+    texto: 'Queda publicada para siempre y aparece en el buscador cuando alguien pregunta por el tema meses después.',
+  },
+  {
+    titulo: 'Cómo se identifica',
+    texto:
+      'Va señalada como contenido institucional. Esa transparencia es lo que hace que el lector la lea igual que una nota más.',
+  },
+];
+---
+
+<Base
+  titulo="Propuesta de difusión"
+  descripcion="Comunidad FAN Marcos Juárez: la FM 99.9, el sitio de noticias y las redes. Propuesta de difusión para instituciones y empresas de la ciudad y la región."
+  noindex={true}
+>
+  <div class="wrap pk">
+
+    <section class="hero" aria-labelledby="h-hero">
+      <p class="volanta">Propuesta de difusión</p>
+      <h1 id="h-hero">La repetidora más escuchada de Marcos Juárez y el portal informativo del sudeste cordobés</h1>
+      <p class="entrada">
+        Comunidad FAN Marcos Juárez es la repetidora oficial de Comunidad FAN en el 99.9 del dial: la
+        programación se emite desde los estudios centrales de Rosario y la difusión local se realiza
+        mediante spots grabados. Desde 2026 sumó un sitio de noticias propio, con redacción enfocada
+        en la ciudad y el sudeste cordobés.
+      </p>
+      <div class="acciones">
+        <a href={wa} class="boton boton-violeta" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+        <a href="#espacios" class="baja">Ver los espacios</a>
+      </div>
+    </section>
+
+    <section class="bloque" aria-labelledby="h-alcance">
+      <p class="volanta">Difusión y alcance</p>
+      <h2 id="h-alcance">Cuatro caminos para el mismo mensaje</h2>
+      <ul class="tarjetas cuatro">
+        {caminos.map((c) => (
+          <li class="tarjeta">
+            <h3>{c.titulo}</h3>
+            <p>{c.texto}</p>
+          </li>
+        ))}
+      </ul>
+      <p class="remate">
+        El aire llega en el momento. La radio online, las redes y el sitio siguen llegando después, y a
+        gente que no estaba escuchando.
+      </p>
+    </section>
+
+    <section class="bloque" aria-labelledby="h-canales">
+      <p class="volanta">Cómo se trabaja</p>
+      <h2 id="h-canales">Cada canal cumple una función distinta</h2>
+      <p class="intro">
+        El spot sale en la tanda local, el sitio explica con detalle y las redes lo hacen circular.
+        Trabajando los tres, el mismo tema se escucha a la mañana, se lee al mediodía y se vuelve a
+        cruzar a la noche.
+      </p>
+      <div class="tabla-cont">
+        <table class="tabla">
+          <thead>
+            <tr><th>Dónde</th><th>Qué se publica</th><th>Cómo llega al vecino</th></tr>
+          </thead>
+          <tbody>
+            {canales.map((c) => (
+              <tr>
+                <th scope="row">{c.donde}<span class="sub">{c.sub}</span></th>
+                <td>{c.que}</td>
+                <td>{c.como}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bloque" aria-labelledby="h-aire">
+      <p class="volanta">Al aire</p>
+      <h2 id="h-aire">La radio ya no termina donde termina la antena</h2>
+      <p class="intro">
+        La FM 99.9 se escucha en el dial en toda la ciudad y también por internet, entrando al sitio.
+        El mismo aviso que sale para el vecino lo escucha quien está trabajando afuera o siguiendo la
+        radio desde el celular.
+      </p>
+      <ul class="tarjetas tres">
+        {alAire.map((c) => (
+          <li class="tarjeta">
+            <h3>{c.titulo}</h3>
+            <p>{c.texto}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section id="espacios" class="bloque" aria-labelledby="h-espacios">
+      <p class="volanta">Los espacios en el sitio</p>
+      <h2 id="h-espacios">Dónde se ve el aviso</h2>
+      <div class="capturas">
+        <figure>
+          <img
+            src="/img/press-kit/espacios-franja-superior.jpg"
+            alt="Portada del sitio con la franja superior y el espacio lateral señalados en recuadros"
+            width="1040" height="1120" loading="lazy"
+          />
+          <figcaption>Franja superior y lateral</figcaption>
+        </figure>
+        <figure>
+          <img
+            src="/img/press-kit/espacios-campana-franja-ancha.jpg"
+            alt="Portada del sitio con la campaña a todo el ancho y la franja ancha señaladas en recuadros"
+            width="1040" height="1120" loading="lazy"
+          />
+          <figcaption>Campaña y franja ancha</figcaption>
+        </figure>
+      </div>
+      <div class="tabla-cont medidas">
+        <table class="tabla">
+          <thead><tr><th>Espacio</th><th>Medida</th></tr></thead>
+          <tbody>
+            {medidas.map(([e, m]) => (
+              <tr><th scope="row">{e}</th><td>{m}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="pie-nota">
+        Cada espacio lleva el enlace que haga falta: el sitio propio, un formulario, un trámite o el
+        número de contacto. Si la pieza no está hecha, la diseñamos nosotros sin cargo. Todas las
+        medidas tienen su versión para celular, que es por donde entra la mayoría de los lectores.
+      </p>
+    </section>
+
+    <section class="bloque" aria-labelledby="h-inst">
+      <p class="volanta">Notas institucionales</p>
+      <h2 id="h-inst">Una nota entera para explicar bien algo</h2>
+      <p class="intro">
+        Hay cosas que no entran en un spot de treinta segundos: una obra en marcha, un servicio nuevo,
+        un cambio en la facturación, una campaña, un aniversario. Para eso está la nota: la escribe la
+        redacción, con fotos, y se publica como cualquier otra.
+      </p>
+      <ul class="tarjetas cuatro">
+        {institucional.map((c) => (
+          <li class="tarjeta">
+            <h3>{c.titulo}</h3>
+            <p>{c.texto}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="cierre" aria-labelledby="h-cierre">
+      <h2 id="h-cierre">Quedamos a disposición para lo que haga falta comunicar</h2>
+      <p>Para coordinar, sacarse una duda o conocernos personalmente.</p>
+      <a href={wa} class="boton boton-amarillo" target="_blank" rel="noopener">
+        Escribir por WhatsApp · {SITE.whatsappComercialVisible}
+      </a>
+      <ul class="datos">
+        <li><span>Correo</span> <a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
+        <li><span>Instagram</span> <a href={SITE.redes.instagram} target="_blank" rel="noopener">@comunidadfan.mj</a></li>
+        <li><span>Sitio</span> <a href="/">comunidadfanmj.com.ar</a></li>
+        <li><span>Radio</span> FM {SITE.frecuencia} · {SITE.ciudad}, {SITE.provincia}</li>
+      </ul>
+    </section>
+
+  </div>
+</Base>
+
+<style>
+  .pk { padding-block: 24px 64px; }
+
+  .pk .volanta {
+    display: flex; align-items: center; gap: 12px;
+    margin: 0 0 10px;
+    font-size: 0.95rem; font-weight: 700; letter-spacing: 0.04em;
+    color: var(--fucsia-oscuro);
+  }
+  .pk .volanta::before { content: ''; width: 36px; height: 4px; background: var(--fucsia); flex: none; }
+
+  .hero { padding-block: 16px 40px; border-bottom: 1px solid rgba(45, 0, 93, 0.14); }
+  .hero h1 { margin: 0; font-size: clamp(1.9rem, 4.6vw, 3rem); line-height: 1.1; color: var(--violeta); }
+  .entrada { margin: 20px 0 0; max-width: 62ch; font-size: 1.1rem; line-height: 1.6; }
+  .acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 28px; }
+  .baja { font-weight: 600; color: var(--violeta); }
+
+  .bloque { padding-block: 48px; border-bottom: 1px solid rgba(45, 0, 93, 0.14); }
+  .bloque h2 { margin: 0 0 18px; font-size: clamp(1.5rem, 3.2vw, 2.1rem); line-height: 1.15; color: var(--violeta); }
+  .intro { margin: 0 0 28px; max-width: 70ch; line-height: 1.6; }
+  .remate { margin: 28px 0 0; max-width: 70ch; font-weight: 600; color: var(--violeta); line-height: 1.6; }
+
+  /* Tarjetas */
+  .tarjetas { display: grid; gap: 18px; margin: 0; padding: 0; list-style: none; }
+  .tarjetas.cuatro { grid-template-columns: repeat(4, 1fr); }
+  .tarjetas.tres { grid-template-columns: repeat(3, 1fr); }
+  .tarjeta { padding: 22px; background: var(--lila-claro); border-top: 5px solid var(--fucsia); }
+  .tarjeta h3 { margin: 0 0 8px; font-size: 1.05rem; color: var(--violeta); }
+  .tarjeta p { margin: 0; font-size: 0.95rem; line-height: 1.55; }
+
+  /* Tablas */
+  .tabla-cont { overflow-x: auto; }
+  .tabla { width: 100%; border-collapse: collapse; }
+  .tabla th, .tabla td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; line-height: 1.5; }
+  .tabla thead th {
+    font-size: 0.85rem; letter-spacing: 0.04em; text-transform: none;
+    color: var(--fucsia-oscuro); border-bottom: 3px solid var(--fucsia);
+  }
+  .tabla tbody th { font-weight: 700; color: var(--violeta); }
+  .tabla tbody th .sub { display: block; font-weight: 400; font-size: 0.85rem; opacity: 0.75; }
+  .tabla tbody tr { border-bottom: 1px solid rgba(45, 0, 93, 0.12); }
+  .medidas { max-width: 540px; }
+
+  /* Capturas de la portada */
+  .capturas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin: 0 0 32px; }
+  .capturas figure { margin: 0; }
+  .capturas img {
+    display: block; width: 100%; height: auto;
+    border: 1px solid rgba(45, 0, 93, 0.18);
+  }
+  .capturas figcaption { margin-top: 10px; font-size: 0.9rem; font-weight: 600; color: var(--violeta); }
+
+  .pie-nota { margin: 24px 0 0; max-width: 70ch; font-size: 0.95rem; line-height: 1.6; }
+
+  /* Cierre */
+  .cierre { padding-block: 48px 8px; }
+  .cierre h2 { margin: 0 0 12px; font-size: clamp(1.5rem, 3.2vw, 2.1rem); line-height: 1.15; color: var(--violeta); }
+  .cierre p { margin: 0 0 24px; }
+  .datos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin: 32px 0 0; padding: 0; list-style: none; }
+  .datos li { font-size: 0.98rem; }
+  .datos span { display: block; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; color: var(--fucsia-oscuro); margin-bottom: 4px; }
+
+  @media (max-width: 900px) {
+    .tarjetas.cuatro, .tarjetas.tres { grid-template-columns: repeat(2, 1fr); }
+    .datos { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 600px) {
+    .tarjetas.cuatro, .tarjetas.tres { grid-template-columns: 1fr; }
+    .capturas { grid-template-columns: 1fr; }
+    .datos { grid-template-columns: 1fr; }
+    .tabla th, .tabla td { padding: 12px 12px 12px 0; font-size: 0.95rem; }
+  }
+</style>
