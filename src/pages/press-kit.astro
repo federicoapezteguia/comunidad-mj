@@ -12,12 +12,12 @@ const caminos = [
   {
     titulo: 'El dial',
     texto:
-      'La 99.9 llega a toda la ciudad y hoy está entre las FM más escuchadas de Marcos Juárez. La difusión local se emite en spots grabados, dentro de la programación de los estudios centrales de Rosario.',
+      'En la 99.9 se repite la transmisión de Comunidad FAN Rosario y la difusión local se emite por spots grabados. La señal llega a toda la ciudad y hoy está entre las FM más escuchadas de Marcos Juárez.',
   },
   {
     titulo: 'La radio online',
     texto:
-      'El mismo audio desde cualquier teléfono o computadora, entrando al sitio. Rompe el límite de la antena.',
+      'La misma programación que sale por la FM 99.9 se escucha online en comunidadfanmj.com.ar, desde cualquier teléfono o computadora. Rompe el límite de la antena.',
   },
   {
     titulo: 'Las redes',
@@ -64,7 +64,7 @@ const alAire = [
   },
   {
     titulo: 'Radio online',
-    texto: 'Todo lo que sale al aire sale también por internet, sin costo extra ni límite de distancia.',
+    texto: 'La misma programación que sale por la FM 99.9 se escucha online en comunidadfanmj.com.ar, sin costo extra ni límite de distancia.',
   },
 ];
 
@@ -109,15 +109,11 @@ const institucional = [
       <p class="volanta">Propuesta de difusión</p>
       <h1 id="h-hero">Entre las FM más escuchadas de Marcos Juárez. Y el portal informativo del sudeste cordobés</h1>
       <p class="entrada">
-        Comunidad FAN Marcos Juárez es la repetidora oficial de Comunidad FAN en el 99.9 del dial: la
-        programación se emite desde los estudios centrales de Rosario y la difusión local se realiza
-        mediante spots grabados. Desde 2026 sumó un sitio de noticias propio, con redacción enfocada
-        en la ciudad y el sudeste cordobés.
+        Comunidad FAN Marcos Juárez es la repetidora oficial de Comunidad FAN en el 99.9 del dial: se
+        repite la transmisión de Comunidad FAN Rosario y la difusión local se emite por spots
+        grabados. La misma programación que sale por la FM se escucha online en comunidadfanmj.com.ar.
+        Desde 2026 el sitio sumó además redacción propia, enfocada en la ciudad y el sudeste cordobés.
       </p>
-      <div class="acciones">
-        <a href={wa} class="boton boton-violeta" target="_blank" rel="noopener">Hablar por WhatsApp</a>
-        <a href="#espacios" class="baja">Ver los espacios</a>
-      </div>
     </section>
 
     <section class="bloque" aria-labelledby="h-alcance">
@@ -131,10 +127,6 @@ const institucional = [
           </li>
         ))}
       </ul>
-      <p class="remate">
-        El aire llega en el momento. La radio online, las redes y el sitio siguen llegando después, y a
-        gente que no estaba escuchando.
-      </p>
     </section>
 
     <section class="bloque" aria-labelledby="h-canales">
@@ -167,9 +159,10 @@ const institucional = [
       <p class="volanta">Al aire</p>
       <h2 id="h-aire">La radio ya no termina donde termina la antena</h2>
       <p class="intro">
-        La FM 99.9 se escucha en el dial en toda la ciudad y también por internet, entrando al sitio.
-        El mismo aviso que sale para el vecino lo escucha quien está trabajando afuera o siguiendo la
-        radio desde el celular.
+        En la 99.9 se repite la transmisión de Comunidad FAN Rosario y la difusión local se emite por
+        spots grabados. La misma programación que sale por la FM se escucha online en
+        comunidadfanmj.com.ar: el mismo aviso llega al vecino del dial y a quien está trabajando
+        afuera o sigue la radio desde el celular.
       </p>
       <ul class="tarjetas tres">
         {alAire.map((c) => (
