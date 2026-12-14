@@ -12,7 +12,22 @@
   .pk .volanta::before { content: ''; width: 36px; height: 4px; background: var(--fucsia); flex: none; }
 
   .pk .hero { padding-block: 16px 40px; border-bottom: 1px solid rgba(45, 0, 93, 0.14); }
-  .pk .hero h1 { margin: 0; font-size: clamp(1.9rem, 4.6vw, 3rem); line-height: 1.1; color: var(--violeta); }
+  .pk .hero h1 { margin: 0; }
+  /* Jerarquía de portada: la marca primero, abajo qué es el documento */
+  .pk .hero .marca {
+    display: block;
+    font-size: clamp(1.9rem, 4.6vw, 3rem); line-height: 1.1; color: var(--violeta);
+  }
+  .pk .hero .tipo {
+    display: block; margin-top: 12px;
+    font-size: clamp(0.85rem, 1.5vw, 1rem); font-weight: 700;
+    letter-spacing: 0.1em; text-transform: uppercase; color: var(--fucsia-oscuro);
+  }
+  .pk .lema {
+    margin: 30px 0 0; max-width: 24ch;
+    font-size: clamp(1.3rem, 2.8vw, 1.9rem); font-weight: 700; line-height: 1.2;
+    color: var(--violeta);
+  }
   .pk .entrada { margin: 20px 0 0; max-width: 62ch; font-size: 1.1rem; line-height: 1.6; }
   .pk .acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 28px; }
   .pk .baja { font-weight: 600; color: var(--violeta); }
