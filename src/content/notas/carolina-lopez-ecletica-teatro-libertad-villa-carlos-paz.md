@@ -6,8 +6,8 @@ etiquetas: [entrevistas, shows, cultura]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-15T17:12:00-03:00
-foto: ./img/carolina-lopez-entrevista-ecletica.jpg
-fotoAlt: "Carolina López durante la entrevista por videollamada"
+foto: ./img/carolina-lopez-fran-lucero-entrevista.jpg
+fotoAlt: "Carolina López en videollamada junto a Fran Lucero en el estudio, durante la entrevista"
 destacada: true
 seoTitulo: "Carolina López lleva Ecléctica a Villa Carlos Paz"
 seoDescripcion: "La cantante de Marcos Juárez Carolina López presenta Ecléctica en el Teatro Libertad de Villa Carlos Paz: cuatro funciones entre enero y febrero de 2027."
@@ -29,13 +29,22 @@ Esa mezcla, que podría sonar a rompecabezas, para ella es justamente el punto. 
 
 En el repertorio conviven cosas tan distintas como el tema central de Titanic y *Quién se ha tomado todo el vino*. "Trato de a cada una de las canciones ponerle mi propia impronta, mi sello como cantante", explicó. También reconoció que el formato exige bastante, no solo a ella sino a los músicos que la acompañan: pasar de un género a otro en la misma noche no es gratis.
 
-![El estudio de Comunidad Fan durante la entrevista](./img/carolina-lopez-entrevista-estudio.jpg)
+<a class="ver-entrevista" href="https://youtu.be/d_-l7jaAXnA" target="_blank" rel="noopener">
+  <span class="ve-play" aria-hidden="true">▶</span>
+  <span>
+    <span class="ve-rotulo">Entrevista completa</span>
+    <span class="ve-titulo">Mirá la nota con Carolina López en Comunidad Fan</span>
+    <span class="ve-url">youtu.be/d_-l7jaAXnA</span>
+  </span>
+</a>
 
 ## Lo que busca que pase en la sala
 
 Más allá del repertorio, lo que le interesa es el recorrido emocional de la función.
 
 "Lo que yo deseo siempre en cada uno de los shows es que la gente vaya pasando tanto por la emoción, por el recuerdo, por la escucha, por cantar conmigo, y también pueda sentir esa energía, la alegría", dijo.
+
+![Carolina López durante la entrevista](./img/carolina-lopez-entrevista-ecletica.jpg)
 
 ## Las fechas
 
