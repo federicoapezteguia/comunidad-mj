@@ -1,6 +1,6 @@
 ---
-titulo: "La Legislatura trata el 22 de diciembre un paquete de cambios electorales"
-bajada: "El proyecto más discutido propone cambiar el método con el que se reparten las 44 bancas de distrito único. El oficialismo dice que es constitucional y la UCR lo rechaza."
+titulo: "Un proyecto para cambiar el reparto de bancas tensiona la Legislatura"
+bajada: "La iniciativa propone reemplazar el D'Hondt por el método Sainte-Laguë en las 44 bancas de distrito único. Todavía no tiene fecha de tratamiento y la UCR la rechaza."
 seccion: cordoba
 etiquetas: [politica, gobierno]
 autor: redaccion
@@ -8,13 +8,13 @@ fecha: 2026-12-14T11:55:00-03:00
 foto: ./img/legislatura-cordoba-recinto-sesion.jpg
 fotoAlt: "Vista del recinto de la Legislatura de Córdoba durante una sesión, desde la banca de una legisladora"
 destacada: false
-seoTitulo: "Córdoba trata cambios al Código Electoral el 22"
+seoTitulo: "Proyecto para cambiar el reparto de bancas en Córdoba"
 seoDescripcion: "La Legislatura de Córdoba tratará el 22 de diciembre un paquete de reformas al Código Electoral provincial, con el método de reparto de bancas en discusión."
 ---
 
-La última sesión del año en la Legislatura de Córdoba quedó marcada en el calendario político. El 22 de diciembre es la fecha que dispuso el oficialismo para tratar un paquete de modificaciones al Código Electoral provincial, a pocos meses de las elecciones de 2027.
+Un proyecto para modificar el Código Electoral de Córdoba abrió un frente de tensión en la Legislatura, a poco más de un año de las elecciones de 2027.
 
-Varios de los proyectos tomaron estado parlamentario la semana pasada.
+Todavía no tiene fecha de tratamiento. Se especula con la sesión del 22 de diciembre, la última del año, en la que se aprueba en segunda lectura el Presupuesto 2027, aunque tampoco se descarta que la discusión se corra a los días entre las fiestas. Varios de los proyectos tomaron estado parlamentario la semana pasada.
 
 ## Qué propone el proyecto más discutido
 
@@ -34,6 +34,6 @@ Legisladores del justicialismo admitieron que la iniciativa se analizará en com
 
 ## Lo que no está en el paquete
 
-Hay una modificación que la Provincia venía mirando con interés y que no quedó incluida: la reducción de 90 a 60 días del plazo que debe mediar entre el llamado a elecciones y la votación.
+Conviene no mezclar dos discusiones que corren en paralelo. La reducción de 90 a 60 días del plazo para convocar a elecciones no forma parte de esto: es una reforma del código electoral municipal de la ciudad de Córdoba, que se debate en el Concejo Deliberante de la capital y no toca al resto de la provincia.
 
-Entre las iniciativas que sí integran el paquete figura un proyecto de la legisladora radical Brenda Austin para regular los cambios de domicilio en el interior, un punto que toca de cerca a los municipios del departamento.
+Entre las iniciativas que sí acompañan al proyecto de Bisotto figura un proyecto de la legisladora radical Brenda Austin para regular los cambios de domicilio en el interior, un punto que toca de cerca a los municipios del departamento.

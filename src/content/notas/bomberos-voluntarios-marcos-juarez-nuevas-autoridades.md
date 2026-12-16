@@ -1,6 +1,6 @@
 ---
 titulo: "Bomberos Voluntarios pone en funciones a sus nuevas autoridades el viernes"
-bajada: "Santiago Pereyra será el jefe del cuerpo activo y Hernán Gilli el subjefe, para el período 2027/2028. El acto es el 19 de diciembre a las 19."
+bajada: "El cuerpo activo queda a cargo de Santiago Pereyra, con Hernán Gilli como segundo, por el período 2027/2028. El acto es el viernes 19 a las 19."
 seccion: marcos-juarez
 etiquetas: [instituciones, seguridad, sociedad]
 localidad: marcos-juarez
