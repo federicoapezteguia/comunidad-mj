@@ -4,7 +4,22 @@
 
 **Regla:** cada vez que se pida un relevamiento de noticias, revisar TODAS las fuentes de esta lista (las locales de Marcos Juárez, las de Córdoba y las nacionales, más las oficiales). Si un sitio no abre directo, llegar a sus notas por el buscador. Al proponer, indicar qué fuentes se revisaron.
 
-**Estado de los enlaces (16/12/2026):** la única local comprobada abriendo es Cadena Sudeste. Las otras siete locales vienen de la lista anterior, que las tenía anotadas como dominio suelto, y falta confirmar que la dirección sea la correcta: hasta hoy ninguna devolvió resultados. Las provinciales, las nacionales y las oficiales son direcciones estándar, pendientes de comprobar una por una. Cuando una fuente no abra en dos relevamientos seguidos, avisarlo y proponer sacarla de la lista en lugar de seguir arrastrándola.
+**Estado de las locales, probadas una por una el 16/12/2026:**
+
+| Fuente | Estado |
+|---|---|
+| Red Panorama | Abre. Varias notas por día. La más completa de todas. |
+| Diario Estación | Abre. Varias notas por día, con Marcos Juárez y la región. |
+| Semanario Marcos Juárez | Abre. Notas diarias. |
+| Guía Media | Abre. Ritmo más lento. Ojo: tiene texto de spam inyectado en los metadatos del sitio, conviene mirar cada nota con atención. |
+| Radio Centro Marcos Juárez | Abre. Sobre todo partes de prensa del Gobierno provincial. |
+| La Info Semanal | Abre. Es semanal, pocas notas. |
+| Cadena Sudeste | Las notas sueltas abren bien. **La portada llega siempre congelada**, así que el listado del día no se ve: para las notas nuevas hay que pedir los enlaces. |
+| Municipalidad de Marcos Juárez | No abre: error del servidor. |
+| Radio Más Marcos Juárez | No abre: error del sitio. |
+| Córdoba Interior Informa | No abre: el sitio bloquea la lectura automática. |
+
+Las provinciales, las nacionales y las oficiales son direcciones estándar, todavía sin probar una por una. Cuando una fuente no abra en dos relevamientos seguidos, avisarlo y proponer sacarla de la lista en lugar de seguir arrastrándola.
 
 ### Marcos Juárez y la zona (sudeste cordobés)
 - Cadena Sudeste — https://www.cadenasudeste.com/
