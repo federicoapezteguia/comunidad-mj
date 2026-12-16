@@ -1,6 +1,6 @@
 ---
-titulo: "ANSES atiende este miércoles en Monte Buey, en el Centro de Jubilados"
-bajada: "La jornada es de 9 a 13 en Maipú 325. Se pueden hacer consultas por AUH, asignaciones, libretas, cambio de boca de pago y Clave de la Seguridad Social."
+titulo: "Monte Buey tiene mesa de ANSES el miércoles, de 9 a 13, en el Centro de Jubilados"
+bajada: "Son cuatro horas en Maipú 325 para destrabar lo que no se resuelve por la web: AUH, libretas, cambio de boca de pago, Programa Hogar y Clave de la Seguridad Social."
 seccion: region
 etiquetas: [instituciones, sociedad]
 localidad: monte-buey
@@ -9,7 +9,7 @@ fecha: 2026-12-15T15:10:00-03:00
 foto: ./img/anses-operativo-monte-buey.jpg
 fotoAlt: "Unidad móvil de ANSES estacionada durante una jornada de atención en la vía pública"
 destacada: false
-seoTitulo: "ANSES atiende este miércoles en Monte Buey"
+seoTitulo: "Mesa de ANSES en Monte Buey: miércoles de 9 a 13"
 seoDescripcion: "ANSES realiza una jornada de atención en Monte Buey el miércoles 16 de diciembre, de 9 a 13, en el Centro de Jubilados de Maipú 325."
 ---
 
@@ -17,7 +17,7 @@ Los vecinos de Monte Buey van a poder resolver trámites de ANSES sin moverse de
 
 La atención va de 9 a 13 en el Centro de Jubilados, en Maipú 325. Es por ese horario solamente: no hay turno tarde.
 
-## Qué se puede consultar
+## Todo lo que entra en esas cuatro horas
 
 El abanico es amplio y cubre casi todo lo que suele trabarse por teléfono o por la web.
 

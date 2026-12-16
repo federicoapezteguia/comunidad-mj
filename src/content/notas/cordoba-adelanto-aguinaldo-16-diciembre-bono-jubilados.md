@@ -1,5 +1,5 @@
 ---
-titulo: "Córdoba lleva la jubilación mínima a $1.000.000 y adelanta el aguinaldo al miércoles"
+titulo: "El aguinaldo provincial cae este miércoles y la mínima trepa a $1.000.000"
 bajada: "Además del bono de $100.000, el paquete incluye la baja de los aportes a la Caja del 8% al 6% y la suspensión del diferimiento para los haberes de hasta $2,5 millones."
 seccion: cordoba
 etiquetas: [economia, gobierno]
@@ -34,7 +34,7 @@ La primera es un refuerzo de $100.000 para jubilados y pensionados provinciales 
 
 La segunda es una suba del haber mínimo provincial, que pasa de $800.000 a $1.000.000.
 
-## Los cambios en el sistema previsional
+## Qué más se toca de la Caja
 
 El anuncio no se agota en el bono. La provincia presentó además un paquete de reparación previsional que, según el propio gobierno, va a alcanzar al 90% de los beneficiarios del sistema.
 

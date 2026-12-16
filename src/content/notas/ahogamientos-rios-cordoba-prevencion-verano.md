@@ -1,6 +1,6 @@
 ---
 titulo: "Seis muertes por ahogamiento en ríos de Córdoba desde principios de noviembre"
-bajada: "Cuatro ocurrieron en la última semana. La más reciente fue este lunes en el río El Durazno, en Villa Yacanto. Las crecientes repentinas son el factor que más se repite."
+bajada: "Dos tercios de esas muertes se concentraron en los últimos siete días, con el verano todavía sin empezar. Entre las víctimas hay tres chicos, y la creciente repentina es el factor que más se repite."
 seccion: cordoba
 etiquetas: [seguridad, sociedad]
 autor: redaccion

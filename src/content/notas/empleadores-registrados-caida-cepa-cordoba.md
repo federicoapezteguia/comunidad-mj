@@ -1,6 +1,6 @@
 ---
-titulo: "Hay 32.862 empleadores registrados menos que hace tres años y Córdoba está entre los más golpeados"
-bajada: "Un informe del CEPA sobre datos de la Superintendencia de Riesgos del Trabajo marca una caída del 6,4% entre noviembre de 2023 y septiembre de este año. En Córdoba la baja llega al 9,7%."
+titulo: "Córdoba perdió 5.102 empleadores registrados y cayó más que el promedio del país"
+bajada: "Un informe del CEPA sobre registros de la Superintendencia de Riesgos del Trabajo cuenta 32.862 empleadores menos en todo el país desde noviembre de 2023. En la provincia la baja fue del 9,7%."
 seccion: nacionales
 etiquetas: [economia, empresas]
 autor: redaccion

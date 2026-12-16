@@ -1,5 +1,5 @@
 ---
-titulo: "Carolina López lleva Ecléctica a Villa Carlos Paz: cuatro funciones en el Teatro Libertad"
+titulo: "Cuatro funciones en el Teatro Libertad para Ecléctica, el show de Carolina López"
 bajada: "La cantante de Marcos Juárez debuta en la temporada de verano con un espectáculo que cruza folklore, tango y canto lírico. También estará en el lanzamiento oficial, el 22 de diciembre."
 seccion: espectaculos
 etiquetas: [entrevistas, shows, cultura]

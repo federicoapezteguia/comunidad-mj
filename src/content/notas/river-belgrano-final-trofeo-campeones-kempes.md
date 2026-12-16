@@ -29,7 +29,7 @@ Dos cosas conviene saberlas de antemano: el día del partido no hay venta en las
 
 ![Jugadores de Belgrano y River en el estadio Kempes](./img/belgrano-river-kempes-final-2026.jpg)
 
-## Qué pasa si empatan
+## Si los noventa no alcanzan
 
 Si los noventa minutos terminan igualados, se juegan treinta de alargue, en dos tiempos de quince. Si la paridad se mantiene, el campeón sale por penales.
 
