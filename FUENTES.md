@@ -4,38 +4,54 @@
 
 **Regla:** cada vez que se pida un relevamiento de noticias, revisar TODAS las fuentes de esta lista (las locales de Marcos Juárez, las de Córdoba y las nacionales, más las oficiales). Si un sitio no abre directo, llegar a sus notas por el buscador. Al proponer, indicar qué fuentes se revisaron.
 
+**Estado de los enlaces (16/12/2026):** la única local comprobada abriendo es Cadena Sudeste. Las otras siete locales vienen de la lista anterior, que las tenía anotadas como dominio suelto, y falta confirmar que la dirección sea la correcta: hasta hoy ninguna devolvió resultados. Las provinciales, las nacionales y las oficiales son direcciones estándar, pendientes de comprobar una por una. Cuando una fuente no abra en dos relevamientos seguidos, avisarlo y proponer sacarla de la lista en lugar de seguir arrastrándola.
+
 ### Marcos Juárez y la zona (sudeste cordobés)
-- Municipalidad de Marcos Juárez (mmj.gob.ar)
-- redpanorama.com.ar
-- lainfosemanal.com.ar
-- semanariomj.com
-- diarioestacion.com.ar
-- Cadena Sudeste
-- radiocentromj.com.ar
-- cordobainteriorinforma.com
-- guiamedia.com.ar
-- radiomasmj.com.ar
+- Cadena Sudeste — https://www.cadenasudeste.com/
+- Municipalidad de Marcos Juárez — https://mmj.gob.ar/
+- Red Panorama — https://redpanorama.com.ar/
+- La Info Semanal — https://lainfosemanal.com.ar/
+- Semanario Marcos Juárez — https://semanariomj.com/
+- Diario Estación — https://diarioestacion.com.ar/
+- Radio Centro Marcos Juárez — https://radiocentromj.com.ar/
+- Córdoba Interior Informa — https://cordobainteriorinforma.com/
+- Guía Media — https://guiamedia.com.ar/
+- Radio Más Marcos Juárez — https://radiomasmj.com.ar/
 
 ### Provincia de Córdoba
-- lavoz.com.ar
-- eldoce.tv
-- cadena3.com
-- cba24n.com.ar
-- hoydia.com.ar
-- comercioyjusticia.info
-- **Siempre además:** fuentes oficiales y gubernamentales (Gobierno de Córdoba: cba.gov.ar / prensa.cba.gov.ar, Legislatura, Justicia de Córdoba, ministerios, municipios).
+- La Voz del Interior — https://www.lavoz.com.ar/
+- El Doce — https://eldoce.tv/
+- Cadena 3 — https://www.cadena3.com/
+- CBA24N — https://www.cba24n.com.ar/
+- Hoy Día Córdoba — https://hoydia.com.ar/
+- Comercio y Justicia — https://comercioyjusticia.info/
+- **Siempre además, fuentes oficiales:**
+  - Gobierno de Córdoba — https://www.cba.gov.ar/
+  - Prensa del Gobierno de Córdoba — https://prensa.cba.gov.ar/
+  - Legislatura de Córdoba — https://www.legislaturacba.gob.ar/
+  - Poder Judicial de Córdoba — https://www.justiciacordoba.gob.ar/
+  - Ministerios provinciales y municipios de la zona (desde el sitio del Gobierno de Córdoba).
 
 ### Nacionales
-- infobae.com
-- tn.com.ar
-- clarin.com
-- lanacion.com.ar
-- ambito.com
-- cronista.com
-- pagina12.com.ar
-- perfil.com
-- a24.com
-- **Siempre además:** fuentes oficiales y gubernamentales (Casa Rosada / argentina.gob.ar, Boletín Oficial, INDEC, BCRA, Congreso, Poder Judicial, ministerios).
+- Infobae — https://www.infobae.com/
+- TN — https://tn.com.ar/
+- Clarín — https://www.clarin.com/
+- La Nación — https://www.lanacion.com.ar/
+- Ámbito — https://www.ambito.com/
+- El Cronista — https://www.cronista.com/
+- Página/12 — https://www.pagina12.com.ar/
+- Perfil — https://www.perfil.com/
+- A24 — https://www.a24.com/
+- **Siempre además, fuentes oficiales:**
+  - Casa Rosada — https://www.casarosada.gob.ar/
+  - Argentina.gob.ar — https://www.argentina.gob.ar/
+  - Boletín Oficial — https://www.boletinoficial.gob.ar/
+  - INDEC — https://www.indec.gob.ar/
+  - BCRA — https://www.bcra.gob.ar/
+  - Cámara de Diputados — https://www.diputados.gob.ar/
+  - Senado — https://www.senado.gob.ar/
+  - Corte Suprema — https://www.csjn.gov.ar/
+  - Ministerios nacionales (desde Argentina.gob.ar).
 
 ### Espectáculos (series, novelas, TV, famosos, virales)
 - Las secciones de espectáculos de los medios nacionales de la lista (Infobae, TN, Clarín, La Nación, Página/12, Perfil, A24) y de los provinciales (La Voz, El Doce, Cadena 3).
