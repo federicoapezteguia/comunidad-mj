@@ -30,7 +30,7 @@ Esa mezcla, que podría sonar a rompecabezas, para ella es justamente el punto. 
 En el repertorio conviven cosas tan distintas como el tema central de Titanic y *Quién se ha tomado todo el vino*. "Trato de a cada una de las canciones ponerle mi propia impronta, mi sello como cantante", explicó. También reconoció que el formato exige bastante, no solo a ella sino a los músicos que la acompañan: pasar de un género a otro en la misma noche no es gratis.
 
 <a class="ver-entrevista" href="https://youtu.be/d_-l7jaAXnA" target="_blank" rel="noopener">
-  <span class="ve-play" aria-hidden="true">▶</span>
+  <span class="ve-play" aria-hidden="true"><svg viewBox="0 0 24 17"><rect width="24" height="17" rx="5" fill="#ff0000"/><path d="M9.6 4.8v7.4l6.4-3.7z" fill="#ffffff"/></svg></span>
   <span>
     <span class="ve-rotulo">Entrevista completa</span>
     <span class="ve-titulo">Mirá la nota con Carolina López en Comunidad Fan</span>
