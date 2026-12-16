@@ -6,6 +6,7 @@ etiquetas: [entrevistas, shows, cultura]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-15T17:12:00-03:00
+fuente: ["entrevista propia de Comunidad Fan"]
 foto: ./img/carolina-lopez-fran-lucero-entrevista.jpg
 fotoAlt: "Carolina López en videollamada junto a Fran Lucero en el estudio, durante la entrevista"
 destacada: true

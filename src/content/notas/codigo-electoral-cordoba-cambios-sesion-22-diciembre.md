@@ -5,6 +5,7 @@ seccion: cordoba
 etiquetas: [politica, gobierno]
 autor: redaccion
 fecha: 2026-12-14T11:55:00-03:00
+fuente: ["https://www.perfil.com/cordoba/aliada-del-pj-agito-el-tablero-politico-y-encendio-las-alarmas-opositoras-por-una-reforma-electoral-aPbeC1I2tZNH", "https://www.letrap.com.ar/politica/una-radical-aliada-martin-llaryora-impulsa-una-reforma-que-alienta-los-partidos-chicos-competir-solos-n5428852"]
 foto: ./img/legislatura-cordoba-recinto-sesion.jpg
 fotoAlt: "Vista del recinto de la Legislatura de Córdoba durante una sesión, desde la banca de una legisladora"
 destacada: false

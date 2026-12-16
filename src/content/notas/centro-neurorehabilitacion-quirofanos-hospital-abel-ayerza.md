@@ -6,6 +6,7 @@ etiquetas: [salud, obras, instituciones]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-14T09:40:00-03:00
+fuente: ["sin registrar: nota anterior a este campo, no se pudo reconstruir"]
 foto: ./img/centro-neurorehabilitacion-hospital-abel-ayerza.jpg
 fotoAlt: "Autoridades aplauden frente a la entrada del nuevo Centro de Neurorehabilitación, con el cartel del edificio sobre la puerta"
 destacada: true

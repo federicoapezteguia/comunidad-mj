@@ -5,6 +5,7 @@ seccion: nacionales
 etiquetas: [economia, empresas]
 autor: redaccion
 fecha: 2026-12-15T17:05:00-03:00
+fuente: ["texto aportado por la redaccion"]
 foto: ./img/caida-empleadores-registrados-argentina.jpg
 fotoAlt: "Gráfico con una flecha roja en descenso sobre barras azules"
 destacada: false

@@ -6,6 +6,7 @@ etiquetas: [futbol, deportes, eventos]
 localidad: cordoba-capital
 autor: redaccion
 fecha: 2026-12-15T16:35:00-03:00
+fuente: ["texto aportado por la redaccion"]
 foto: ./img/river-belgrano-trofeo-campeones-kempes.jpg
 fotoAlt: "Un jugador de Belgrano y uno de River disputan la pelota durante un partido"
 destacada: false

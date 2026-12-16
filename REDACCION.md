@@ -69,6 +69,28 @@ notas viejas con nuevas y ya hubo dos casos de material de años anteriores que
 llegó a la mesa de edición como si fuera del día. Si no se puede fechar con
 certeza, no se publica.
 
+## Anotar siempre la fuente
+
+Toda nota lleva en el frontmatter el campo `fuente`, con el enlace del material
+del que salió. Es de uso interno: no se muestra en el sitio, ni en el RSS, ni en
+los sitemaps. Está para que cualquier revisión posterior pueda comparar la nota
+con el original.
+
+```yaml
+fuente: ["https://ejemplo.com/la-nota-original"]
+fuente: ["parte de prensa del municipio"]
+fuente: ["entrevista propia"]
+```
+
+Si hubo más de una fuente, van todas. Si no hubo enlace, se describe de dónde
+vino la información con esas mismas palabras.
+
+Para ver qué notas recientes quedaron sin el dato:
+
+```
+node scripts/revisar-fuentes.mjs
+```
+
 ## Qué hacer cuando no se puede verificar
 
 Si no se consigue el texto original de una nota ya publicada, se avisa y se

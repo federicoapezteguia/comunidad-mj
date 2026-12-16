@@ -6,6 +6,7 @@ etiquetas: [instituciones, sociedad]
 localidad: monte-buey
 autor: redaccion
 fecha: 2026-12-15T15:10:00-03:00
+fuente: ["texto aportado por la redaccion"]
 foto: ./img/anses-operativo-monte-buey.jpg
 fotoAlt: "Unidad móvil de ANSES estacionada durante una jornada de atención en la vía pública"
 destacada: false

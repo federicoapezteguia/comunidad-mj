@@ -5,6 +5,7 @@ seccion: cordoba
 etiquetas: [economia, gobierno]
 autor: redaccion
 fecha: 2026-12-15T16:45:00-03:00
+fuente: ["texto aportado por la redaccion"]
 foto: ./img/llaryora-anuncio-jubilaciones-cordoba.jpg
 fotoAlt: "Martín Llaryora con el micrófono durante el anuncio de las medidas previsionales, acompañado por funcionarios provinciales"
 destacada: false

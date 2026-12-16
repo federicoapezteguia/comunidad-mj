@@ -5,6 +5,7 @@ seccion: cordoba
 etiquetas: [seguridad, sociedad]
 autor: redaccion
 fecha: 2026-12-15T16:15:00-03:00
+fuente: ["texto aportado por la redaccion"]
 foto: ./img/rescatistas-rio-cordoba-busqueda.jpg
 fotoAlt: "Rescatistas con casco dentro de un río de las sierras durante un operativo de búsqueda"
 destacada: false

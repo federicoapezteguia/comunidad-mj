@@ -6,6 +6,7 @@ etiquetas: [educacion, municipio, sociedad]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-15T15:45:00-03:00
+fuente: ["texto aportado por la redaccion"]
 foto: ./img/becas-unvm-marcos-juarez.jpg
 fotoAlt: "Colectivo con destino a Villa María frente al campus de la Universidad Nacional de Villa María"
 destacada: true

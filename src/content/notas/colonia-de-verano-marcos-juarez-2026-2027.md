@@ -6,6 +6,7 @@ etiquetas: [municipio, deportes, sociedad]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-15T17:08:00-03:00
+fuente: ["redes de la Municipalidad de Marcos Juarez"]
 foto: ./img/colonia-verano-marcos-juarez-pileta.jpg
 fotoAlt: "Un pato inflable gigante dentro de una pileta al aire libre, detrás de un cerco perimetral"
 destacada: true

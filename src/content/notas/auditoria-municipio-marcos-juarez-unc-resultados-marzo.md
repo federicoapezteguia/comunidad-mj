@@ -6,6 +6,7 @@ etiquetas: [municipio, gobierno, politica]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-14T10:05:00-03:00
+fuente: ["https://www.cadenasudeste.com/novedad/nuevo-intendente-marcos-juarez-anuncio-auditorias-medidas-gestion"]
 foto: ./img/font-discurso-auditoria-marcos-juarez.jpg
 fotoAlt: "Germán Font habla frente a un micrófono durante un acto en Marcos Juárez"
 destacada: true

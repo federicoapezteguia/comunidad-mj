@@ -29,6 +29,13 @@ const notas = defineCollection({
       // Multimedia
       youtube: z.string().optional(), // ID del video, ej. dQw4w9WgXcQ
       audio: z.string().url().optional(),
+      // De dónde salió la información. USO INTERNO DE LA REDACCIÓN:
+      // no se muestra en el sitio, ni en el RSS, ni en los sitemaps.
+      // Sirve para poder auditar después que la redacción sea propia y no
+      // arrastre la forma del original (ver REDACCION.md).
+      // Puede ser una URL, o una descripción cuando no hay enlace:
+      // "parte de prensa del municipio", "entrevista propia", "gacetilla".
+      fuente: z.array(z.string()).default([]),
       // SEO opcional (si no, se usan titulo y bajada)
       seoTitulo: z.string().max(70).optional(),
       seoDescripcion: z.string().max(170).optional(),

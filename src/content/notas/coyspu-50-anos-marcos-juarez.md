@@ -6,6 +6,7 @@ etiquetas: [instituciones, sociedad, empresas]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-14T10:30:00-03:00
+fuente: ["https://www.cadenasudeste.com/novedad/marcos-juarez-50-anos-coyspu-plantea-revisar-redes-agua-cloacas"]
 foto: ./img/coyspu-marcos-juarez-50-anos.jpg
 fotoAlt: "Socios y dirigentes de COYSPU sobre el escenario, frente a la pantalla con el logo de los 50 años"
 destacada: true

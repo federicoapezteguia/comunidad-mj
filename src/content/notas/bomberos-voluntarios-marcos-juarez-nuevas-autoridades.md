@@ -6,6 +6,7 @@ etiquetas: [instituciones, seguridad, sociedad]
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-14T10:55:00-03:00
+fuente: ["https://www.cadenasudeste.com/novedad/bomberos-marcos-juarez-santiago-pereyra-sera-nuevo-jefe"]
 foto: ./img/bomberos-voluntarios-marcos-juarez-desfile.jpg
 fotoAlt: "El cuerpo activo de Bomberos Voluntarios de Marcos Juárez desfila por una calle de la ciudad con uniforme de gala"
 destacada: false
