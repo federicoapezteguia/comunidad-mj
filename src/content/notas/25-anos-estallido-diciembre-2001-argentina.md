@@ -8,7 +8,7 @@ fecha: 2026-12-18T15:50:00-03:00
 fuente: ["La Voz del Interior"]
 foto: ./img/crisis-2001-represion-obelisco.jpg
 fotoAlt: "Policías montados avanzan por una avenida entre el humo, con el Obelisco de fondo, durante los incidentes de diciembre de 2001"
-destacada: false
+destacada: true
 seoTitulo: "A 25 años del estallido del 19 y 20 de diciembre"
 seoDescripcion: "Se cumplen 25 años del estallido de diciembre de 2001: el corralito, el estado de sitio, los cacerolazos, la represión con 39 muertos y la renuncia de De la Rúa."
 ---
