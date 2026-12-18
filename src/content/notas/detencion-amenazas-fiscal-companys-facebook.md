@@ -14,7 +14,7 @@ seoTitulo: "Detenido por amenazar a una fiscal en Facebook"
 seoDescripcion: "La Fiscalía de Instrucción de Marcos Juárez detuvo e imputó por amenazas a un hombre de Villa María que escribió contra la fiscal Juliana Companys en Facebook."
 ---
 
-Escribir desde una cuenta de Facebook no es escribir desde el anonimato. Eso es lo que quedó demostrado en Marcos Juárez, donde la Fiscalía de Instrucción detuvo a un hombre mayor de edad, de Villa María, que quedó imputado por el delito de amenazas contra una fiscal.
+Escribir desde una cuenta de Facebook no es escribir desde el anonimato. Eso es lo que quedó demostrado en Marcos Juárez, donde la Fiscalía de Instrucción a cargo de Fernando Epelde detuvo a un hombre mayor de edad, de Villa María, que quedó imputado por el delito de amenazas contra una fiscal.
 
 La destinataria de los mensajes fue Juliana Companys, fiscal de Instrucción de Villa María.
 
@@ -38,7 +38,7 @@ Las pruebas reunidas en ese plazo derivaron en la detención.
 
 El hombre registra antecedentes penales en el departamento General San Martín y permanece alojado en el Complejo Carcelario N.º 5 de Villa María.
 
-A la Fiscalía le quedan algunas diligencias probatorias pendientes. En los próximos días le va a tomar declaración y después el fiscal resolverá si continúa detenido o si transita el proceso en libertad.
+A la Fiscalía le quedan algunas diligencias probatorias pendientes. En los próximos días le va a tomar declaración y después Epelde resolverá si continúa detenido o si transita el proceso en libertad.
 
 ## El mensaje que dejó la causa
 
