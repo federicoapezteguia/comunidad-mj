@@ -2,6 +2,16 @@
   "canalId": "UCodsF2bJD3tqXWPjZyKhmIA",
   "videos": [
     {
+      "id": "M_am_3iIQsg",
+      "titulo": "¡Navidad esta cada vez más cerca y así lo vive la gente en el Palacio de la Oportunidad!",
+      "fecha": "2026-12-21T15:11:50+00:00"
+    },
+    {
+      "id": "eHw02_bkuzw",
+      "titulo": "¡Llega \"Noche Shopping\" al Alto Rosario!",
+      "fecha": "2026-12-21T15:11:46+00:00"
+    },
+    {
       "id": "iNx7EluImtc",
       "titulo": "¡Tan Biónica volvió a Rosario y se vivió una Noche Mágica!",
       "fecha": "2026-12-09T15:21:58+00:00"
@@ -50,16 +60,6 @@
       "id": "l0nWofL4GCs",
       "titulo": "¡Apertura de \"Feria del Centro\" y convocatoria de bailarines para Cosquín 2027!",
       "fecha": "2026-10-03T11:45:58+00:00"
-    },
-    {
-      "id": "DWKX5Lbcp9I",
-      "titulo": "¿Qué guarda la gente en su heladera?",
-      "fecha": "2026-10-02T13:15:37+00:00"
-    },
-    {
-      "id": "Swl-dNK2UgI",
-      "titulo": "¡La Comunidad presente en el reconocimiento a los deportistas Rosarinos!",
-      "fecha": "2026-09-29T15:16:18+00:00"
     }
   ]
 }
