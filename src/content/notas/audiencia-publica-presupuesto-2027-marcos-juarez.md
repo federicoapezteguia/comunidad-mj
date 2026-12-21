@@ -29,11 +29,3 @@ La Ordenanza Impositiva es la otra mitad de la ecuación, y la que se siente má
 ## Quién puede ir
 
 La convocatoria es abierta. El municipio invita a los vecinos a participar y a hacer aportes sobre la planificación del año que viene.
-
-Lo que no se aclaró en la convocatoria es el procedimiento: si hay que inscribirse antes para tomar la palabra, si se pueden dejar propuestas por escrito o si alcanza con presentarse. Quien tenga pensado hablar conviene que lo consulte antes en el Concejo Deliberante.
-
-## Por qué conviene ir
-
-Las audiencias públicas suelen pasar desapercibidas y terminan con pocas sillas ocupadas. Pero es el único momento formal en que el vecino puede decir algo sobre las cuentas municipales antes de que se aprueben y empiecen a regir en enero.
-
-Después, el número ya está cerrado.
