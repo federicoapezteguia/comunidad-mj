@@ -7,8 +7,8 @@ localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-21T08:15:00-03:00
 fuente: ["https://www.guiamedia.com.ar/audiencias-publicas-presupuesto-2027/2026/"]
-foto: ./img/presupuesto-municipal-pesos-marcos-juarez.jpg
-fotoAlt: "Billetes de pesos argentinos"
+foto: ./img/vista-marcos-juarez-ciudad.jpg
+fotoAlt: "Vista de Marcos Juárez"
 destacada: true
 seoTitulo: "Audiencia por el Presupuesto 2027: martes a las 12"
 seoDescripcion: "La segunda audiencia pública por el Presupuesto Municipal 2027 y la Ordenanza Impositiva de Marcos Juárez se realiza el martes 22 de diciembre a las 12."
