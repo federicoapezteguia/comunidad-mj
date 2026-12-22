@@ -9,8 +9,8 @@ etiquetas:
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-22T16:13:00-03:00
-foto: ./img/pirotecnia-prohibida-marcos-juarez.jpg
-fotoAlt: Fuegos artificiales estallando en el cielo nocturno
+foto: ./img/concejo-deliberante-marcos-juarez-frente.jpg
+fotoAlt: Frente del Concejo Deliberante de Marcos Juárez
 destacada: true
 fuente:
   - https://www.eldiariociudad.com/not.php?id=3043

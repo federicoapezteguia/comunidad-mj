@@ -8,8 +8,8 @@ etiquetas:
   - turismo
 autor: redaccion
 fecha: 2026-12-22T16:16:00-03:00
-foto: ./img/boleto-educativo-colectivo-interurbano-cordoba.jpg
-fotoAlt: Un colectivo interurbano en una terminal de Córdoba
+foto: ./img/autopista-rosario-cordoba-archivo.jpg
+fotoAlt: La autopista Rosario-Córdoba a la altura del tránsito habitual
 fuente:
   - https://www.semanariomj.com/
   - https://www.triplemedia.com.ar/
