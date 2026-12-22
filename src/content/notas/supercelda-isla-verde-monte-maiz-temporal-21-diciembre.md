@@ -9,8 +9,8 @@ etiquetas:
 localidad: isla-verde
 autor: redaccion
 fecha: 2026-12-22T09:25:00-03:00
-foto: ./img/frente-tormenta-nubes-llanura.jpg
-fotoAlt: Frente de tormenta sobre campos de la llanura cordobesa
+foto: ./img/temporal-21-diciembre-estructura-destruida.jpg
+fotoAlt: Una estructura metálica derrumbada y chapas esparcidas sobre el césped después del temporal
 destacada: true
 fuente:
   - https://eldoce.tv/
@@ -29,15 +29,25 @@ No hubo heridos ni gente evacuada. Los daños fueron todos materiales, pero de l
 
 En Isla Verde el viento sopló cerca de treinta minutos. Alcanzó para tirar árboles sobre el tendido de alta tensión y para arrancar el techo de por lo menos veinte casas. La intendenta Patricia del Soglio explicó que el grueso del daño lo hizo el viento, no el agua.
 
+![Un poste de luz quebrado con los cables colgando sobre la calle](./img/temporal-21-diciembre-poste-caido-cables.jpg)
+
 ## Cinco minutos en Monte Maíz
 
 En Monte Maíz el episodio fue todavía más corto y más violento. La planta de la cooperativa agrícola quedó deshecha: se vinieron abajo galpones, silos y maquinaria. El gerente, Gustavo Mucio, calculó que todo pasó en unos cinco minutos y dijo que no está en condiciones de afirmar si lo que pasó por ahí fue un tornado.
+
+![Dos silos metálicos doblados y chapas arrancadas en el piso](./img/temporal-21-diciembre-silos-derrumbados.jpg)
+
+![Un galpón con el techo levantado y chapas desparramadas por el campo](./img/temporal-21-diciembre-galpon-techo-volado.jpg)
+
+![Un depósito de agroquímicos con la estructura destrozada y un poste de hormigón inclinado](./img/temporal-21-diciembre-deposito-agroquimicos.jpg)
 
 ## Qué es una supercelda
 
 Quienes siguieron la tormenta desde el campo hablaron de una supercelda. No es una manera de decir que llovió mucho: es un tipo de tormenta bien definido y poco frecuente. A diferencia de una tormenta común, que se arma, descarga y se deshace en un rato, la supercelda tiene adentro una corriente de aire ascendente que gira sobre sí misma. Esa rotación la sostiene durante horas y le permite viajar cientos de kilómetros sin perder fuerza.
 
 Son las tormentas que producen el granizo grande, las ráfagas que derriban estructuras y, en los casos extremos, los tornados. La llanura pampeana es uno de los lugares del mundo donde más se dan, sobre todo en primavera y a principios del verano, cuando el aire caliente y húmedo del norte choca con aire más frío que entra desde el sur.
+
+![La base oscura de la tormenta avanzando sobre un campo, con un árbol en primer plano](./img/temporal-21-diciembre-nube-tormenta.jpg)
 
 ## Ocho localidades sin luz y la ruta 11 cortada
 
