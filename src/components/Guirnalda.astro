@@ -19,10 +19,14 @@ const cable = Array.from({ length: CANT }, (_, i) => {
     {Array.from({ length: CANT }, (_, i) => {
       const x = i * PASO + PASO / 2;
       const color = COLORES[i % COLORES.length];
+      // Desfasaje y duración pseudoaleatorios pero estables: si todas las
+      // bombitas titilaran al mismo tiempo parecería un cartel, no una guirnalda.
+      const retraso = (((i * 37) % 23) / 23) * 2.6;
+      const duracion = 2.4 + (((i * 17) % 11) / 11) * 1.8;
       return (
-        <g class="bombita" style={`--c:${color}; --retraso:${(i % 7) * 0.42}s`}>
+        <g class="bombita" style={`--c:${color}; --retraso:${retraso.toFixed(2)}s; --dur:${duracion.toFixed(2)}s`}>
           <line x1={x} y1="15" x2={x} y2="21" stroke="#1d5c3f" stroke-width="3" />
-          <ellipse cx={x} cy="28" rx="7" ry="9" fill={color} />
+          <ellipse class="vidrio" cx={x} cy="28" rx="7" ry="9" fill={color} />
           <ellipse cx={x - 2.2} cy="25" rx="2" ry="3" fill="#fff" opacity="0.55" />
         </g>
       );
@@ -42,21 +46,42 @@ const cable = Array.from({ length: CANT }, (_, i) => {
   }
   .guirnalda svg { display: block; }
 
-  /* Un solo gesto con movimiento en todo el sitio: las bombitas respiran,
-     desfasadas entre sí, como una guirnalda de verdad. */
+  /* Un solo gesto con movimiento en todo el sitio: las bombitas titilan
+     desfasadas entre sí, como una guirnalda de verdad. Son dos animaciones
+     en paralelo y con el mismo ritmo: el cuerpo de la bombita sube y baja de
+     intensidad, y el halo alrededor se agranda y se apaga con ella. */
   .bombita {
-    animation: titilar 3.4s ease-in-out infinite;
+    animation: guirnalda-titilar var(--dur) ease-in-out infinite;
     animation-delay: var(--retraso);
+  }
+  .bombita .vidrio {
+    animation: guirnalda-brillar var(--dur) ease-in-out infinite;
+    animation-delay: var(--retraso);
+    transform-box: fill-box;
     transform-origin: center;
   }
-  .bombita ellipse:first-of-type { filter: drop-shadow(0 0 6px var(--c)); }
 
-  @keyframes titilar {
+  @keyframes guirnalda-titilar {
     0%, 100% { opacity: 1; }
-    50% { opacity: 0.45; }
+    50% { opacity: 0.28; }
   }
 
+  /* El halo es lo que hace que se lea como luz y no como un punto de color. */
+  @keyframes guirnalda-brillar {
+    0%, 100% {
+      filter: drop-shadow(0 0 9px var(--c));
+      transform: scale(1.06);
+    }
+    50% {
+      filter: drop-shadow(0 0 0 var(--c));
+      transform: scale(0.94);
+    }
+  }
+
+  /* Para quien pidió menos movimiento, la guirnalda queda encendida y quieta. */
   @media (prefers-reduced-motion: reduce) {
-    .bombita { animation: none; }
+    .bombita,
+    .bombita .vidrio { animation: none; }
+    .bombita .vidrio { filter: drop-shadow(0 0 6px var(--c)); }
   }
 </style>
