@@ -9,8 +9,8 @@ etiquetas:
 localidad: marcos-juarez
 autor: redaccion
 fecha: 2026-12-22T16:15:00-03:00
-foto: ./img/cordobesa-pago-posnet-comercio.jpg
-fotoAlt: Una persona pagando con tarjeta en el mostrador de un comercio
+foto: ./img/comercio-enciende-navidad-marcos-juarez.jpg
+fotoAlt: Convocatoria de la jornada de compras nocturnas del 23 de diciembre en Marcos Juárez
 destacada: true
 fuente:
   - https://www.eldiariociudad.com/
@@ -23,8 +23,6 @@ seoDescripcion: "El miércoles 23 de diciembre, de 20 a 23, los locales adherido
 Si todavía te faltan regalos, tenés una noche para resolverlo. Este miércoles 23 de diciembre, de 20 a 23, el comercio de Marcos Juárez abre en horario nocturno con sorteos, descuentos y promociones en los locales adheridos de toda la ciudad. Se calcula que participan alrededor de cincuenta comercios.
 
 La movida se llama El comercio enciende la Navidad y la organizan la Municipalidad, a través de su área de Finanzas, junto con la Federación Comercial de Córdoba, la Confederación Argentina de la Mediana Empresa y la Asociación Civil Empresarial Regional de Marcos Juárez.
-
-![Convocatoria de la jornada de compras nocturnas del 23 de diciembre en Marcos Juárez](./img/comercio-enciende-navidad-marcos-juarez-placa.jpg)
 
 ## Por qué de noche
 
