@@ -8,8 +8,8 @@ etiquetas:
   - turismo
 autor: redaccion
 fecha: 2026-12-22T16:16:00-03:00
-foto: ./img/autopista-rosario-cordoba-archivo.jpg
-fotoAlt: La autopista Rosario-Córdoba a la altura del tránsito habitual
+foto: ./img/verano-joven-llaryora-anuncio-boleto.jpg
+fotoAlt: El gobernador Martín Llaryora durante la presentación de los programas de verano
 fuente:
   - https://www.semanariomj.com/
   - https://www.triplemedia.com.ar/
