@@ -9,7 +9,6 @@ import Compartir from '../../components/Compartir.astro';
 import Encuesta from '../../components/Encuesta.astro';
 import MasLeido from '../../components/MasLeido.astro';
 import Clima from '../../components/Clima.astro';
-import Newsletter from '../../components/Newsletter.astro';
 import { getNotas, relacionadas, volanta, fecha, nombreEtiqueta, nombreLocalidad, urlNota, type Nota } from '../../lib/notas';
 import { SECCIONES, SITE, type SeccionId } from '../../config';
 
@@ -191,12 +190,6 @@ if (d.youtube) {
         </ul>
       )}
       <Compartir url={url} titulo={d.titulo} />
-
-      <Newsletter
-        variante="tarjeta"
-        titulo="¿Te sirvió esta nota?"
-        texto="Suscribite y te mandamos lo de Marcos Juárez y la zona a tu correo."
-      />
     </article>
 
     <aside class="lateral" data-pagefind-ignore>

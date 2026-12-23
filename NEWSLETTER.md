@@ -1,7 +1,55 @@
 # Newsletter de Comunidad FAN Marcos Juárez
 
+> **Todavía no está publicado.** La base está armada y probada, pero nada de
+> esto se ve en el sitio ni está activo. Ver "Cómo encenderlo" acá abajo.
+
 El alta de suscriptores la hace el sitio; la lista y los envíos viven en
 **Resend**. Esta es la puesta en marcha y la rutina de cada envío.
+
+## Cómo encenderlo
+
+Son dos cosas, y conviene hacerlas en este orden: primero el endpoint, que no
+se ve, y recién cuando esté probado el formulario, que sí se ve.
+
+**1. Poner el endpoint en servicio.** Mover el archivo a la carpeta que se
+publica:
+
+```bash
+git mv api-pendiente-suscribir.php public/api/suscribir.php
+```
+
+Está afuera a propósito: todo lo que vive en `public/` se sube al hosting en
+el primer deploy. Sin credenciales el endpoint responde 503 y no rompe nada,
+pero mientras no se use no tiene sentido tenerlo arriba.
+
+**2. Mostrar el formulario.** El componente existe y está terminado; solo
+falta llamarlo. En la portada (`src/pages/index.astro`), importarlo y
+ponerlo antes de cerrar:
+
+```astro
+import Newsletter from '../components/Newsletter.astro';
+...
+  <div class="wrap bloque">
+    <Newsletter />
+  </div>
+</Base>
+```
+
+Y al final de cada nota (`src/pages/[seccion]/[nota].astro`), después del
+último `<Compartir />` y antes de cerrar el `</article>`:
+
+```astro
+import Newsletter from '../../components/Newsletter.astro';
+...
+      <Newsletter
+        variante="tarjeta"
+        titulo="¿Te sirvió esta nota?"
+        texto="Suscribite y te mandamos lo de Marcos Juárez y la zona a tu correo."
+      />
+```
+
+Conviene no mostrar el formulario antes de haber hecho la puesta en marcha de
+Resend: si alguien se anota y el alta falla, ese lector no vuelve a intentarlo.
 
 ## Por qué Resend y por qué Broadcasts
 
