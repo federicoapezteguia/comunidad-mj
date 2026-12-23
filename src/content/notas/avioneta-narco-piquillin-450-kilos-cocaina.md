@@ -7,14 +7,17 @@ etiquetas:
   - seguridad
 autor: redaccion
 fecha: 2026-12-23T07:05:00-03:00
+actualizado: 2026-12-23T07:50:00-03:00
 foto: ./img/avioneta-narco-piquillin-pista.jpg
 fotoAlt: La avioneta Cessna secuestrada sobre la pista clandestina, con el equipamiento incautado en el piso
 destacada: true
 fuente:
   - https://www.lavoz.com.ar/sucesos/dan-avioneta-cargada-450-kilos-droga-campo-norte-cordoba_0_tdbZiRonaT.html
   - fotos oficiales de la Policía de Córdoba aportadas por el usuario
+  - https://eldoce.tv/actualidad/2026/12/22/seis-meses-de-espera-dos-profugos-y-la-pista-de-un-cartel-colombiano-asi-interceptaron-la-avioneta-narco/
+  - https://canalc.com.ar/tiroteo-avioneta-450-kilos-cocaina-cordoba-detenidos/
 seoTitulo: "Cayó una avioneta con 450 kilos de cocaína en Córdoba"
-seoDescripcion: "Aterrizó en una pista clandestina en Piquillín. Hubo tiroteo, cinco detenidos, uno herido de bala y dos prófugos. La cocaína llevaba el sello del escorpión."
+seoDescripcion: "Aterrizó en una pista clandestina en Piquillín. Cinco detenidos, uno herido de bala y dos prófugos. La carga fue valuada en 14 millones de dólares."
 ---
 
 Los policías llevaban seis meses tirados entre los pastizales, en guardias rotativas, esperando un avión que nadie sabía con certeza si iba a llegar. Este martes llegó. Una avioneta Cessna cargada con 450 kilos de cocaína aterrizó en una pista clandestina en un campo de Piquillín, a unos 40 kilómetros al este de la ciudad de Córdoba, y lo que siguió fue un tiroteo, una persecución entre los sembrados y cinco detenidos.
@@ -47,7 +50,7 @@ En total quedaron detenidos cinco hombres: dos bolivianos y tres cordobeses.
 
 ## Qué secuestraron
 
-Los 450 kilos de cocaína fueron valuados en varios millones de dólares. Los panes venían marcados con el sello de un escorpión, el tipo de distintivo con el que las organizaciones identifican su mercadería.
+Los 450 kilos de cocaína fueron valuados en 14 millones de dólares. Los panes venían marcados con el sello de un escorpión, el tipo de distintivo con el que las organizaciones identifican su mercadería.
 
 Además se incautaron pistolas y un fusil, cargadores, equipos de comunicación y el instrumental que la banda había llevado para operar en el campo.
 
@@ -59,7 +62,9 @@ La Cessna había despegado desde Bolivia. Todavía no está claro si entró por 
 
 ## La causa
 
-El trabajo se hizo bajo directivas del fiscal federal general Maximiliano Hairabedian, y el expediente quedó en manos del Juzgado Federal Número 1 de Córdoba. Las imputaciones se definen en las próximas horas y no se descartan más detenciones a medida que avance la investigación.
+El trabajo se hizo bajo directivas del fiscal federal general Maximiliano Hairabedian, y el expediente quedó en manos del Juzgado Federal Número 1 de Córdoba. Las imputaciones se definen en las próximas horas y no se descartan más detenciones a medida que avance la investigación. Los dos que escaparon siguen siendo buscados.
+
+Hay además una línea de investigación que excede lo local: los investigadores siguen la pista de un cartel colombiano detrás del envío.
 
 Un dato llamativo del operativo: lo llevó adelante la Policía de Córdoba sola, sin participación de otras fuerzas de seguridad. Tanto el ministro de Seguridad provincial, Juan Pablo Quinteros, como el gobernador Martín Llaryora destacaron públicamente el trabajo de los efectivos.
 
