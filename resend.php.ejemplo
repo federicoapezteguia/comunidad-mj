@@ -1,0 +1,14 @@
+<?php
+/**
+ * PLANTILLA. Copiar, completar y subir por FTP como:
+ *   /comunidad-mj-secretos/resend.php   (hermana de la raíz web, recomendado)
+ * o, si el hosting no deja salir de la raíz:
+ *   /comunidadfanmj.com.ar/api/.resend.php
+ *
+ * Este archivo de ejemplo sí está en el repositorio. El que lleva la clave
+ * de verdad NO: el repositorio es público.
+ */
+return [
+    'api_key'   => 're_xxxxxxxxxxxxxxxxxxxxxxxx',  // Resend → API Keys, permiso de envío
+    'audiencia' => '00000000-0000-0000-0000-000000000000', // Resend → Audiences → id
+];

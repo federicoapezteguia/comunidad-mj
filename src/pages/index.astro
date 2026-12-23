@@ -9,6 +9,7 @@ import IngresoMJ from '../components/IngresoMJ.astro';
 import MasLeido from '../components/MasLeido.astro';
 import Clima from '../components/Clima.astro';
 import Bienvenida from '../components/Bienvenida.astro';
+import Newsletter from '../components/Newsletter.astro';
 import { getNotas, esRegion, type Nota } from '../lib/notas';
 import { SITE, SECCIONES, type SeccionId } from '../config';
 
@@ -190,6 +191,10 @@ const jsonLd = [
       </div>
     </section>
   )}
+
+  <div class="wrap bloque">
+    <Newsletter />
+  </div>
 </Base>
 
 <style>

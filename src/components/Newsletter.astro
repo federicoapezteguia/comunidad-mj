@@ -1,0 +1,212 @@
+---
+/**
+ * Caja de suscripción al newsletter.
+ *
+ * El alta la procesa /api/suscribir.php, que da de alta el contacto en la
+ * audiencia de Resend. Ver NEWSLETTER.md para la puesta en marcha.
+ *
+ * variante="franja"  → banda ancha, pensada para el final de la portada.
+ * variante="tarjeta" → bloque compacto, para el final de una nota o la barra lateral.
+ */
+interface Props {
+  variante?: 'franja' | 'tarjeta';
+  titulo?: string;
+  texto?: string;
+}
+
+const {
+  variante = 'franja',
+  titulo = 'Enterate antes que nadie',
+  texto = 'Lo que pasa en Marcos Juárez y la zona, resumido y en tu correo. Sin vueltas y sin spam.',
+} = Astro.props;
+---
+
+<section class={`boletin boletin--${variante}`} aria-labelledby="boletin-titulo">
+  <div class="bl-texto">
+    <h2 id="boletin-titulo">{titulo}</h2>
+    <p>{texto}</p>
+  </div>
+
+  <form class="bl-form" novalidate>
+    <div class="bl-campos">
+      <label class="bl-etiqueta" for="bl-correo">Tu correo</label>
+      <input
+        type="email"
+        id="bl-correo"
+        name="correo"
+        inputmode="email"
+        autocomplete="email"
+        placeholder="vos@ejemplo.com"
+        required
+      />
+      <button type="submit">Suscribirme</button>
+    </div>
+
+    {/* Campo trampa: queda oculto y los robots lo completan. */}
+    <div class="bl-trampa" aria-hidden="true">
+      <label for="bl-apellido">No completar</label>
+      <input type="text" id="bl-apellido" name="apellido" tabindex="-1" autocomplete="off" />
+    </div>
+
+    <p class="bl-aviso" role="status" aria-live="polite"></p>
+    <p class="bl-letrachica">Podés darte de baja cuando quieras, con un clic al pie de cualquier envío.</p>
+  </form>
+</section>
+
+<style>
+  .boletin {
+    background: var(--violeta);
+    color: var(--blanco);
+    border-radius: var(--radio);
+    padding: 32px;
+    display: grid;
+    gap: 22px;
+  }
+  .boletin--franja {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    border-top: 5px solid var(--fucsia);
+  }
+  .boletin--tarjeta { margin: 36px 0; }
+
+  .bl-texto h2 {
+    margin: 0 0 8px;
+    font-size: clamp(22px, 3vw, 30px);
+    line-height: 1.15;
+    color: var(--blanco);
+  }
+  .bl-texto p {
+    margin: 0;
+    color: var(--lila);
+    font-size: 16px;
+    line-height: 1.5;
+    max-width: 48ch;
+  }
+
+  .bl-form { margin: 0; }
+
+  /* La etiqueta existe para los lectores de pantalla; en la caja alcanza
+     con el placeholder y el botón para entender qué se pide. */
+  .bl-etiqueta {
+    position: absolute;
+    width: 1px; height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .bl-campos { display: flex; gap: 10px; flex-wrap: wrap; }
+
+  .bl-campos input[type='email'] {
+    flex: 1 1 220px;
+    min-width: 0;
+    padding: 14px 16px;
+    font: inherit;
+    font-size: 16px;            /* menos de 16px hace que iOS acerque la pantalla */
+    color: var(--texto);
+    background: var(--blanco);
+    border: 2px solid transparent;
+    border-radius: var(--radio);
+  }
+  .bl-campos input[type='email']:focus-visible {
+    outline: 3px solid var(--amarillo);
+    outline-offset: 2px;
+  }
+
+  .bl-campos button {
+    flex: 0 0 auto;
+    padding: 14px 26px;
+    font: inherit;
+    font-weight: 800;
+    color: var(--violeta-noche);
+    background: var(--amarillo);
+    border: none;
+    border-radius: var(--radio);
+    cursor: pointer;
+    transition: transform 0.12s ease, background 0.12s ease;
+  }
+  .bl-campos button:hover { background: #ffd95c; }
+  .bl-campos button:active { transform: translateY(1px); }
+  .bl-campos button:focus-visible { outline: 3px solid var(--blanco); outline-offset: 2px; }
+  .bl-campos button[disabled] { opacity: 0.6; cursor: progress; }
+
+  .bl-trampa { position: absolute; left: -9999px; }
+
+  .bl-aviso {
+    margin: 12px 0 0;
+    font-size: 15px;
+    font-weight: 700;
+    min-height: 1.4em;
+  }
+  .bl-aviso.ok { color: var(--amarillo); }
+  .bl-aviso.mal { color: #ffb3b3; }
+
+  .bl-letrachica {
+    margin: 10px 0 0;
+    font-size: 13px;
+    color: var(--lila);
+    opacity: 0.85;
+  }
+
+  @media (max-width: 860px) {
+    .boletin--franja { grid-template-columns: 1fr; gap: 24px; padding: 28px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bl-campos button { transition: none; }
+  }
+</style>
+
+<script>
+  document.querySelectorAll('.boletin').forEach((caja) => {
+    const form = caja.querySelector('.bl-form');
+    const correo = caja.querySelector('input[type="email"]');
+    const trampa = caja.querySelector('input[name="apellido"]');
+    const boton = caja.querySelector('button[type="submit"]');
+    const aviso = caja.querySelector('.bl-aviso');
+    if (!form || !correo || !boton || !aviso) return;
+
+    const decir = (texto, clase) => {
+      aviso.textContent = texto;
+      aviso.className = 'bl-aviso' + (clase ? ' ' + clase : '');
+    };
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const valor = correo.value.trim();
+      if (!valor || !correo.checkValidity()) {
+        decir('Revisá la dirección de correo.', 'mal');
+        correo.focus();
+        return;
+      }
+
+      boton.disabled = true;
+      const original = boton.textContent;
+      boton.textContent = 'Un segundo…';
+      decir('');
+
+      try {
+        const r = await fetch('/api/suscribir.php', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ correo: valor, apellido: trampa ? trampa.value : '' }),
+          credentials: 'same-origin',
+        });
+        const datos = await r.json().catch(() => ({}));
+        if (r.ok && datos.ok) {
+          form.querySelector('.bl-campos').hidden = true;
+          decir(datos.mensaje || 'Listo, te vas a enterar de todo.', 'ok');
+        } else {
+          decir(datos.mensaje || 'No pudimos completar el alta. Probá más tarde.', 'mal');
+          boton.disabled = false;
+          boton.textContent = original;
+        }
+      } catch {
+        decir('No pudimos completar el alta. Probá más tarde.', 'mal');
+        boton.disabled = false;
+        boton.textContent = original;
+      }
+    });
+  });
+</script>

@@ -5,3 +5,8 @@ dist/
 .env.*
 .DS_Store
 comunidad-mj-contacto/
+
+# Newsletter: los envíos generados y la clave de Resend nunca van al repo,
+# que es público.
+newsletter/
+public/api/.resend.php
