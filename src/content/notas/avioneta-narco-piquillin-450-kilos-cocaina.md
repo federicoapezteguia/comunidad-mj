@@ -31,6 +31,8 @@ Después sí apareció la avioneta y aterrizó. Bajaron el piloto y el copiloto,
 
 La tercera camioneta fue la que terminó de definir el momento: llegó con combustible para que la aeronave pudiera volver a despegar, y se empantanó en el barro. Ahí se dio la orden de avanzar.
 
+![Vista general del operativo en el campo, con la avioneta y los vehículos policiales](./img/operativo-piquillin-vista-general.jpg)
+
 ## Fuga entre los sembrados
 
 Uno de los efectivos disparó contra las ruedas de la avioneta para que no pudiera irse. Hubo fuego cruzado.
@@ -38,6 +40,8 @@ Uno de los efectivos disparó contra las ruedas de la avioneta para que no pudie
 Las camionetas arrancaron campo adentro con los policías detrás. Una rompió un alambrado y quedó encajada. Los ocupantes se bajaron y salieron corriendo. Tres fueron atrapados ahí mismo y uno cayó con un balazo en el tórax: está internado bajo custodia y fuera de peligro. Otros dos lograron escapar y siguen prófugos.
 
 En total quedaron detenidos cinco hombres: dos bolivianos y tres cordobeses.
+
+![Los detenidos reducidos junto a una camioneta del grupo Eter](./img/detenidos-operativo-piquillin-eter.jpg)
 
 ![Panes de cocaína con el sello del escorpión estampado](./img/cocaina-sello-escorpion-piquillin.jpg)
 
@@ -49,6 +53,8 @@ Además se incautaron pistolas y un fusil, cargadores, equipos de comunicación 
 
 ![Armamento y equipamiento secuestrado, exhibido sobre una lona](./img/armamento-secuestrado-piquillin.jpg)
 
+![El fusil y los cargadores secuestrados, en detalle](./img/fusil-cargadores-secuestrados-piquillin.jpg)
+
 La Cessna había despegado desde Bolivia. Todavía no está claro si entró por Salta o por Jujuy: eso va a surgir del análisis del GPS de la aeronave. La sospecha de los investigadores es que la droga no estaba de paso y que Córdoba era el destino final.
 
 ## La causa
@@ -58,6 +64,8 @@ El trabajo se hizo bajo directivas del fiscal federal general Maximiliano Hairab
 Un dato llamativo del operativo: lo llevó adelante la Policía de Córdoba sola, sin participación de otras fuerzas de seguridad. Tanto el ministro de Seguridad provincial, Juan Pablo Quinteros, como el gobernador Martín Llaryora destacaron públicamente el trabajo de los efectivos.
 
 ![Autoridades policiales junto a la carga de cocaína secuestrada](./img/cocaina-secuestrada-camioneta-piquillin.jpg)
+
+![Jefes policiales en la pista clandestina, con la avioneta detrás](./img/autoridades-policiales-avioneta-piquillin.jpg)
 
 ## Por qué esto no es un hecho aislado
 
