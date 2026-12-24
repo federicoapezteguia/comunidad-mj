@@ -44,7 +44,7 @@ Si no querés depender de la señal del celular en medio del show, te podés ano
 
 Acompañan el festejo el Gobierno de Santa Fe, la Municipalidad de Rosario y el Cultural Fontanarrosa, junto a Quini 6, Mamina, Multishop, Express Telecomunicaciones, Individuales, RolSol, Valle Asunción y Upside.
 
-![Placa del festejo por los 8 años de Comunidad FAN](./img/comunidad-fan-8-anos-save-the-date.jpg)
+![Placa con el QR para participar de los sorteos del festejo](./img/comunidad-fan-8-anos-qr-sorteos.jpg)
 
 ## Por qué esto también es nuestro
 
