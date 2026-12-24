@@ -8,7 +8,7 @@ autor: redaccion
 fecha: 2026-11-30T20:00:00-03:00
 foto: ./img/comunidad-fan-8-anos-save-the-date.jpg
 fotoAlt: "Placa del festejo por los 8 años de Comunidad FAN, el 26 de diciembre"
-destacada: true
+destacada: false
 seoTitulo: "Comunidad FAN festeja sus 8 años el 26 de diciembre"
 seoDescripcion: "Comunidad FAN celebra su 8.º cumpleaños el 26 de diciembre con un megaevento. Agendá la fecha: en los próximos días llegan más pistas y datos."
 ---
