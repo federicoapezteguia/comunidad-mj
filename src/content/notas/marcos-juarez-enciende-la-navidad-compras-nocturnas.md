@@ -11,7 +11,7 @@ autor: redaccion
 fecha: 2026-12-22T16:15:00-03:00
 foto: ./img/comercio-enciende-navidad-marcos-juarez.jpg
 fotoAlt: Convocatoria de la jornada de compras nocturnas del 23 de diciembre en Marcos Juárez
-destacada: true
+destacada: false
 fuente:
   - https://www.eldiariociudad.com/
   - https://www.guiamedia.com.ar/
