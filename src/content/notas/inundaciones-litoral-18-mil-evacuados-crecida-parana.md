@@ -9,8 +9,8 @@ etiquetas:
 autor: redaccion
 fecha: 2026-12-28T07:05:00-03:00
 foto: ./img/inundaciones-litoral-crecida-rio.jpg
-fotoAlt: Zona inundada en el Litoral argentino por la crecida de los ríos
-destacada: false
+fotoAlt: Un hombre camina con el agua por la cintura en una calle anegada del Litoral
+destacada: true
 fuente:
   - https://www.baenegocios.com/politica/inundaciones-en-el-litoral-hay-18-000-evacuados-y-alertan-por-nuevas-crecidas/
   - https://www.infobae.com/america/medio-ambiente/2026/12/27/alerta-por-crecidas-el-rio-parana-supero-en-113-el-promedio-historico-de-diciembre/
@@ -22,11 +22,15 @@ Mientras acá el problema son las tormentas, trescientos kilómetros al noreste 
 
 El reparto de ese número da una idea de dónde está lo peor. Formosa concentra unos 12 mil evacuados. En Chaco hay 3.057 evacuados y otras 1.607 personas aisladas, con la emergencia alcanzando a 29 localidades. Corrientes reconoce más de 3.000 afectados.
 
+![Calle anegada entre casas, con vecinos y un camión cargado con pertenencias](./img/inundaciones-litoral-calle-anegada.jpg)
+
 ## Un récord que tenía 43 años
 
 El dato más duro no es del Paraná sino del río Paraguay. En Clorinda, frente a Formosa, el río llegó a 9,55 metros: 33 centímetros por encima de la marca histórica de mayo de 1983. El nivel de evacuación en ese punto son 6 metros. Hubo filtraciones en los terraplenes que protegen la ciudad, y las defensas costeras que se sostienen superan los 22 kilómetros.
 
 En Formosa capital el río marcó 10,24 metros, cuando la evacuación empieza en 8,30.
+
+![Casas a la orilla del río con el agua llegando hasta las puertas y botes amarrados](./img/inundaciones-litoral-casas-ribera-botes.jpg)
 
 ## El Paraná, con el doble de agua de lo normal
 
