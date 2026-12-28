@@ -1,13 +1,13 @@
 ---
 titulo: "Escaparon a pie toda la noche y se entregaron a las tres de la madrugada: cayó toda la banda de la avioneta narco"
-bajada: "Los dos últimos cayeron en el paraje Punta del Agua, en zona rural de Piquillín. Ya son siete los detenidos. La carga, 450 kilos de cocaína, está valuada en 14 millones de dólares."
+bajada: "Los dos últimos cayeron en el paraje Punta del Agua, en zona rural de Piquillín. Ya son siete los detenidos y tres figuran con domicilio en Marcos Juárez. La carga pesó 481 kilos."
 seccion: cordoba
 etiquetas:
   - policiales
   - seguridad
 autor: redaccion
 fecha: 2026-12-23T07:05:00-03:00
-actualizado: 2026-12-23T07:55:00-03:00
+actualizado: 2026-12-28T06:30:00-03:00
 foto: ./img/avioneta-narco-piquillin-pista.jpg
 fotoAlt: La avioneta Cessna secuestrada sobre la pista clandestina, con el equipamiento incautado en el piso
 destacada: true
@@ -17,15 +17,18 @@ fuente:
   - https://eldoce.tv/actualidad/2026/12/22/seis-meses-de-espera-dos-profugos-y-la-pista-de-un-cartel-colombiano-asi-interceptaron-la-avioneta-narco/
   - https://canalc.com.ar/tiroteo-avioneta-450-kilos-cocaina-cordoba-detenidos/
   - https://eldoce.tv/actualidad/2026/12/23/avioneta-narco-en-cordoba-atraparon-a-los-dos-profugos-tras-una-fuga-de-varias-horas-a-pie/
+  - https://redpanorama.com.ar/tres-de-los-detenidos-por-la-avioneta-en-piquillin-serian-de-marcos-juarez/
+  - https://www.cadena3.com/noticia/sociedad/un-deportista-olimpico-de-rosario-en-la-trama-de-la-avioneta-narco-de-cordoba_624614
+  - https://www.contextotucuman.com/nota/432550/tiroteo-avioneta-secuestrada-y-481-kilos-de-cocaina-como-cayo-en-cordoba-una-banda-narco-integrada-por-un-atleta-olimpico.html
 seoTitulo: "Atraparon a los dos prófugos de la avioneta narco"
-seoDescripcion: "Se entregaron sin resistencia en el paraje Punta del Agua tras escapar a pie toda la noche. Son siete los detenidos por los 450 kilos de cocaína de Piquillín."
+seoDescripcion: "Son siete los detenidos por los 481 kilos de cocaína de Piquillín. Tres figuran con domicilio en Marcos Juárez."
 ---
 
 Los dos que faltaban se entregaron minutos antes de las tres de la madrugada de este miércoles, en el paraje Punta del Agua, en zona rural de Piquillín. Habían escapado a pie, campo traviesa, durante toda la noche. No opusieron resistencia. Con ellos son siete los detenidos y, según el ministro de Seguridad provincial, Juan Pablo Quinteros, la organización quedó desarticulada por completo.
 
 Antes de eso hubo seis meses de espera y un tiroteo.
 
-Los policías llevaban medio año tirados entre los pastizales, en guardias rotativas, esperando un avión que nadie sabía con certeza si iba a llegar. El martes llegó. Una avioneta Cessna cargada con 450 kilos de cocaína aterrizó en una pista clandestina en un campo de Piquillín, a unos 40 kilómetros al este de la ciudad de Córdoba, y lo que siguió fue un tiroteo, una persecución entre los sembrados y cinco detenidos.
+Los policías llevaban medio año tirados entre los pastizales, en guardias rotativas, esperando un avión que nadie sabía con certeza si iba a llegar. El martes llegó. Una avioneta Cessna cargada con 481 kilos de cocaína aterrizó en una pista clandestina en un campo de la zona de Esquina, cerca de Piquillín, a unos 40 kilómetros al este de la ciudad de Córdoba, y lo que siguió fue un tiroteo, una persecución entre los sembrados y cinco detenidos.
 
 El operativo lo bautizaron Puma Blanco. El nombre no salió de ningún manual: durante las semanas de espera, los efectivos se habían cruzado en la zona con una puma y sus cachorros.
 
@@ -49,13 +52,15 @@ Las camionetas arrancaron campo adentro con los policías detrás. Una rompió u
 
 En el primer despliegue quedaron detenidos cinco hombres: los dos tripulantes bolivianos de la avioneta y tres cordobeses. Los dos últimos, también cordobeses, completaron el total de siete.
 
+De esos siete, cinco son de la provincia de Córdoba, y según los registros oficiales tres figuran con domicilio en Marcos Juárez: tienen 32, 42 y 66 años. Sobre dos de ellos, padre e hijo, trascendió después que la familia tiene raíces en Rosario y que la dirección en nuestra ciudad sería temporaria. Los otros detenidos cordobeses están domiciliados en Río Segundo y en la ciudad de Córdoba.
+
 ![Los detenidos reducidos junto a una camioneta del grupo Eter](./img/detenidos-operativo-piquillin-eter.jpg)
 
 ![Panes de cocaína con el sello del escorpión estampado](./img/cocaina-sello-escorpion-piquillin.jpg)
 
 ## Qué secuestraron
 
-Los 450 kilos venían en quince bultos, cada uno con treinta paquetes de un kilo. El fiscal estimó la carga en 14 millones de dólares. Los panes estaban marcados con el sello de un escorpión, el tipo de distintivo con el que las organizaciones identifican su mercadería.
+El cargamento eran 450 panes de cocaína, repartidos en quince bultos, con un peso total de 481 kilos. El Ministerio de Seguridad provincial lo valuó en 3,5 millones de dólares, bastante menos que la cifra que se había manejado en las primeras horas. Los panes estaban marcados con el sello de un escorpión, el tipo de distintivo con el que las organizaciones identifican su mercadería.
 
 Quinteros definió el procedimiento como el de mayor magnitud contra el narcotráfico en Córdoba en los últimos veinte años.
 
