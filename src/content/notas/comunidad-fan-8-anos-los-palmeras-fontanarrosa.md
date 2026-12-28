@@ -9,7 +9,7 @@ autor: redaccion
 fecha: 2026-12-24T00:15:00-03:00
 foto: ./img/comunidad-fan-8-anos-los-palmeras-flyer.jpg
 fotoAlt: Flyer del gran festejo por el 8.º aniversario de Comunidad FAN, con Los Palmeras
-destacada: true
+destacada: false
 fuente:
   - https://comunidad.fan/noticias/el-aniversario-de-comunidad-fan-tendra-un-qr-para-participar-de-sorteos-y-ganar-premios
   - https://www.rosario.gob.ar/inicio/recital-de-los-palmeras-0
