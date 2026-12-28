@@ -9,8 +9,8 @@ etiquetas:
 autor: redaccion
 fecha: 2026-12-28T08:50:00-03:00
 foto: ./img/paicor-2027-postulaciones-cordoba.jpg
-fotoAlt: Comedor escolar del programa PAICor en la provincia de Córdoba
-destacada: false
+fotoAlt: Personal de cocina sirviendo el almuerzo en un comedor escolar del PAICor
+destacada: true
 fuente:
   - https://laola.com.ar/cordoba-abrio-las-postulaciones-al-paicor-para-el-ciclo-lectivo-2027/
   - https://hoydia.com.ar/hoy-cordoba/abrieron-las-postulaciones-paicor-2027/
