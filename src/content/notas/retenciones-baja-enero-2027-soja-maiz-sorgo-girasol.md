@@ -8,8 +8,8 @@ etiquetas:
   - gobierno
 autor: redaccion
 fecha: 2026-12-29T12:25:00-03:00
-foto: ./img/cordoba-exportaciones-2026-campo.jpg
-fotoAlt: Cosechadora trabajando en un lote de cereal
+foto: ./img/retenciones-enero-2027-maizal.jpg
+fotoAlt: Lote de maíz en la llanura, con cielo cargado sobre el horizonte
 destacada: true
 fuente:
   - https://www.ambito.com/economia/comienza-enero-la-reduccion-retenciones-al-campo-asi-quedan-las-nuevas-alicuotas-n6360527

@@ -6,8 +6,8 @@ etiquetas:
   - clima
 autor: redaccion
 fecha: 2026-12-29T12:30:00-03:00
-foto: ./img/alerta-tormentas-cordoba-octubre-2026.jpg
-fotoAlt: Nubes de tormenta sobre la llanura cordobesa
+foto: ./img/alerta-naranja-oeste-cordoba-tormenta.jpg
+fotoAlt: Cortina de lluvia cayendo desde un frente de tormenta sobre la llanura
 destacada: false
 fuente:
   - https://hoydia.com.ar/hoy-cordoba/martes-con-calor-en-la-capital-y-alerta-naranja-en-el-oeste-provincial/
