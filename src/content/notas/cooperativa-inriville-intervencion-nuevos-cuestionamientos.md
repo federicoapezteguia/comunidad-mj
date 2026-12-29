@@ -9,7 +9,7 @@ localidad: inriville
 autor: redaccion
 fecha: 2026-12-29T13:20:00-03:00
 foto: ./img/cooperativa-inriville-intervencion-judicial.jpg
-fotoAlt: Comunidad FAN Marcos Juárez
+fotoAlt: Sede de la Cooperativa de Electricidad y Servicios Públicos de Inriville, con móviles policiales en la puerta durante el allanamiento de junio
 destacada: false
 fuente:
   - https://infoeccos.com/inriville-reunion-cuestionamientos-cooperativa-caja-registros-remuneraciones/
@@ -27,7 +27,7 @@ Conviene decirlo con todas las letras antes de seguir: **son señalamientos, no 
 
 La historia no empezó esta semana.
 
-**En junio**, la intendenta Julieta Aquino presentó una denuncia. A partir de ahí se allanaron la sede de la cooperativa, el domicilio del entonces gerente y un estudio contable de Los Surgentes.
+**En junio**, la intendenta Julieta Aquino presentó una denuncia. A partir de ahí la Policía allanó la sede de la cooperativa, el domicilio del entonces gerente y un estudio contable de Los Surgentes. Fue aquella mañana de junio, y no esta semana, cuando los móviles quedaron estacionados en la puerta de la esquina.
 
 **En julio**, Aquino habló públicamente de la administración de la entidad y del sueldo del gerente. Las cifras que mencionó salieron de su propia revisión de los balances y quedaron sujetas a lo que determine la investigación.
 
