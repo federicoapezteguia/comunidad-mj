@@ -22,6 +22,8 @@ El martes la ciudad de Córdoba llegó a 33 grados. Pocas horas después, el cen
 
 Poco antes de las 20:30 el cielo se oscureció de golpe. Entró un frente de tormenta con ráfagas fuertes, actividad eléctrica permanente y una caída de granizo que en pocos minutos tapó las calles céntricas. En los momentos de mayor intensidad no se veía para manejar.
 
+![Auto circulando por una calle céntrica cubierta de granizo durante la noche](./img/temporal-cordoba-calle-granizo-auto.jpg)
+
 ## Lo que dejó
 
 **La Cañada se llenó.** El caudal subió de manera brusca con las lluvias y quedó al límite, una de las postales que más circuló durante la noche.
@@ -34,9 +36,27 @@ Poco antes de las 20:30 el cielo se oscureció de golpe. Entró un frente de tor
 
 En cuanto a milímetros, el sudoeste de la capital registró 43,6 y Cañada del Sauce 39.
 
+![Calle del centro completamente tapada por una capa de granizo](./img/temporal-cordoba-calle-tapada-granizo.jpg)
+
+El granizo se acumuló incluso sobre los techos livianos de chapa, que en algún caso terminaron cediendo sobre los autos que cubrían.
+
+![Taxis estacionados bajo un techo de chapa vencido, con granizo acumulado encima](./img/temporal-cordoba-taxis-techo-granizo.jpg)
+
+En los bulevares la capa quedó tan pareja que, vista desde arriba, la calzada parecía nevada.
+
+![Vista aérea de un bulevar cubierto de granizo, con una persona cruzando](./img/temporal-cordoba-bulevar-granizo-aerea.jpg)
+
+![Plaza y avenida cubiertas de granizo durante la noche, con edificios al fondo](./img/temporal-cordoba-plaza-granizo-noche.jpg)
+
 ![Agua barrosa bajando con fuerza por La Cañada durante la crecida nocturna](./img/temporal-cordoba-la-canada-crecida.jpg)
 
 No fue solo la capital. Durante la tarde, en Alta Gracia el temporal ya había dejado las calles repletas de agua.
+
+## Motosierras a la madrugada
+
+Apenas aflojó, las cuadrillas salieron a despejar. Con motosierras y a oscuras, fueron cortando los árboles que habían quedado tumbados sobre la calzada para liberar el paso antes de que amaneciera y la ciudad se pusiera en movimiento.
+
+![Operarios con motosierras cortando de noche un árbol caído sobre la calle](./img/temporal-cordoba-cuadrillas-arboles-caidos.jpg)
 
 ## Por qué pasó
 
