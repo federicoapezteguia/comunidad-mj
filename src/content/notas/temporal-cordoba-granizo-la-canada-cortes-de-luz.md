@@ -6,8 +6,8 @@ etiquetas:
   - clima
 autor: redaccion
 fecha: 2026-12-30T06:40:00-03:00
-foto: ./img/temporal-cordoba-granizo-calles-centro.jpg
-fotoAlt: Calle del centro de Córdoba cubierta de granizo después de la tormenta
+foto: ./img/temporal-cordoba-auto-enterrado-granizo.jpg
+fotoAlt: Un auto en una esquina de Córdoba, cubierto de granizo hasta las ruedas, con un contenedor volcado al lado
 destacada: true
 fuente:
   - https://www.eltribuno.com/nacionales/2026-12-30-0-37-0-violento-temporal-en-cordoba-las-calles-quedaron-cubiertas-de-granizo-hubo-inundaciones-y-cortes-de-luz
@@ -37,6 +37,10 @@ Poco antes de las 20:30 el cielo se oscureció de golpe. Entró un frente de tor
 En cuanto a milímetros, el sudoeste de la capital registró 43,6 y Cañada del Sauce 39.
 
 ![Calle del centro completamente tapada por una capa de granizo](./img/temporal-cordoba-calle-tapada-granizo.jpg)
+
+En algunas esquinas la piedra se juntó tanto que llegó a tapar las ruedas de los autos estacionados, y el agua arrastró ramas y contenedores hasta dejarlos tumbados en medio de la calzada.
+
+![Vereda y calle junto a una iglesia del centro, cubiertas por una capa de granizo](./img/temporal-cordoba-granizo-calles-centro.jpg)
 
 El granizo se acumuló incluso sobre los techos livianos de chapa, que en algún caso terminaron cediendo sobre los autos que cubrían.
 
